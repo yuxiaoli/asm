@@ -1,10 +1,10 @@
 {
-  "sourceCommit": "903787345d6aec134086afa2b97715a78fbde519",
+  "sourceCommit": "a37613ce49bd3e1fafce05cd47ac804bc9d5d04f",
   "repoUrl": "https://github.com/Galaxy-Dawn/claude-scholar.git",
   "owner": "Galaxy-Dawn",
   "repo": "claude-scholar",
-  "updatedAt": "2026-10-19T08:20:53.575Z",
-  "skillCount": 45,
+  "updatedAt": "2026-11-30T12:45:48.035Z",
+  "skillCount": 46,
   "skills": [
     {
       "contentHash": "0668fdfe2dd2be3c3d63737bf6ee553fa3f830341c16fb0e85e69a4018f0f120",
@@ -89,7 +89,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.422Z",
+        "evaluatedAt": "2026-11-30T12:45:46.428Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -162,7 +162,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.426Z",
+          "evaluatedAt": "2026-11-30T12:45:46.429Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -180,7 +180,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.426Z",
+          "evaluatedAt": "2026-11-30T12:45:46.429Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -268,7 +268,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.422Z",
+        "evaluatedAt": "2026-11-30T12:45:46.426Z",
         "evaluatedVersion": "1.2.0"
       },
       "evalSummaries": {
@@ -341,7 +341,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.426Z",
+          "evaluatedAt": "2026-11-30T12:45:46.428Z",
           "evaluatedVersion": "1.2.0"
         },
         "skill-best-practice": {
@@ -359,7 +359,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.426Z",
+          "evaluatedAt": "2026-11-30T12:45:46.428Z",
           "evaluatedVersion": "1.2.0"
         }
       }
@@ -447,7 +447,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.427Z",
+        "evaluatedAt": "2026-11-30T12:45:46.425Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -520,7 +520,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.427Z",
+          "evaluatedAt": "2026-11-30T12:45:46.428Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -538,7 +538,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.427Z",
+          "evaluatedAt": "2026-11-30T12:45:46.428Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -631,7 +631,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.422Z",
+        "evaluatedAt": "2026-11-30T12:45:46.425Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -704,7 +704,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.426Z",
+          "evaluatedAt": "2026-11-30T12:45:46.428Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -722,7 +722,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.426Z",
+          "evaluatedAt": "2026-11-30T12:45:46.428Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -810,7 +810,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.427Z",
+        "evaluatedAt": "2026-11-30T12:45:46.425Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -883,7 +883,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.427Z",
+          "evaluatedAt": "2026-11-30T12:45:46.428Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -901,7 +901,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.427Z",
+          "evaluatedAt": "2026-11-30T12:45:46.428Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -989,7 +989,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.427Z",
+        "evaluatedAt": "2026-11-30T12:45:46.429Z",
         "evaluatedVersion": "0.2.0"
       },
       "evalSummaries": {
@@ -1062,7 +1062,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.427Z",
+          "evaluatedAt": "2026-11-30T12:45:46.430Z",
           "evaluatedVersion": "0.2.0"
         },
         "skill-best-practice": {
@@ -1080,7 +1080,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.427Z",
+          "evaluatedAt": "2026-11-30T12:45:46.430Z",
           "evaluatedVersion": "0.2.0"
         }
       }
@@ -1172,7 +1172,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.427Z",
+        "evaluatedAt": "2026-11-30T12:45:46.428Z",
         "evaluatedVersion": "1.0.0"
       },
       "evalSummaries": {
@@ -1245,7 +1245,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.427Z",
+          "evaluatedAt": "2026-11-30T12:45:46.430Z",
           "evaluatedVersion": "1.0.0"
         },
         "skill-best-practice": {
@@ -1263,7 +1263,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.427Z",
+          "evaluatedAt": "2026-11-30T12:45:46.430Z",
           "evaluatedVersion": "1.0.0"
         }
       }
@@ -1351,7 +1351,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.427Z",
+        "evaluatedAt": "2026-11-30T12:45:46.428Z",
         "evaluatedVersion": "0.5.1"
       },
       "evalSummaries": {
@@ -1424,7 +1424,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.427Z",
+          "evaluatedAt": "2026-11-30T12:45:46.430Z",
           "evaluatedVersion": "0.5.1"
         },
         "skill-best-practice": {
@@ -1442,7 +1442,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.427Z",
+          "evaluatedAt": "2026-11-30T12:45:46.430Z",
           "evaluatedVersion": "0.5.1"
         }
       }
@@ -1530,7 +1530,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.466Z",
+        "evaluatedAt": "2026-11-30T12:45:46.490Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1603,7 +1603,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.476Z",
+          "evaluatedAt": "2026-11-30T12:45:46.513Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1621,7 +1621,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.476Z",
+          "evaluatedAt": "2026-11-30T12:45:46.513Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -1709,7 +1709,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.620Z",
+        "evaluatedAt": "2026-11-30T12:45:46.660Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -1782,7 +1782,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.621Z",
+          "evaluatedAt": "2026-11-30T12:45:46.660Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -1800,7 +1800,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.621Z",
+          "evaluatedAt": "2026-11-30T12:45:46.660Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -1888,7 +1888,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.695Z",
+        "evaluatedAt": "2026-11-30T12:45:46.713Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1961,7 +1961,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.696Z",
+          "evaluatedAt": "2026-11-30T12:45:46.731Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1979,7 +1979,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.696Z",
+          "evaluatedAt": "2026-11-30T12:45:46.731Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -2067,7 +2067,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.710Z",
+        "evaluatedAt": "2026-11-30T12:45:46.769Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -2140,7 +2140,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.711Z",
+          "evaluatedAt": "2026-11-30T12:45:46.777Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -2158,7 +2158,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.711Z",
+          "evaluatedAt": "2026-11-30T12:45:46.777Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -2246,7 +2246,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.723Z",
+        "evaluatedAt": "2026-11-30T12:45:46.786Z",
         "evaluatedVersion": "1.2.0"
       },
       "evalSummaries": {
@@ -2319,7 +2319,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.726Z",
+          "evaluatedAt": "2026-11-30T12:45:46.786Z",
           "evaluatedVersion": "1.2.0"
         },
         "skill-best-practice": {
@@ -2337,8 +2337,187 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.726Z",
+          "evaluatedAt": "2026-11-30T12:45:46.786Z",
           "evaluatedVersion": "1.2.0"
+        }
+      }
+    },
+    {
+      "contentHash": "80a19a888b64be4a10dd4b458db1a0171fa442d97d01f508055732de580e48ce",
+      "sourcePath": "skills/granola-meeting-ingest/SKILL.md",
+      "name": "granola-meeting-ingest",
+      "description": "Import one user-selected Granola note or transcript into the research project's bound Obsidian vault. Use for a meeting, interview, or talk already transcribed in Granola.",
+      "version": "0.0.0",
+      "license": "",
+      "creator": "",
+      "compatibility": "",
+      "allowedTools": [],
+      "tags": [],
+      "dependencies": [],
+      "modelInvocable": true,
+      "userInvocable": true,
+      "installUrl": "github:Galaxy-Dawn/claude-scholar:skills/granola-meeting-ingest",
+      "relPath": "skills/granola-meeting-ingest",
+      "verified": true,
+      "tokenCount": 851,
+      "evalSummary": {
+        "overallScore": 66,
+        "grade": "C",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 6,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 4,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 3,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 0,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-11-30T12:45:46.864Z",
+        "evaluatedVersion": "0.0.0"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 66,
+          "grade": "C",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 7,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 7,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 6,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 4,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 3,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 0,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-11-30T12:45:46.868Z",
+          "evaluatedVersion": "0.0.0"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": false,
+          "overallScore": 77,
+          "grade": "C",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 10,
+              "max": 13
+            }
+          ],
+          "evaluatedAt": "2026-11-30T12:45:46.868Z",
+          "evaluatedVersion": "0.0.0"
         }
       }
     },
@@ -2425,7 +2604,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.747Z",
+        "evaluatedAt": "2026-11-30T12:45:46.868Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -2498,7 +2677,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.748Z",
+          "evaluatedAt": "2026-11-30T12:45:46.869Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -2516,7 +2695,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.748Z",
+          "evaluatedAt": "2026-11-30T12:45:46.869Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -2604,7 +2783,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.777Z",
+        "evaluatedAt": "2026-11-30T12:45:46.901Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -2677,7 +2856,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.778Z",
+          "evaluatedAt": "2026-11-30T12:45:46.903Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -2695,7 +2874,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.778Z",
+          "evaluatedAt": "2026-11-30T12:45:46.903Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -2783,7 +2962,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.778Z",
+        "evaluatedAt": "2026-11-30T12:45:46.907Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -2856,7 +3035,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.778Z",
+          "evaluatedAt": "2026-11-30T12:45:46.907Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -2874,7 +3053,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.778Z",
+          "evaluatedAt": "2026-11-30T12:45:46.907Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -2962,7 +3141,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.813Z",
+        "evaluatedAt": "2026-11-30T12:45:47.014Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -3035,7 +3214,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.815Z",
+          "evaluatedAt": "2026-11-30T12:45:47.016Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -3053,7 +3232,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.815Z",
+          "evaluatedAt": "2026-11-30T12:45:47.016Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -3159,7 +3338,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.825Z",
+        "evaluatedAt": "2026-11-30T12:45:47.012Z",
         "evaluatedVersion": "1.0.0"
       },
       "evalSummaries": {
@@ -3232,7 +3411,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.825Z",
+          "evaluatedAt": "2026-11-30T12:45:47.015Z",
           "evaluatedVersion": "1.0.0"
         },
         "skill-best-practice": {
@@ -3250,7 +3429,7 @@
               "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.825Z",
+          "evaluatedAt": "2026-11-30T12:45:47.015Z",
           "evaluatedVersion": "1.0.0"
         }
       }
@@ -3338,7 +3517,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.860Z",
+        "evaluatedAt": "2026-11-30T12:45:47.017Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3411,7 +3590,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.861Z",
+          "evaluatedAt": "2026-11-30T12:45:47.017Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3429,7 +3608,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.861Z",
+          "evaluatedAt": "2026-11-30T12:45:47.017Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -3517,7 +3696,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.861Z",
+        "evaluatedAt": "2026-11-30T12:45:47.044Z",
         "evaluatedVersion": "5.0.2"
       },
       "evalSummaries": {
@@ -3590,7 +3769,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.861Z",
+          "evaluatedAt": "2026-11-30T12:45:47.045Z",
           "evaluatedVersion": "5.0.2"
         },
         "skill-best-practice": {
@@ -3608,7 +3787,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.861Z",
+          "evaluatedAt": "2026-11-30T12:45:47.045Z",
           "evaluatedVersion": "5.0.2"
         }
       }
@@ -3696,7 +3875,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.895Z",
+        "evaluatedAt": "2026-11-30T12:45:47.077Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -3769,7 +3948,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.896Z",
+          "evaluatedAt": "2026-11-30T12:45:47.078Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -3787,7 +3966,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.896Z",
+          "evaluatedAt": "2026-11-30T12:45:47.078Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -3875,7 +4054,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.904Z",
+        "evaluatedAt": "2026-11-30T12:45:47.099Z",
         "evaluatedVersion": "0.2.0"
       },
       "evalSummaries": {
@@ -3948,7 +4127,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.914Z",
+          "evaluatedAt": "2026-11-30T12:45:47.099Z",
           "evaluatedVersion": "0.2.0"
         },
         "skill-best-practice": {
@@ -3966,7 +4145,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.914Z",
+          "evaluatedAt": "2026-11-30T12:45:47.099Z",
           "evaluatedVersion": "0.2.0"
         }
       }
@@ -4054,7 +4233,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.916Z",
+        "evaluatedAt": "2026-11-30T12:45:47.163Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -4127,7 +4306,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.917Z",
+          "evaluatedAt": "2026-11-30T12:45:47.164Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -4145,13 +4324,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.918Z",
+          "evaluatedAt": "2026-11-30T12:45:47.164Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "63f63a1a1465d450e53c3cd8baa970391fefdf5617db9ba63e724553f5e83ad7",
+      "contentHash": "7a7303c826ef6f3efe9776220d33c8bb5a2d1814a902a217356753cdead08fbb",
       "sourcePath": "skills/obsidian-literature-workflow/SKILL.md",
       "name": "obsidian-literature-workflow",
       "description": "Use this skill for project-scoped literature review built on Sources/Papers, with synthesis landing in Knowledge, writing handoff in Writing, and the default literature canvas under Maps/literature.canvas.",
@@ -4167,9 +4346,9 @@
       "installUrl": "github:Galaxy-Dawn/claude-scholar:skills/obsidian-literature-workflow",
       "relPath": "skills/obsidian-literature-workflow",
       "verified": true,
-      "tokenCount": 382,
+      "tokenCount": 386,
       "evalSummary": {
-        "overallScore": 64,
+        "overallScore": 63,
         "grade": "D",
         "categories": [
           {
@@ -4187,7 +4366,7 @@
           {
             "id": "prompt-engineering",
             "name": "Prompt engineering",
-            "score": 8,
+            "score": 7,
             "max": 10
           },
           {
@@ -4233,7 +4412,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.930Z",
+        "evaluatedAt": "2026-11-30T12:45:47.167Z",
         "evaluatedVersion": "1.0.0"
       },
       "evalSummaries": {
@@ -4242,7 +4421,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 64,
+          "overallScore": 63,
           "grade": "D",
           "categories": [
             {
@@ -4260,7 +4439,7 @@
             {
               "id": "prompt-engineering",
               "name": "Prompt engineering",
-              "score": 8,
+              "score": 7,
               "max": 10
             },
             {
@@ -4306,7 +4485,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.931Z",
+          "evaluatedAt": "2026-11-30T12:45:47.178Z",
           "evaluatedVersion": "1.0.0"
         },
         "skill-best-practice": {
@@ -4324,7 +4503,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.931Z",
+          "evaluatedAt": "2026-11-30T12:45:47.178Z",
           "evaluatedVersion": "1.0.0"
         }
       }
@@ -4412,7 +4591,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.944Z",
+        "evaluatedAt": "2026-11-30T12:45:47.183Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -4485,7 +4664,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.944Z",
+          "evaluatedAt": "2026-11-30T12:45:47.184Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -4503,7 +4682,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.944Z",
+          "evaluatedAt": "2026-11-30T12:45:47.184Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -4591,7 +4770,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.965Z",
+        "evaluatedAt": "2026-11-30T12:45:47.223Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -4664,7 +4843,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.966Z",
+          "evaluatedAt": "2026-11-30T12:45:47.223Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -4682,7 +4861,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.966Z",
+          "evaluatedAt": "2026-11-30T12:45:47.223Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -4770,7 +4949,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:52.997Z",
+        "evaluatedAt": "2026-11-30T12:45:47.298Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -4843,7 +5022,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.998Z",
+          "evaluatedAt": "2026-11-30T12:45:47.300Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -4861,7 +5040,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:52.998Z",
+          "evaluatedAt": "2026-11-30T12:45:47.300Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -4949,7 +5128,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.070Z",
+        "evaluatedAt": "2026-11-30T12:45:47.314Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -5022,7 +5201,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.070Z",
+          "evaluatedAt": "2026-11-30T12:45:47.314Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -5040,7 +5219,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.070Z",
+          "evaluatedAt": "2026-11-30T12:45:47.314Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -5128,7 +5307,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.070Z",
+        "evaluatedAt": "2026-11-30T12:45:47.356Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -5201,7 +5380,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.070Z",
+          "evaluatedAt": "2026-11-30T12:45:47.356Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -5219,7 +5398,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.070Z",
+          "evaluatedAt": "2026-11-30T12:45:47.356Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -5307,7 +5486,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.087Z",
+        "evaluatedAt": "2026-11-30T12:45:47.395Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -5380,7 +5559,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.087Z",
+          "evaluatedAt": "2026-11-30T12:45:47.396Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -5398,7 +5577,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.087Z",
+          "evaluatedAt": "2026-11-30T12:45:47.396Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -5486,7 +5665,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.114Z",
+        "evaluatedAt": "2026-11-30T12:45:47.402Z",
         "evaluatedVersion": "0.2.0"
       },
       "evalSummaries": {
@@ -5559,7 +5738,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.116Z",
+          "evaluatedAt": "2026-11-30T12:45:47.403Z",
           "evaluatedVersion": "0.2.0"
         },
         "skill-best-practice": {
@@ -5577,7 +5756,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.116Z",
+          "evaluatedAt": "2026-11-30T12:45:47.403Z",
           "evaluatedVersion": "0.2.0"
         }
       }
@@ -5665,7 +5844,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.119Z",
+        "evaluatedAt": "2026-11-30T12:45:47.460Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -5738,7 +5917,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.121Z",
+          "evaluatedAt": "2026-11-30T12:45:47.462Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -5756,7 +5935,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.121Z",
+          "evaluatedAt": "2026-11-30T12:45:47.462Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -5851,7 +6030,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.162Z",
+        "evaluatedAt": "2026-11-30T12:45:47.462Z",
         "evaluatedVersion": "0.2.0"
       },
       "evalSummaries": {
@@ -5924,7 +6103,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.164Z",
+          "evaluatedAt": "2026-11-30T12:45:47.462Z",
           "evaluatedVersion": "0.2.0"
         },
         "skill-best-practice": {
@@ -5942,7 +6121,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.164Z",
+          "evaluatedAt": "2026-11-30T12:45:47.462Z",
           "evaluatedVersion": "0.2.0"
         }
       }
@@ -6035,7 +6214,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.165Z",
+        "evaluatedAt": "2026-11-30T12:45:47.463Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -6108,7 +6287,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.166Z",
+          "evaluatedAt": "2026-11-30T12:45:47.464Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -6126,7 +6305,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.166Z",
+          "evaluatedAt": "2026-11-30T12:45:47.464Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -6220,7 +6399,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.202Z",
+        "evaluatedAt": "2026-11-30T12:45:47.507Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -6293,7 +6472,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.202Z",
+          "evaluatedAt": "2026-11-30T12:45:47.515Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -6311,7 +6490,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.202Z",
+          "evaluatedAt": "2026-11-30T12:45:47.515Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -6399,7 +6578,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.218Z",
+        "evaluatedAt": "2026-11-30T12:45:47.517Z",
         "evaluatedVersion": "0.2.0"
       },
       "evalSummaries": {
@@ -6472,7 +6651,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.218Z",
+          "evaluatedAt": "2026-11-30T12:45:47.517Z",
           "evaluatedVersion": "0.2.0"
         },
         "skill-best-practice": {
@@ -6490,7 +6669,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.218Z",
+          "evaluatedAt": "2026-11-30T12:45:47.517Z",
           "evaluatedVersion": "0.2.0"
         }
       }
@@ -6578,7 +6757,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.235Z",
+        "evaluatedAt": "2026-11-30T12:45:47.554Z",
         "evaluatedVersion": "1.0.0"
       },
       "evalSummaries": {
@@ -6651,7 +6830,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.237Z",
+          "evaluatedAt": "2026-11-30T12:45:47.555Z",
           "evaluatedVersion": "1.0.0"
         },
         "skill-best-practice": {
@@ -6669,7 +6848,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.237Z",
+          "evaluatedAt": "2026-11-30T12:45:47.555Z",
           "evaluatedVersion": "1.0.0"
         }
       }
@@ -6757,7 +6936,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.239Z",
+        "evaluatedAt": "2026-11-30T12:45:47.557Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -6830,7 +7009,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.239Z",
+          "evaluatedAt": "2026-11-30T12:45:47.558Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -6848,7 +7027,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.239Z",
+          "evaluatedAt": "2026-11-30T12:45:47.558Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -6936,7 +7115,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.256Z",
+        "evaluatedAt": "2026-11-30T12:45:47.602Z",
         "evaluatedVersion": "0.2.0"
       },
       "evalSummaries": {
@@ -7009,7 +7188,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.260Z",
+          "evaluatedAt": "2026-11-30T12:45:47.612Z",
           "evaluatedVersion": "0.2.0"
         },
         "skill-best-practice": {
@@ -7027,7 +7206,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.260Z",
+          "evaluatedAt": "2026-11-30T12:45:47.612Z",
           "evaluatedVersion": "0.2.0"
         }
       }
@@ -7115,7 +7294,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.269Z",
+        "evaluatedAt": "2026-11-30T12:45:47.612Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -7188,7 +7367,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.284Z",
+          "evaluatedAt": "2026-11-30T12:45:47.612Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -7206,7 +7385,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.284Z",
+          "evaluatedAt": "2026-11-30T12:45:47.612Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -7294,7 +7473,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.328Z",
+        "evaluatedAt": "2026-11-30T12:45:47.612Z",
         "evaluatedVersion": "1.0.0"
       },
       "evalSummaries": {
@@ -7367,7 +7546,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.334Z",
+          "evaluatedAt": "2026-11-30T12:45:47.613Z",
           "evaluatedVersion": "1.0.0"
         },
         "skill-best-practice": {
@@ -7385,7 +7564,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.334Z",
+          "evaluatedAt": "2026-11-30T12:45:47.613Z",
           "evaluatedVersion": "1.0.0"
         }
       }
@@ -7473,7 +7652,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.334Z",
+        "evaluatedAt": "2026-11-30T12:45:47.617Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -7546,7 +7725,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.334Z",
+          "evaluatedAt": "2026-11-30T12:45:47.617Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -7564,7 +7743,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.334Z",
+          "evaluatedAt": "2026-11-30T12:45:47.617Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -7652,7 +7831,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.378Z",
+        "evaluatedAt": "2026-11-30T12:45:47.710Z",
         "evaluatedVersion": "0.1.0"
       },
       "evalSummaries": {
@@ -7725,7 +7904,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.381Z",
+          "evaluatedAt": "2026-11-30T12:45:47.712Z",
           "evaluatedVersion": "0.1.0"
         },
         "skill-best-practice": {
@@ -7743,7 +7922,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.381Z",
+          "evaluatedAt": "2026-11-30T12:45:47.712Z",
           "evaluatedVersion": "0.1.0"
         }
       }
@@ -7836,7 +8015,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.412Z",
+        "evaluatedAt": "2026-11-30T12:45:47.824Z",
         "evaluatedVersion": "1.0.0"
       },
       "evalSummaries": {
@@ -7909,7 +8088,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.416Z",
+          "evaluatedAt": "2026-11-30T12:45:47.824Z",
           "evaluatedVersion": "1.0.0"
         },
         "skill-best-practice": {
@@ -7927,7 +8106,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.416Z",
+          "evaluatedAt": "2026-11-30T12:45:47.824Z",
           "evaluatedVersion": "1.0.0"
         }
       }
@@ -8015,7 +8194,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:53.419Z",
+        "evaluatedAt": "2026-11-30T12:45:47.825Z",
         "evaluatedVersion": "0.3.0"
       },
       "evalSummaries": {
@@ -8088,7 +8267,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.419Z",
+          "evaluatedAt": "2026-11-30T12:45:47.825Z",
           "evaluatedVersion": "0.3.0"
         },
         "skill-best-practice": {
@@ -8106,7 +8285,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:53.419Z",
+          "evaluatedAt": "2026-11-30T12:45:47.825Z",
           "evaluatedVersion": "0.3.0"
         }
       }
@@ -8118,7 +8297,7 @@
       "name": "galaxy-dawn-claude-scholar-marketing",
       "description": "Marketing, growth, SEO, ASO, affiliate, sales, and conversion skills. Derived from Galaxy-Dawn/claude-scholar.",
       "author": "ASM (Galaxy-Dawn/claude-scholar)",
-      "createdAt": "2026-10-19T08:20:53.575Z",
+      "createdAt": "2026-11-30T12:45:48.035Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -8154,7 +8333,7 @@
       "name": "galaxy-dawn-claude-scholar-writing",
       "description": "Writing, editing, documentation, publishing, and content-production skills. Derived from Galaxy-Dawn/claude-scholar.",
       "author": "ASM (Galaxy-Dawn/claude-scholar)",
-      "createdAt": "2026-10-19T08:20:53.575Z",
+      "createdAt": "2026-11-30T12:45:48.035Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -8304,7 +8483,7 @@
       "name": "galaxy-dawn-claude-scholar-research",
       "description": "Research, academic, literature-review, citation, paper, and analysis skills. Derived from Galaxy-Dawn/claude-scholar.",
       "author": "ASM (Galaxy-Dawn/claude-scholar)",
-      "createdAt": "2026-10-19T08:20:53.575Z",
+      "createdAt": "2026-11-30T12:45:48.035Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -8392,6 +8571,12 @@
           "installUrl": "github:Galaxy-Dawn/claude-scholar:skills/git-workflow",
           "description": "This skill should be used when the user asks to \"create git commit\", \"manage branches\", \"follow git workflow\", \"use Conventional Commits\", \"handle merge conflicts\", or asks about git branching strategies, version control best practices, pull request workflows. Provides comprehensive Git workflow guidance for team collaboration.",
           "version": "1.2.0"
+        },
+        {
+          "name": "granola-meeting-ingest",
+          "installUrl": "github:Galaxy-Dawn/claude-scholar:skills/granola-meeting-ingest",
+          "description": "Import one user-selected Granola note or transcript into the research project's bound Obsidian vault. Use for a meeting, interview, or talk already transcribed in Granola.",
+          "version": "0.0.0"
         },
         {
           "name": "hook-development",
@@ -8598,7 +8783,7 @@
       "name": "galaxy-dawn-claude-scholar-engineering",
       "description": "Coding, debugging, testing, architecture, review, and software engineering skills. Derived from Galaxy-Dawn/claude-scholar.",
       "author": "ASM (Galaxy-Dawn/claude-scholar)",
-      "createdAt": "2026-10-19T08:20:53.575Z",
+      "createdAt": "2026-11-30T12:45:48.035Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -8784,7 +8969,7 @@
       "name": "galaxy-dawn-claude-scholar-frontend-design",
       "description": "Frontend, UI, UX, visual design, component, theme, and landing-page skills. Derived from Galaxy-Dawn/claude-scholar.",
       "author": "ASM (Galaxy-Dawn/claude-scholar)",
-      "createdAt": "2026-10-19T08:20:53.575Z",
+      "createdAt": "2026-11-30T12:45:48.035Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -8916,7 +9101,7 @@
       "name": "galaxy-dawn-claude-scholar-devops",
       "description": "Deployment, CI/CD, infrastructure, cloud, Docker, Kubernetes, and automation skills. Derived from Galaxy-Dawn/claude-scholar.",
       "author": "ASM (Galaxy-Dawn/claude-scholar)",
-      "createdAt": "2026-10-19T08:20:53.575Z",
+      "createdAt": "2026-11-30T12:45:48.035Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -9060,7 +9245,7 @@
       "name": "galaxy-dawn-claude-scholar-data-ai",
       "description": "Data, analytics, AI, model, prompt, agent, and automation skills. Derived from Galaxy-Dawn/claude-scholar.",
       "author": "ASM (Galaxy-Dawn/claude-scholar)",
-      "createdAt": "2026-10-19T08:20:53.575Z",
+      "createdAt": "2026-11-30T12:45:48.035Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -9148,6 +9333,12 @@
           "installUrl": "github:Galaxy-Dawn/claude-scholar:skills/git-workflow",
           "description": "This skill should be used when the user asks to \"create git commit\", \"manage branches\", \"follow git workflow\", \"use Conventional Commits\", \"handle merge conflicts\", or asks about git branching strategies, version control best practices, pull request workflows. Provides comprehensive Git workflow guidance for team collaboration.",
           "version": "1.2.0"
+        },
+        {
+          "name": "granola-meeting-ingest",
+          "installUrl": "github:Galaxy-Dawn/claude-scholar:skills/granola-meeting-ingest",
+          "description": "Import one user-selected Granola note or transcript into the research project's bound Obsidian vault. Use for a meeting, interview, or talk already transcribed in Granola.",
+          "version": "0.0.0"
         },
         {
           "name": "hook-development",
@@ -9354,7 +9545,7 @@
       "name": "galaxy-dawn-claude-scholar-product-business",
       "description": "Product, strategy, PRD, planning, finance, resume, and business workflow skills. Derived from Galaxy-Dawn/claude-scholar.",
       "author": "ASM (Galaxy-Dawn/claude-scholar)",
-      "createdAt": "2026-10-19T08:20:53.575Z",
+      "createdAt": "2026-11-30T12:45:48.035Z",
       "tags": [
         "repo-derived",
         "inferred",

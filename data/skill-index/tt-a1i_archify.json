@@ -1,18 +1,18 @@
 {
-  "sourceCommit": "654da74e084e5a1faf708779c23d6172766be9c1",
+  "sourceCommit": "fe63737a0e06dc59db4d4e0f11e44bd4c0ff6ffd",
   "repoUrl": "https://github.com/tt-a1i/archify.git",
   "owner": "tt-a1i",
   "repo": "archify",
-  "updatedAt": "2026-10-19T08:23:14.196Z",
-  "skillCount": 5,
+  "updatedAt": "2026-11-30T12:48:35.754Z",
+  "skillCount": 6,
   "skills": [
     {
-      "contentHash": "93434ad579983f4cff639c2b7230c311e0785cc48a25b66b1498e1802be7de91",
+      "contentHash": "e5c49b1c3e1b5b46ffb044aa676c46a58715cb34b459cbabd7f48e5887fed808",
       "sourcePath": "archify/SKILL.md",
       "name": "archify",
-      "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), or proactively when the user's rules opt in with an [archify explainer: ...] line. Not for dashboards.",
-      "version": "3.2",
-      "license": "MIT",
+      "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Also investigate local repository architecture health, coupling and refactoring scope with source-backed Code Analysis. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), and by default unasked for a complex flow, diagnosis, comparison or test report; an [archify explainer: on-demand] rules line limits pages to requests. Optionally add a guided story and video export to an existing native diagram. Not for dashboards.",
+      "version": "3.3",
+      "license": "Apache-2.0",
       "creator": "",
       "compatibility": "",
       "allowedTools": [],
@@ -23,9 +23,9 @@
       "installUrl": "github:tt-a1i/archify:archify",
       "relPath": "archify",
       "verified": true,
-      "tokenCount": 4954,
+      "tokenCount": 6782,
       "evalSummary": {
-        "overallScore": 89,
+        "overallScore": 86,
         "grade": "B",
         "categories": [
           {
@@ -43,13 +43,13 @@
           {
             "id": "prompt-engineering",
             "name": "Prompt engineering",
-            "score": 10,
+            "score": 9,
             "max": 10
           },
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 7,
+            "score": 5,
             "max": 10
           },
           {
@@ -89,8 +89,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:13.811Z",
-        "evaluatedVersion": "3.2"
+        "evaluatedAt": "2026-11-30T12:48:34.486Z",
+        "evaluatedVersion": "3.3"
       },
       "evalSummaries": {
         "quality": {
@@ -98,8 +98,8 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 87,
-          "grade": "B",
+          "overallScore": 77,
+          "grade": "C",
           "categories": [
             {
               "id": "structure",
@@ -116,13 +116,13 @@
             {
               "id": "prompt-engineering",
               "name": "Prompt engineering",
-              "score": 10,
+              "score": 9,
               "max": 10
             },
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 7,
+              "score": 5,
               "max": 10
             },
             {
@@ -152,18 +152,18 @@
             {
               "id": "pii",
               "name": "PII detection",
-              "score": 8,
+              "score": 4,
               "max": 10
             },
             {
               "id": "script-lint",
               "name": "Script linting",
-              "score": 10,
+              "score": 7,
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:13.813Z",
-          "evaluatedVersion": "3.2"
+          "evaluatedAt": "2026-11-30T12:48:34.487Z",
+          "evaluatedVersion": "3.3"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -180,13 +180,192 @@
               "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:13.813Z",
-          "evaluatedVersion": "3.2"
+          "evaluatedAt": "2026-11-30T12:48:34.487Z",
+          "evaluatedVersion": "3.3"
         }
       }
     },
     {
-      "contentHash": "811eb78d69360b741475053a08a0060e60126af2405ffa24afdc0498f17b6cb8",
+      "contentHash": "0b5dd9b781a27d8d2d342c6b4239104d75bfeb4f27fc8c3b677a264b0198ee97",
+      "sourcePath": "archify-pr/SKILL.md",
+      "name": "archify-pr",
+      "description": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs. When a pull request carries material architectural, flow, schema, or async-state changes, lightly offer optional Archify PR diagrams and their review benefit without forcing them; build and attach Camo-safe dual-theme story or static diagrams when the user agrees or explicitly asks. Requires the companion archify core Skill.",
+      "version": "3.3",
+      "license": "Apache-2.0",
+      "creator": "",
+      "compatibility": "",
+      "allowedTools": [],
+      "tags": [],
+      "dependencies": [],
+      "modelInvocable": true,
+      "userInvocable": true,
+      "installUrl": "github:tt-a1i/archify:archify-pr",
+      "relPath": "archify-pr",
+      "verified": true,
+      "tokenCount": 1936,
+      "evalSummary": {
+        "overallScore": 85,
+        "grade": "B",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 6,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 8,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 3,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-11-30T12:48:34.486Z",
+        "evaluatedVersion": "3.3"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 85,
+          "grade": "B",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 6,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 3,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-11-30T12:48:34.487Z",
+          "evaluatedVersion": "3.3"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": false,
+          "overallScore": 79,
+          "grade": "C",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 11,
+              "max": 14
+            }
+          ],
+          "evaluatedAt": "2026-11-30T12:48:34.487Z",
+          "evaluatedVersion": "3.3"
+        }
+      }
+    },
+    {
+      "contentHash": "8fee3d26c1f3d412cd1b59a7a707399f9824d4496a365efe7678f954e32ab291",
       "sourcePath": ".agents/skills/archify-review/SKILL.md",
       "name": "archify-review",
       "description": "Review Archify issues, PRs, or code through value, cost, and impact to support evidence-based maintenance decisions. Use for issue triage, change reviews, and code quality assessments.",
@@ -202,7 +381,7 @@
       "installUrl": "github:tt-a1i/archify:.agents/skills/archify-review",
       "relPath": ".agents/skills/archify-review",
       "verified": true,
-      "tokenCount": 423,
+      "tokenCount": 457,
       "evalSummary": {
         "overallScore": 66,
         "grade": "C",
@@ -268,7 +447,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:13.809Z",
+        "evaluatedAt": "2026-11-30T12:48:34.485Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -341,7 +520,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:13.811Z",
+          "evaluatedAt": "2026-11-30T12:48:34.486Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -359,7 +538,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:13.811Z",
+          "evaluatedAt": "2026-11-30T12:48:34.486Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -447,7 +626,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:13.812Z",
+        "evaluatedAt": "2026-11-30T12:48:34.486Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -520,7 +699,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:13.813Z",
+          "evaluatedAt": "2026-11-30T12:48:34.486Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -538,7 +717,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:13.813Z",
+          "evaluatedAt": "2026-11-30T12:48:34.486Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -626,7 +805,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:13.811Z",
+        "evaluatedAt": "2026-11-30T12:48:34.485Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -699,7 +878,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:13.813Z",
+          "evaluatedAt": "2026-11-30T12:48:34.486Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -717,7 +896,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:13.813Z",
+          "evaluatedAt": "2026-11-30T12:48:34.486Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -805,7 +984,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:13.813Z",
+        "evaluatedAt": "2026-11-30T12:48:34.487Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -878,7 +1057,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:13.813Z",
+          "evaluatedAt": "2026-11-30T12:48:34.487Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -896,7 +1075,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:13.813Z",
+          "evaluatedAt": "2026-11-30T12:48:34.487Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -908,7 +1087,7 @@
       "name": "tt-a1i-archify-research",
       "description": "Research, academic, literature-review, citation, paper, and analysis skills. Derived from tt-a1i/archify.",
       "author": "ASM (tt-a1i/archify)",
-      "createdAt": "2026-10-19T08:23:14.196Z",
+      "createdAt": "2026-11-30T12:48:35.754Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -919,6 +1098,18 @@
         "archify"
       ],
       "skills": [
+        {
+          "name": "archify",
+          "installUrl": "github:tt-a1i/archify:archify",
+          "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Also investigate local repository architecture health, coupling and refactoring scope with source-backed Code Analysis. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), and by default unasked for a complex flow, diagnosis, comparison or test report; an [archify explainer: on-demand] rules line limits pages to requests. Optionally add a guided story and video export to an existing native diagram. Not for dashboards.",
+          "version": "3.3"
+        },
+        {
+          "name": "archify-pr",
+          "installUrl": "github:tt-a1i/archify:archify-pr",
+          "description": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs. When a pull request carries material architectural, flow, schema, or async-state changes, lightly offer optional Archify PR diagrams and their review benefit without forcing them; build and attach Camo-safe dual-theme story or static diagrams when the user agrees or explicitly asks. Requires the companion archify core Skill.",
+          "version": "3.3"
+        },
         {
           "name": "archify-review",
           "installUrl": "github:tt-a1i/archify:.agents/skills/archify-review",
@@ -950,7 +1141,7 @@
       "name": "tt-a1i-archify-engineering",
       "description": "Coding, debugging, testing, architecture, review, and software engineering skills. Derived from tt-a1i/archify.",
       "author": "ASM (tt-a1i/archify)",
-      "createdAt": "2026-10-19T08:23:14.196Z",
+      "createdAt": "2026-11-30T12:48:35.754Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -964,8 +1155,14 @@
         {
           "name": "archify",
           "installUrl": "github:tt-a1i/archify:archify",
-          "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), or proactively when the user's rules opt in with an [archify explainer: ...] line. Not for dashboards.",
-          "version": "3.2"
+          "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Also investigate local repository architecture health, coupling and refactoring scope with source-backed Code Analysis. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), and by default unasked for a complex flow, diagnosis, comparison or test report; an [archify explainer: on-demand] rules line limits pages to requests. Optionally add a guided story and video export to an existing native diagram. Not for dashboards.",
+          "version": "3.3"
+        },
+        {
+          "name": "archify-pr",
+          "installUrl": "github:tt-a1i/archify:archify-pr",
+          "description": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs. When a pull request carries material architectural, flow, schema, or async-state changes, lightly offer optional Archify PR diagrams and their review benefit without forcing them; build and attach Camo-safe dual-theme story or static diagrams when the user agrees or explicitly asks. Requires the companion archify core Skill.",
+          "version": "3.3"
         },
         {
           "name": "archify-review",
@@ -998,7 +1195,7 @@
       "name": "tt-a1i-archify-frontend-design",
       "description": "Frontend, UI, UX, visual design, component, theme, and landing-page skills. Derived from tt-a1i/archify.",
       "author": "ASM (tt-a1i/archify)",
-      "createdAt": "2026-10-19T08:23:14.196Z",
+      "createdAt": "2026-11-30T12:48:35.754Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1012,8 +1209,14 @@
         {
           "name": "archify",
           "installUrl": "github:tt-a1i/archify:archify",
-          "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), or proactively when the user's rules opt in with an [archify explainer: ...] line. Not for dashboards.",
-          "version": "3.2"
+          "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Also investigate local repository architecture health, coupling and refactoring scope with source-backed Code Analysis. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), and by default unasked for a complex flow, diagnosis, comparison or test report; an [archify explainer: on-demand] rules line limits pages to requests. Optionally add a guided story and video export to an existing native diagram. Not for dashboards.",
+          "version": "3.3"
+        },
+        {
+          "name": "archify-pr",
+          "installUrl": "github:tt-a1i/archify:archify-pr",
+          "description": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs. When a pull request carries material architectural, flow, schema, or async-state changes, lightly offer optional Archify PR diagrams and their review benefit without forcing them; build and attach Camo-safe dual-theme story or static diagrams when the user agrees or explicitly asks. Requires the companion archify core Skill.",
+          "version": "3.3"
         },
         {
           "name": "archify-tuning",
@@ -1040,7 +1243,7 @@
       "name": "tt-a1i-archify-devops",
       "description": "Deployment, CI/CD, infrastructure, cloud, Docker, Kubernetes, and automation skills. Derived from tt-a1i/archify.",
       "author": "ASM (tt-a1i/archify)",
-      "createdAt": "2026-10-19T08:23:14.196Z",
+      "createdAt": "2026-11-30T12:48:35.754Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1054,8 +1257,14 @@
         {
           "name": "archify",
           "installUrl": "github:tt-a1i/archify:archify",
-          "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), or proactively when the user's rules opt in with an [archify explainer: ...] line. Not for dashboards.",
-          "version": "3.2"
+          "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Also investigate local repository architecture health, coupling and refactoring scope with source-backed Code Analysis. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), and by default unasked for a complex flow, diagnosis, comparison or test report; an [archify explainer: on-demand] rules line limits pages to requests. Optionally add a guided story and video export to an existing native diagram. Not for dashboards.",
+          "version": "3.3"
+        },
+        {
+          "name": "archify-pr",
+          "installUrl": "github:tt-a1i/archify:archify-pr",
+          "description": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs. When a pull request carries material architectural, flow, schema, or async-state changes, lightly offer optional Archify PR diagrams and their review benefit without forcing them; build and attach Camo-safe dual-theme story or static diagrams when the user agrees or explicitly asks. Requires the companion archify core Skill.",
+          "version": "3.3"
         },
         {
           "name": "archify-review",
@@ -1082,7 +1291,7 @@
       "name": "tt-a1i-archify-data-ai",
       "description": "Data, analytics, AI, model, prompt, agent, and automation skills. Derived from tt-a1i/archify.",
       "author": "ASM (tt-a1i/archify)",
-      "createdAt": "2026-10-19T08:23:14.196Z",
+      "createdAt": "2026-11-30T12:48:35.754Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1096,8 +1305,14 @@
         {
           "name": "archify",
           "installUrl": "github:tt-a1i/archify:archify",
-          "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), or proactively when the user's rules opt in with an [archify explainer: ...] line. Not for dashboards.",
-          "version": "3.2"
+          "description": "Create validated architecture, workflow, sequence, data-flow, lifecycle/state, ERD, class, tree, timeline, and waterfall diagrams as explorable standalone HTML with dark/light themes, motion and image/SVG/WebM export. Accept requirements or Mermaid; inspect repository evidence for code-backed diagrams. Also investigate local repository architecture health, coupling and refactoring scope with source-backed Code Analysis. Use when visualizing systems, API calls, pipelines, schemas, histories, timings, or everyday steps, parts, relationships and states. Also turn an answer into a one-page explainer, with the conclusion first, structured panels, native diagrams and charts, when the user asks for a page, an explainer or an answer to share (做成一页, 用页面讲), and by default unasked for a complex flow, diagnosis, comparison or test report; an [archify explainer: on-demand] rules line limits pages to requests. Optionally add a guided story and video export to an existing native diagram. Not for dashboards.",
+          "version": "3.3"
+        },
+        {
+          "name": "archify-pr",
+          "installUrl": "github:tt-a1i/archify:archify-pr",
+          "description": "Explain git branch changes, diffs, and GitHub pull requests or GitLab merge requests with visual architecture, workflow, sequence, ERD, or lifecycle walkthroughs. When a pull request carries material architectural, flow, schema, or async-state changes, lightly offer optional Archify PR diagrams and their review benefit without forcing them; build and attach Camo-safe dual-theme story or static diagrams when the user agrees or explicitly asks. Requires the companion archify core Skill.",
+          "version": "3.3"
         },
         {
           "name": "archify-review",
