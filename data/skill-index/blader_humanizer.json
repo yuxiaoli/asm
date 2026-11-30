@@ -1,17 +1,17 @@
 {
-  "sourceCommit": "8c307f367c91bd974002f10f2be2965d642c13df",
+  "sourceCommit": "a32f24407364c74c812b43c15926d638bee1e072",
   "repoUrl": "https://github.com/blader/humanizer.git",
   "owner": "blader",
   "repo": "humanizer",
-  "updatedAt": "2026-10-19T08:23:04.339Z",
+  "updatedAt": "2026-11-30T12:48:23.498Z",
   "skillCount": 1,
   "skills": [
     {
-      "contentHash": "0612f1dfb1672b0ea9b97e139bf1f06cabe98d8b27424fe8ff01e1fb4cc99cad",
+      "contentHash": "3013910ef5433dab12f0d2b86d9cf9e3421a253ef986518a68ef07aa29629bdc",
       "sourcePath": "SKILL.md",
       "name": "humanizer",
-      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler. Based on Wikipedia's \"Signs of AI writing.\"",
-      "version": "3.1.0",
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler.",
+      "version": "4.0.0",
       "license": "MIT",
       "creator": "",
       "compatibility": "",
@@ -23,7 +23,7 @@
       "installUrl": "github:blader/humanizer",
       "relPath": "",
       "verified": true,
-      "tokenCount": 10138,
+      "tokenCount": 10517,
       "evalSummary": {
         "overallScore": 76,
         "grade": "C",
@@ -89,8 +89,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:04.299Z",
-        "evaluatedVersion": "3.1.0"
+        "evaluatedAt": "2026-11-30T12:48:23.432Z",
+        "evaluatedVersion": "4.0.0"
       },
       "evalSummaries": {
         "quality": {
@@ -162,8 +162,8 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:04.299Z",
-          "evaluatedVersion": "3.1.0"
+          "evaluatedAt": "2026-11-30T12:48:23.432Z",
+          "evaluatedVersion": "4.0.0"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -180,8 +180,8 @@
               "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:04.299Z",
-          "evaluatedVersion": "3.1.0"
+          "evaluatedAt": "2026-11-30T12:48:23.432Z",
+          "evaluatedVersion": "4.0.0"
         }
       }
     }

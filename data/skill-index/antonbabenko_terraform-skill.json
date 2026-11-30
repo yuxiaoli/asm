@@ -1,17 +1,17 @@
 {
-  "sourceCommit": "0a3a4a66e99001347d36a41e10260a825be3ab62",
+  "sourceCommit": "f5a195992d84c8fb075b0176d666967cd07d2081",
   "repoUrl": "https://github.com/antonbabenko/terraform-skill.git",
   "owner": "antonbabenko",
   "repo": "terraform-skill",
-  "updatedAt": "2026-10-19T08:22:38.228Z",
+  "updatedAt": "2026-11-30T12:47:53.310Z",
   "skillCount": 1,
   "skills": [
     {
-      "contentHash": "70c0038375d3738b4ecfca1016add39ef48a206cbed653c9a1cb336026a5e384",
+      "contentHash": "c18afcbbafe7e714a8875b75a102f6460fad722d19573ce7adbf2a2fd1d7c863",
       "sourcePath": "skills/terraform-skill/SKILL.md",
       "name": "terraform-skill",
       "description": "Use when writing, reviewing, or debugging Terraform/OpenTofu modules, tests, CI, scans, or state ops - diagnoses failure mode (identity churn, secrets, blast radius, CI drift, state corruption) with version-aware guards.",
-      "version": "1.17.1",
+      "version": "1.18.2",
       "license": "Apache-2.0",
       "creator": "",
       "compatibility": "",
@@ -23,7 +23,7 @@
       "installUrl": "github:antonbabenko/terraform-skill:skills/terraform-skill",
       "relPath": "skills/terraform-skill",
       "verified": true,
-      "tokenCount": 4997,
+      "tokenCount": 5005,
       "evalSummary": {
         "overallScore": 81,
         "grade": "B",
@@ -89,8 +89,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:38.221Z",
-        "evaluatedVersion": "1.17.1"
+        "evaluatedAt": "2026-11-30T12:47:53.302Z",
+        "evaluatedVersion": "1.18.2"
       },
       "evalSummaries": {
         "quality": {
@@ -162,8 +162,8 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:38.221Z",
-          "evaluatedVersion": "1.17.1"
+          "evaluatedAt": "2026-11-30T12:47:53.302Z",
+          "evaluatedVersion": "1.18.2"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -180,8 +180,8 @@
               "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:38.221Z",
-          "evaluatedVersion": "1.17.1"
+          "evaluatedAt": "2026-11-30T12:47:53.302Z",
+          "evaluatedVersion": "1.18.2"
         }
       }
     }
