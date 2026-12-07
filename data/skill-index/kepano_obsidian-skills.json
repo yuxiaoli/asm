@@ -1,14 +1,14 @@
 {
-  "sourceCommit": "3ccff5338ea700537839b21900aa5358a0402c98",
+  "sourceCommit": "9c9560a870fd490b0e1a847f2c8401a50e2d931d",
   "repoUrl": "https://github.com/kepano/obsidian-skills.git",
   "owner": "kepano",
   "repo": "obsidian-skills",
-  "updatedAt": "2026-10-19T08:20:51.099Z",
-  "skillCount": 6,
+  "updatedAt": "2026-12-07T12:29:18.274Z",
+  "skillCount": 7,
   "skills": [
     {
-      "contentHash": "8669cdcc9f7b4679a49753d2d7f8ee4d90c3119305d866d6c439aa1cbacb83f3",
-      "sourcePath": "skills/defuddle/SKILL.md",
+      "contentHash": "03f6b519e691cc79290369f05305c1608c0d9f2cfd82e1a8ca430d339b9f862f",
+      "sourcePath": "plugins/obsidian/skills/defuddle/SKILL.md",
       "name": "defuddle",
       "description": "Extract clean Markdown from HTML pages with Defuddle CLI.",
       "version": "0.0.0",
@@ -20,13 +20,13 @@
       "dependencies": [],
       "modelInvocable": true,
       "userInvocable": true,
-      "installUrl": "github:kepano/obsidian-skills:skills/defuddle",
-      "relPath": "skills/defuddle",
+      "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/defuddle",
+      "relPath": "plugins/obsidian/skills/defuddle",
       "verified": true,
-      "tokenCount": 241,
+      "tokenCount": 326,
       "evalSummary": {
-        "overallScore": 57,
-        "grade": "D",
+        "overallScore": 65,
+        "grade": "C",
         "categories": [
           {
             "id": "structure",
@@ -43,19 +43,19 @@
           {
             "id": "prompt-engineering",
             "name": "Prompt engineering",
-            "score": 3,
+            "score": 5,
             "max": 10
           },
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 8,
+            "score": 9,
             "max": 10
           },
           {
             "id": "safety",
             "name": "Safety & guardrails",
-            "score": 2,
+            "score": 7,
             "max": 10
           },
           {
@@ -89,7 +89,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:51.091Z",
+        "evaluatedAt": "2026-12-07T12:29:18.262Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -98,8 +98,8 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 57,
-          "grade": "D",
+          "overallScore": 65,
+          "grade": "C",
           "categories": [
             {
               "id": "structure",
@@ -116,19 +116,19 @@
             {
               "id": "prompt-engineering",
               "name": "Prompt engineering",
-              "score": 3,
+              "score": 5,
               "max": 10
             },
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 8,
+              "score": 9,
               "max": 10
             },
             {
               "id": "safety",
               "name": "Safety & guardrails",
-              "score": 2,
+              "score": 7,
               "max": 10
             },
             {
@@ -162,7 +162,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:51.092Z",
+          "evaluatedAt": "2026-12-07T12:29:18.265Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -180,14 +180,14 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:51.092Z",
+          "evaluatedAt": "2026-12-07T12:29:18.265Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "97d1ae0728955c4203922753d5656890e5e4dd371b8306ea11884f9b510f1b85",
-      "sourcePath": "skills/json-canvas/SKILL.md",
+      "contentHash": "4db4e69eea910b598c249e41bcdda85a70856348adaf11c35371198e258d50a6",
+      "sourcePath": "plugins/obsidian/skills/json-canvas/SKILL.md",
       "name": "json-canvas",
       "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian.",
       "version": "0.0.0",
@@ -199,12 +199,12 @@
       "dependencies": [],
       "modelInvocable": true,
       "userInvocable": true,
-      "installUrl": "github:kepano/obsidian-skills:skills/json-canvas",
-      "relPath": "skills/json-canvas",
+      "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/json-canvas",
+      "relPath": "plugins/obsidian/skills/json-canvas",
       "verified": true,
-      "tokenCount": 2344,
+      "tokenCount": 2677,
       "evalSummary": {
-        "overallScore": 77,
+        "overallScore": 78,
         "grade": "C",
         "categories": [
           {
@@ -222,7 +222,7 @@
           {
             "id": "prompt-engineering",
             "name": "Prompt engineering",
-            "score": 9,
+            "score": 10,
             "max": 10
           },
           {
@@ -268,7 +268,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:51.088Z",
+        "evaluatedAt": "2026-12-07T12:29:18.262Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -277,7 +277,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 77,
+          "overallScore": 78,
           "grade": "C",
           "categories": [
             {
@@ -295,7 +295,7 @@
             {
               "id": "prompt-engineering",
               "name": "Prompt engineering",
-              "score": 9,
+              "score": 10,
               "max": 10
             },
             {
@@ -341,7 +341,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:51.092Z",
+          "evaluatedAt": "2026-12-07T12:29:18.265Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -359,14 +359,14 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:51.092Z",
+          "evaluatedAt": "2026-12-07T12:29:18.265Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "ef5666573358cd7d18e04195f3e7c473b88d3e3140c41ab59bbee01c81e9989f",
-      "sourcePath": "skills/knap/SKILL.md",
+      "contentHash": "252d2146d9acc76e1b184bd75e4212a3eae3a8b2a77ad8c578b1d8d6a813e22a",
+      "sourcePath": "plugins/obsidian/skills/knap/SKILL.md",
       "name": "knap",
       "description": "Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate Markdown files, or format Defuddle output into a note.",
       "version": "0.0.0",
@@ -378,10 +378,10 @@
       "dependencies": [],
       "modelInvocable": true,
       "userInvocable": true,
-      "installUrl": "github:kepano/obsidian-skills:skills/knap",
-      "relPath": "skills/knap",
+      "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/knap",
+      "relPath": "plugins/obsidian/skills/knap",
       "verified": true,
-      "tokenCount": 1142,
+      "tokenCount": 1202,
       "evalSummary": {
         "overallScore": 74,
         "grade": "C",
@@ -447,7 +447,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:51.088Z",
+        "evaluatedAt": "2026-12-07T12:29:18.262Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -520,7 +520,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:51.091Z",
+          "evaluatedAt": "2026-12-07T12:29:18.265Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -538,16 +538,16 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:51.091Z",
+          "evaluatedAt": "2026-12-07T12:29:18.265Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "c0037f20926c7d8591cdd040365e4c0e4c0c4146386a506f28f241faee9a27d9",
-      "sourcePath": "skills/obsidian-bases/SKILL.md",
+      "contentHash": "7a1659e2c00e7b74c8767002213dd977967ddd30dd15a7f33b693e783a4546e9",
+      "sourcePath": "plugins/obsidian/skills/obsidian-bases/SKILL.md",
       "name": "obsidian-bases",
-      "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card views, filters, or formulas in Obsidian.",
+      "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card views, kanban boards, filters, or formulas in Obsidian.",
       "version": "0.0.0",
       "license": "",
       "creator": "",
@@ -557,12 +557,12 @@
       "dependencies": [],
       "modelInvocable": true,
       "userInvocable": true,
-      "installUrl": "github:kepano/obsidian-skills:skills/obsidian-bases",
-      "relPath": "skills/obsidian-bases",
+      "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/obsidian-bases",
+      "relPath": "plugins/obsidian/skills/obsidian-bases",
       "verified": true,
-      "tokenCount": 4036,
+      "tokenCount": 5445,
       "evalSummary": {
-        "overallScore": 72,
+        "overallScore": 71,
         "grade": "C",
         "categories": [
           {
@@ -574,13 +574,13 @@
           {
             "id": "description",
             "name": "Description quality",
-            "score": 10,
+            "score": 8,
             "max": 10
           },
           {
             "id": "prompt-engineering",
             "name": "Prompt engineering",
-            "score": 6,
+            "score": 7,
             "max": 10
           },
           {
@@ -626,7 +626,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:51.092Z",
+        "evaluatedAt": "2026-12-07T12:29:18.265Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -635,7 +635,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 72,
+          "overallScore": 71,
           "grade": "C",
           "categories": [
             {
@@ -647,13 +647,13 @@
             {
               "id": "description",
               "name": "Description quality",
-              "score": 10,
+              "score": 8,
               "max": 10
             },
             {
               "id": "prompt-engineering",
               "name": "Prompt engineering",
-              "score": 6,
+              "score": 7,
               "max": 10
             },
             {
@@ -699,7 +699,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:51.093Z",
+          "evaluatedAt": "2026-12-07T12:29:18.265Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -717,14 +717,14 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:51.093Z",
+          "evaluatedAt": "2026-12-07T12:29:18.265Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "b54257cdc0e5d04488b35b0c797bfe427b24359f0848d3c73924dcacf8da6358",
-      "sourcePath": "skills/obsidian-cli/SKILL.md",
+      "contentHash": "28f66289b1cf1d245807766d4dafb6f5f76eadc986fe4a7f224da51f50aa7524",
+      "sourcePath": "plugins/obsidian/skills/obsidian-cli/SKILL.md",
       "name": "obsidian-cli",
       "description": "Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme development with commands to reload plugins, run JavaScript, capture errors, take screenshots, and inspect the DOM. Use when the user asks to interact with their Obsidian vault, manage notes, search vault content, perform vault operations from the command line, or develop and debug Obsidian plugins and themes.",
       "version": "0.0.0",
@@ -736,12 +736,12 @@
       "dependencies": [],
       "modelInvocable": true,
       "userInvocable": true,
-      "installUrl": "github:kepano/obsidian-skills:skills/obsidian-cli",
-      "relPath": "skills/obsidian-cli",
+      "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/obsidian-cli",
+      "relPath": "plugins/obsidian/skills/obsidian-cli",
       "verified": true,
-      "tokenCount": 848,
+      "tokenCount": 1827,
       "evalSummary": {
-        "overallScore": 66,
+        "overallScore": 67,
         "grade": "C",
         "categories": [
           {
@@ -765,7 +765,7 @@
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 9,
+            "score": 10,
             "max": 10
           },
           {
@@ -805,7 +805,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:51.092Z",
+        "evaluatedAt": "2026-12-07T12:29:18.265Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -814,7 +814,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 66,
+          "overallScore": 67,
           "grade": "C",
           "categories": [
             {
@@ -838,7 +838,7 @@
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 9,
+              "score": 10,
               "max": 10
             },
             {
@@ -878,7 +878,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:51.092Z",
+          "evaluatedAt": "2026-12-07T12:29:18.265Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -896,14 +896,193 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:51.092Z",
+          "evaluatedAt": "2026-12-07T12:29:18.265Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "7ad72e1f0a9081ed325e76b6402ad5de50a00e63e2341fd403a92f147234a007",
-      "sourcePath": "skills/obsidian-markdown/SKILL.md",
+      "contentHash": "8359512f18a6891436941774059cca390e9ed0b4bc754cd00826fd2d9c47f5c7",
+      "sourcePath": "plugins/obsidian/skills/obsidian-headless/SKILL.md",
+      "name": "obsidian-headless",
+      "description": "Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian Sync or Obsidian Publish on a server, in CI, or from a terminal, or change a vault's Sync or Publish settings.",
+      "version": "0.0.0",
+      "license": "",
+      "creator": "",
+      "compatibility": "",
+      "allowedTools": [],
+      "tags": [],
+      "dependencies": [],
+      "modelInvocable": true,
+      "userInvocable": true,
+      "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/obsidian-headless",
+      "relPath": "plugins/obsidian/skills/obsidian-headless",
+      "verified": true,
+      "tokenCount": 1394,
+      "evalSummary": {
+        "overallScore": 71,
+        "grade": "C",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 8,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 6,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 1,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 0,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-12-07T12:29:18.265Z",
+        "evaluatedVersion": "0.0.0"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 71,
+          "grade": "C",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 7,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 6,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 1,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 0,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-12-07T12:29:18.265Z",
+          "evaluatedVersion": "0.0.0"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": false,
+          "overallScore": 69,
+          "grade": "C",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 9,
+              "max": 13
+            }
+          ],
+          "evaluatedAt": "2026-12-07T12:29:18.265Z",
+          "evaluatedVersion": "0.0.0"
+        }
+      }
+    },
+    {
+      "contentHash": "f1c4ff5257d3f9743af797d755cabeef129f553704d5ff67ebf1239f9569f081",
+      "sourcePath": "plugins/obsidian/skills/obsidian-markdown/SKILL.md",
       "name": "obsidian-markdown",
       "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.",
       "version": "0.0.0",
@@ -915,10 +1094,10 @@
       "dependencies": [],
       "modelInvocable": true,
       "userInvocable": true,
-      "installUrl": "github:kepano/obsidian-skills:skills/obsidian-markdown",
-      "relPath": "skills/obsidian-markdown",
+      "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/obsidian-markdown",
+      "relPath": "plugins/obsidian/skills/obsidian-markdown",
       "verified": true,
-      "tokenCount": 1472,
+      "tokenCount": 1726,
       "evalSummary": {
         "overallScore": 67,
         "grade": "C",
@@ -984,7 +1163,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:51.093Z",
+        "evaluatedAt": "2026-12-07T12:29:18.265Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1057,7 +1236,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:51.093Z",
+          "evaluatedAt": "2026-12-07T12:29:18.266Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1075,7 +1254,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:51.093Z",
+          "evaluatedAt": "2026-12-07T12:29:18.266Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -1087,7 +1266,7 @@
       "name": "kepano-obsidian-skills-engineering",
       "description": "Coding, debugging, testing, architecture, review, and software engineering skills. Derived from kepano/obsidian-skills.",
       "author": "ASM (kepano/obsidian-skills)",
-      "createdAt": "2026-10-19T08:20:51.099Z",
+      "createdAt": "2026-12-07T12:29:18.274Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1100,19 +1279,19 @@
       "skills": [
         {
           "name": "defuddle",
-          "installUrl": "github:kepano/obsidian-skills:skills/defuddle",
+          "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/defuddle",
           "description": "Extract clean Markdown from HTML pages with Defuddle CLI.",
           "version": "0.0.0"
         },
         {
           "name": "knap",
-          "installUrl": "github:kepano/obsidian-skills:skills/knap",
+          "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/knap",
           "description": "Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate Markdown files, or format Defuddle output into a note.",
           "version": "0.0.0"
         },
         {
           "name": "obsidian-cli",
-          "installUrl": "github:kepano/obsidian-skills:skills/obsidian-cli",
+          "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/obsidian-cli",
           "description": "Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme development with commands to reload plugins, run JavaScript, capture errors, take screenshots, and inspect the DOM. Use when the user asks to interact with their Obsidian vault, manage notes, search vault content, perform vault operations from the command line, or develop and debug Obsidian plugins and themes.",
           "version": "0.0.0"
         }
@@ -1129,7 +1308,7 @@
       "name": "kepano-obsidian-skills-frontend-design",
       "description": "Frontend, UI, UX, visual design, component, theme, and landing-page skills. Derived from kepano/obsidian-skills.",
       "author": "ASM (kepano/obsidian-skills)",
-      "createdAt": "2026-10-19T08:20:51.099Z",
+      "createdAt": "2026-12-07T12:29:18.274Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1142,20 +1321,56 @@
       "skills": [
         {
           "name": "defuddle",
-          "installUrl": "github:kepano/obsidian-skills:skills/defuddle",
+          "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/defuddle",
           "description": "Extract clean Markdown from HTML pages with Defuddle CLI.",
           "version": "0.0.0"
         },
         {
           "name": "json-canvas",
-          "installUrl": "github:kepano/obsidian-skills:skills/json-canvas",
+          "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/json-canvas",
           "description": "Create and edit JSON Canvas files (.canvas) with nodes, edges, groups, and connections. Use when working with .canvas files, creating visual canvases, mind maps, flowcharts, or when the user mentions Canvas files in Obsidian.",
           "version": "0.0.0"
         },
         {
           "name": "obsidian-cli",
-          "installUrl": "github:kepano/obsidian-skills:skills/obsidian-cli",
+          "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/obsidian-cli",
           "description": "Interact with Obsidian vaults using the Obsidian CLI to read, create, search, and manage notes, tasks, properties, and more. Also supports plugin and theme development with commands to reload plugins, run JavaScript, capture errors, take screenshots, and inspect the DOM. Use when the user asks to interact with their Obsidian vault, manage notes, search vault content, perform vault operations from the command line, or develop and debug Obsidian plugins and themes.",
+          "version": "0.0.0"
+        }
+      ],
+      "sourceRepo": {
+        "owner": "kepano",
+        "repo": "obsidian-skills",
+        "repoUrl": "https://github.com/kepano/obsidian-skills.git"
+      },
+      "inferred": true
+    },
+    {
+      "version": 1,
+      "name": "kepano-obsidian-skills-devops",
+      "description": "Deployment, CI/CD, infrastructure, cloud, Docker, Kubernetes, and automation skills. Derived from kepano/obsidian-skills.",
+      "author": "ASM (kepano/obsidian-skills)",
+      "createdAt": "2026-12-07T12:29:18.274Z",
+      "tags": [
+        "repo-derived",
+        "inferred",
+        "devops",
+        "infra",
+        "automation",
+        "kepano",
+        "obsidian-skills"
+      ],
+      "skills": [
+        {
+          "name": "obsidian-headless",
+          "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/obsidian-headless",
+          "description": "Sync and publish Obsidian vaults from the command line with Obsidian Headless (`ob`), without the desktop app. Use when the user wants to set up or run Obsidian Sync or Obsidian Publish on a server, in CI, or from a terminal, or change a vault's Sync or Publish settings.",
+          "version": "0.0.0"
+        },
+        {
+          "name": "obsidian-markdown",
+          "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/obsidian-markdown",
+          "description": "Create and edit Obsidian Flavored Markdown with wikilinks, embeds, callouts, properties, and other Obsidian-specific syntax. Use when working with .md files in Obsidian, or when the user mentions wikilinks, callouts, frontmatter, tags, embeds, or Obsidian notes.",
           "version": "0.0.0"
         }
       ],
@@ -1171,7 +1386,7 @@
       "name": "kepano-obsidian-skills-data-ai",
       "description": "Data, analytics, AI, model, prompt, agent, and automation skills. Derived from kepano/obsidian-skills.",
       "author": "ASM (kepano/obsidian-skills)",
-      "createdAt": "2026-10-19T08:20:51.099Z",
+      "createdAt": "2026-12-07T12:29:18.274Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1184,14 +1399,14 @@
       "skills": [
         {
           "name": "knap",
-          "installUrl": "github:kepano/obsidian-skills:skills/knap",
+          "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/knap",
           "description": "Render Markdown from templates and structured data using Knap CLI. Use when the user asks to apply a Knap template, turn JSON or CSV data into notes, batch-generate Markdown files, or format Defuddle output into a note.",
           "version": "0.0.0"
         },
         {
           "name": "obsidian-bases",
-          "installUrl": "github:kepano/obsidian-skills:skills/obsidian-bases",
-          "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card views, filters, or formulas in Obsidian.",
+          "installUrl": "github:kepano/obsidian-skills:plugins/obsidian/skills/obsidian-bases",
+          "description": "Create and edit Obsidian Bases (.base files) with views, filters, formulas, and summaries. Use when working with .base files, creating database-like views of notes, or when the user mentions Bases, table views, card views, kanban boards, filters, or formulas in Obsidian.",
           "version": "0.0.0"
         }
       ],

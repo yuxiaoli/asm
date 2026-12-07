@@ -1,16 +1,16 @@
 {
-  "sourceCommit": "550fd66edff058bc73056c3416b76d69cfe865ba",
+  "sourceCommit": "bba73a8115d619bf7b48256b1bf81d5351f26463",
   "repoUrl": "https://github.com/cathrynlavery/diagram-design.git",
   "owner": "cathrynlavery",
   "repo": "diagram-design",
-  "updatedAt": "2026-10-19T08:23:10.243Z",
+  "updatedAt": "2026-12-07T12:31:34.272Z",
   "skillCount": 1,
   "skills": [
     {
-      "contentHash": "b5155b43191ab360c5d1183e86bb9c10878bb11f9b0e097126c5a9be7a322b89",
+      "contentHash": "dde0f36f05c0c1d9c3b46dce462086ac11d0790a18b6fa0162ae05d2f216357e",
       "sourcePath": "skills/diagram-design/SKILL.md",
       "name": "diagram-design",
-      "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, timeline, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph, UML class, story map, or database schema diagrams as HTML/SVG/PNG, with .drawio, Mermaid, and .excalidraw import, plus lifecycle phase maps, block decomposition trees, and onboarding guidance.",
+      "description": "Create branded architecture, architecture delta, IT current-state, flowchart, sequence, state machine, ER/data model, steps, timeline, git graph, swimlane, quadrant, radar/spider, polar chart (polar/radial lollipop), loop/flywheel, nested, tree, org chart, layer stack, exploded axonometric, axonometric plan, Venn, pyramid/funnel, treemap and marimekko, unit grid, heatmap, bar and dumbbell, waterfall, line (slopegraph, ridgeline, streamgraph, bump), Gantt and scatter charts (bubble, beeswarm, box plot), high-level, process, medallion, data flow, DP integration, DP security matrix, Sankey, fishbone, Wardley map, kanban, user journey, service blueprint, deployment, dependency graph (arc diagram), UML class, story map, database schema, SBGN, requirement traceability, event modeling, schedule network, packet structure, or procedure chart diagrams as HTML/SVG/PNG, with .drawio, Mermaid, .excalidraw, and PlantUML import, plus lifecycle phase maps, block decomposition trees, and onboarding guidance.",
       "version": "2.6",
       "license": "MIT",
       "creator": "",
@@ -23,7 +23,7 @@
       "installUrl": "github:cathrynlavery/diagram-design:skills/diagram-design",
       "relPath": "skills/diagram-design",
       "verified": true,
-      "tokenCount": 8165,
+      "tokenCount": 9593,
       "evalSummary": {
         "overallScore": 76,
         "grade": "C",
@@ -89,7 +89,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:09.930Z",
+        "evaluatedAt": "2026-12-07T12:31:33.688Z",
         "evaluatedVersion": "2.6"
       },
       "evalSummaries": {
@@ -162,7 +162,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:09.930Z",
+          "evaluatedAt": "2026-12-07T12:31:33.688Z",
           "evaluatedVersion": "2.6"
         },
         "skill-best-practice": {
@@ -180,7 +180,7 @@
               "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:09.930Z",
+          "evaluatedAt": "2026-12-07T12:31:33.688Z",
           "evaluatedVersion": "2.6"
         }
       }
