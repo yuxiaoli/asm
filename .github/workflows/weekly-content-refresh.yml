@@ -43,6 +43,7 @@ jobs:
         run: bash scripts/weekly-content-refresh.sh
         env:
           ASM_CONFIG_DIR: ${{ runner.temp }}/asm-refresh-config
+          ASM_SCAN_RECEIPT: ${{ runner.temp }}/asm-weekly-scan.json
 
       - name: Configure git identity
         if: steps.refresh.outputs.changed == 'true'
@@ -75,6 +76,12 @@ jobs:
       - name: No changes detected
         if: steps.refresh.outputs.changed != 'true'
         run: echo "No content changes detected this week."
+
+      - name: Write scan receipt to develop
+        if: ${{ always() && github.repository == 'yuxiaoli/asm' }}
+        env:
+          ASM_SCAN_RECEIPT: ${{ runner.temp }}/asm-weekly-scan.json
+        run: bash scripts/publish-weekly-scan-log.sh "$ASM_SCAN_RECEIPT"
 
   collect-provenance:
     if: ${{ inputs.collect_provenance }}

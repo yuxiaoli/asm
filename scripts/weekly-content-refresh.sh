@@ -11,6 +11,7 @@
 #
 # Environment:
 #   SKIP_INSTALL=1   skip `npm ci` (useful for local runs)
+#   ASM_SCAN_RECEIPT  when set, write a private temporary JSON receipt for Actions
 #   GITHUB_OUTPUT    when set (CI), receives `changed=true|false`
 set -euo pipefail
 
@@ -30,7 +31,11 @@ else
 fi
 
 log "Refreshing skill index (npm run preindex)"
-npm run preindex
+if [[ -n "${ASM_SCAN_RECEIPT:-}" ]]; then
+  node scripts/record-weekly-scan.mjs "$ASM_SCAN_RECEIPT"
+else
+  npm run preindex
+fi
 
 log "Refreshing repo-derived bundles (npm run refresh:repo-bundles)"
 npm run refresh:repo-bundles
