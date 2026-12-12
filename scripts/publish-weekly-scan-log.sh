@@ -37,7 +37,8 @@ for attempt in 1 2 3; do
   fi
   mkdir -p "$checkout/logs"
   cp -- "$receipt" "$checkout/$path"
-  git -C "$checkout" add -- "$path"
+  # The repository ignores logs/ by default; stage only this validated receipt.
+  git -C "$checkout" add -f -- "$path"
   git -C "$checkout" -c user.name='github-actions[bot]' \
     -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
     commit -m 'chore(logs): record weekly ASM scan'
