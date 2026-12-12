@@ -1,13 +1,13 @@
 {
-  "sourceCommit": "b8064ccfb358f0ccd212fc7fb9bb5ebf1709bb9f",
+  "sourceCommit": "1b608b6e4d759502d3987ad00b182ecfe23102b9",
   "repoUrl": "https://github.com/charlie947/voiceprint.git",
   "owner": "charlie947",
   "repo": "voiceprint",
-  "updatedAt": "2026-10-19T08:23:15.147Z",
+  "updatedAt": "2026-12-07T12:31:39.327Z",
   "skillCount": 1,
   "skills": [
     {
-      "contentHash": "bc0d77a4929405310e128ec52ef248b62ac7c9235a0c477aad42e780a6bfba73",
+      "contentHash": "73f822a13858e90e1c72889f964f057d6ddfe9ff8112f8e23ce40f9d4f3d301b",
       "sourcePath": "skill/SKILL.md",
       "name": "voiceprint",
       "description": "Use when writing an article, newsletter, blog post or long social post that must genuinely be the user's own writing. Triggers on \"voiceprint\", \"write this in my voice\", \"turn my recording into an article\", \"cut my transcript down\", \"make this actually mine\", \"write from my video\". Turns the user's own spoken words into a finished piece by cutting, never by composing.",
@@ -23,7 +23,7 @@
       "installUrl": "github:charlie947/voiceprint:skill",
       "relPath": "skill",
       "verified": true,
-      "tokenCount": 2322,
+      "tokenCount": 2366,
       "evalSummary": {
         "overallScore": 62,
         "grade": "D",
@@ -89,7 +89,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:15.145Z",
+        "evaluatedAt": "2026-12-07T12:31:39.325Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -162,7 +162,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:15.145Z",
+          "evaluatedAt": "2026-12-07T12:31:39.325Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -180,7 +180,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:15.145Z",
+          "evaluatedAt": "2026-12-07T12:31:39.326Z",
           "evaluatedVersion": "0.0.0"
         }
       }

@@ -1,13 +1,13 @@
 {
-  "sourceCommit": "49dd158d1076134a641b33efb035946536778336",
+  "sourceCommit": "b2fb44151ea2afdfc7a15b5928eff495285e2dc4",
   "repoUrl": "https://github.com/mattpocock/skills.git",
   "owner": "mattpocock",
   "repo": "skills",
-  "updatedAt": "2026-10-19T08:20:27.122Z",
-  "skillCount": 38,
+  "updatedAt": "2026-12-07T12:28:46.187Z",
+  "skillCount": 40,
   "skills": [
     {
-      "contentHash": "1371f5ce005de0992a44b137748bfb960a56948aa9871b405fe9d90b24332e3c",
+      "contentHash": "7ad2ba121e1778e1901dbeb7da76daed2c640c8c6d08800243a0bd2abe071110",
       "sourcePath": "skills/engineering/ask-matt/SKILL.md",
       "name": "ask-matt",
       "description": "Ask which skill or flow fits your situation. A router over the skills in this repo.",
@@ -23,7 +23,7 @@
       "installUrl": "github:mattpocock/skills:skills/engineering/ask-matt",
       "relPath": "skills/engineering/ask-matt",
       "verified": true,
-      "tokenCount": 3889,
+      "tokenCount": 3905,
       "evalSummary": {
         "overallScore": 60,
         "grade": "D",
@@ -89,7 +89,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.757Z",
+        "evaluatedAt": "2026-12-07T12:28:45.726Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -162,7 +162,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.758Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -180,16 +180,16 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.758Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "6cc6e47ab5022f3e45e5be0fedbb0f6e645f4f0190d6b0c51c7cd60c2d7c1d98",
+      "contentHash": "1f508d8ebbdbad8704bb24c5016094897a4ebbfe5804e370434b5e5fbeb59c4a",
       "sourcePath": "skills/in-progress/chief-of-staff/SKILL.md",
       "name": "chief-of-staff",
-      "description": "Pursue a long-running goal in a single session by co-ordinating subagents.",
+      "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
       "version": "0.0.0",
       "license": "",
       "creator": "",
@@ -202,9 +202,9 @@
       "installUrl": "github:mattpocock/skills:skills/in-progress/chief-of-staff",
       "relPath": "skills/in-progress/chief-of-staff",
       "verified": true,
-      "tokenCount": 606,
+      "tokenCount": 1455,
       "evalSummary": {
-        "overallScore": 53,
+        "overallScore": 59,
         "grade": "D",
         "categories": [
           {
@@ -228,19 +228,19 @@
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 7,
+            "score": 10,
             "max": 10
           },
           {
             "id": "safety",
             "name": "Safety & guardrails",
-            "score": 0,
+            "score": 1,
             "max": 10
           },
           {
             "id": "testability",
             "name": "Testability",
-            "score": 1,
+            "score": 3,
             "max": 10
           },
           {
@@ -268,7 +268,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.757Z",
+        "evaluatedAt": "2026-12-07T12:28:45.725Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -277,7 +277,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 53,
+          "overallScore": 59,
           "grade": "D",
           "categories": [
             {
@@ -301,19 +301,19 @@
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 7,
+              "score": 10,
               "max": 10
             },
             {
               "id": "safety",
               "name": "Safety & guardrails",
-              "score": 0,
+              "score": 1,
               "max": 10
             },
             {
               "id": "testability",
               "name": "Testability",
-              "score": 1,
+              "score": 3,
               "max": 10
             },
             {
@@ -341,7 +341,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.758Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -359,7 +359,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.758Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -447,7 +447,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.757Z",
+        "evaluatedAt": "2026-12-07T12:28:45.725Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -520,7 +520,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.758Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -538,13 +538,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.758Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "09eb147f793e4647949edd32dbad278f0554dfb56e0d46b699cd4c2c55bf0357",
+      "contentHash": "034f9ad06a221478f76139f907727782a4f30514142838136761c7b5446bb06d",
       "sourcePath": "skills/engineering/code-review/SKILL.md",
       "name": "code-review",
       "description": "Review the changes since a fixed point (commit, branch, tag, or merge-base) along two axes: Standards (does the code follow this repo's documented coding standards?) and Spec (does the code match what the originating issue/spec asked for?). Runs both reviews in parallel sub-agents and reports them side by side. Use when the user wants to review a branch, a PR, work-in-progress changes, or asks to \\\"review since X\\\".",
@@ -560,9 +560,9 @@
       "installUrl": "github:mattpocock/skills:skills/engineering/code-review",
       "relPath": "skills/engineering/code-review",
       "verified": true,
-      "tokenCount": 2115,
+      "tokenCount": 2121,
       "evalSummary": {
-        "overallScore": 63,
+        "overallScore": 64,
         "grade": "D",
         "categories": [
           {
@@ -586,7 +586,7 @@
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 9,
+            "score": 10,
             "max": 10
           },
           {
@@ -626,7 +626,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.757Z",
+        "evaluatedAt": "2026-12-07T12:28:45.725Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -635,7 +635,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 63,
+          "overallScore": 64,
           "grade": "D",
           "categories": [
             {
@@ -659,7 +659,7 @@
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 9,
+              "score": 10,
               "max": 10
             },
             {
@@ -699,7 +699,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.758Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -717,7 +717,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.758Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -805,7 +805,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.757Z",
+        "evaluatedAt": "2026-12-07T12:28:45.725Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -878,7 +878,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.758Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -896,7 +896,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.758Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -984,7 +984,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.757Z",
+        "evaluatedAt": "2026-12-07T12:28:45.725Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1057,7 +1057,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.758Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1075,13 +1075,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.758Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "7b925d7b1e341a2eeae33ad68a8a8c0ab889a38ddd22a7598e4c240e5a7556a3",
+      "contentHash": "d0ad21ef16c6d77ef309b24916c4a0fa38f54fed61b9ec07d31e6f26ac967092",
       "sourcePath": "skills/engineering/domain-modeling/SKILL.md",
       "name": "domain-modeling",
       "description": "Build and sharpen a project's domain model. Use when discussing codebase terminology, writing or editing a GLOSSARY.md, or recording or editing an ADR.",
@@ -1097,7 +1097,7 @@
       "installUrl": "github:mattpocock/skills:skills/engineering/domain-modeling",
       "relPath": "skills/engineering/domain-modeling",
       "verified": true,
-      "tokenCount": 1017,
+      "tokenCount": 1027,
       "evalSummary": {
         "overallScore": 66,
         "grade": "C",
@@ -1163,7 +1163,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.758Z",
+        "evaluatedAt": "2026-12-07T12:28:45.726Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1236,7 +1236,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.759Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1254,7 +1254,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.759Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -1342,7 +1342,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.758Z",
+        "evaluatedAt": "2026-12-07T12:28:45.726Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1415,7 +1415,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.759Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1433,7 +1433,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.759Z",
+          "evaluatedAt": "2026-12-07T12:28:45.726Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -1521,7 +1521,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.801Z",
+        "evaluatedAt": "2026-12-07T12:28:45.778Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1594,7 +1594,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.801Z",
+          "evaluatedAt": "2026-12-07T12:28:45.779Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1612,7 +1612,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.801Z",
+          "evaluatedAt": "2026-12-07T12:28:45.778Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -1700,7 +1700,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.808Z",
+        "evaluatedAt": "2026-12-07T12:28:45.778Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1773,7 +1773,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.808Z",
+          "evaluatedAt": "2026-12-07T12:28:45.778Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1791,13 +1791,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.808Z",
+          "evaluatedAt": "2026-12-07T12:28:45.778Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15",
+      "contentHash": "14aa5e1d1e8c7b39d2e6a035a330b704c509304130a9f512c15b64a1b016c8fd",
       "sourcePath": "skills/productivity/grilling/SKILL.md",
       "name": "grilling",
       "description": "Grill the user relentlessly about a plan, decision, or idea. Use when the user wants to stress-test their thinking, or uses any 'grill' trigger phrases.",
@@ -1813,9 +1813,9 @@
       "installUrl": "github:mattpocock/skills:skills/productivity/grilling",
       "relPath": "skills/productivity/grilling",
       "verified": true,
-      "tokenCount": 638,
+      "tokenCount": 586,
       "evalSummary": {
-        "overallScore": 56,
+        "overallScore": 57,
         "grade": "D",
         "categories": [
           {
@@ -1839,7 +1839,7 @@
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 6,
+            "score": 7,
             "max": 10
           },
           {
@@ -1879,7 +1879,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.801Z",
+        "evaluatedAt": "2026-12-07T12:28:45.779Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1888,7 +1888,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 56,
+          "overallScore": 57,
           "grade": "D",
           "categories": [
             {
@@ -1912,7 +1912,7 @@
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 6,
+              "score": 7,
               "max": 10
             },
             {
@@ -1952,7 +1952,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.801Z",
+          "evaluatedAt": "2026-12-07T12:28:45.785Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1970,13 +1970,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.801Z",
+          "evaluatedAt": "2026-12-07T12:28:45.785Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "4cbb043950dad2ffd3662ff1a5a0b51ae676004b5cae10e3787e8ee7a4ee69d3",
+      "contentHash": "b6976f8159ee2d55c4810f955bbf6e16183c80ffcaff6f9627c0d7b6fa96fb05",
       "sourcePath": "skills/productivity/handoff/SKILL.md",
       "name": "handoff",
       "description": "Compact the current conversation into a handoff document for another agent to pick up.",
@@ -1992,9 +1992,9 @@
       "installUrl": "github:mattpocock/skills:skills/productivity/handoff",
       "relPath": "skills/productivity/handoff",
       "verified": true,
-      "tokenCount": 277,
+      "tokenCount": 350,
       "evalSummary": {
-        "overallScore": 51,
+        "overallScore": 55,
         "grade": "D",
         "categories": [
           {
@@ -2018,186 +2018,7 @@
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 7,
-            "max": 10
-          },
-          {
-            "id": "safety",
-            "name": "Safety & guardrails",
-            "score": 2,
-            "max": 10
-          },
-          {
-            "id": "testability",
-            "name": "Testability",
-            "score": 0,
-            "max": 10
-          },
-          {
-            "id": "license",
-            "name": "License verification",
-            "score": 0,
-            "max": 10
-          },
-          {
-            "id": "naming",
-            "name": "Naming & conventions",
-            "score": 7,
-            "max": 10
-          },
-          {
-            "id": "pii",
-            "name": "PII detection",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "script-lint",
-            "name": "Script linting",
-            "score": 10,
-            "max": 10
-          }
-        ],
-        "evaluatedAt": "2026-10-19T08:20:26.818Z",
-        "evaluatedVersion": "0.0.0"
-      },
-      "evalSummaries": {
-        "quality": {
-          "providerId": "quality",
-          "providerVersion": "1.0.0",
-          "schemaVersion": 1,
-          "passed": true,
-          "overallScore": 51,
-          "grade": "D",
-          "categories": [
-            {
-              "id": "structure",
-              "name": "Structure & completeness",
-              "score": 6,
-              "max": 10
-            },
-            {
-              "id": "description",
-              "name": "Description quality",
-              "score": 7,
-              "max": 10
-            },
-            {
-              "id": "prompt-engineering",
-              "name": "Prompt engineering",
-              "score": 2,
-              "max": 10
-            },
-            {
-              "id": "context-efficiency",
-              "name": "Context efficiency",
-              "score": 7,
-              "max": 10
-            },
-            {
-              "id": "safety",
-              "name": "Safety & guardrails",
-              "score": 2,
-              "max": 10
-            },
-            {
-              "id": "testability",
-              "name": "Testability",
-              "score": 0,
-              "max": 10
-            },
-            {
-              "id": "license",
-              "name": "License verification",
-              "score": 0,
-              "max": 10
-            },
-            {
-              "id": "naming",
-              "name": "Naming & conventions",
-              "score": 7,
-              "max": 10
-            },
-            {
-              "id": "pii",
-              "name": "PII detection",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "script-lint",
-              "name": "Script linting",
-              "score": 10,
-              "max": 10
-            }
-          ],
-          "evaluatedAt": "2026-10-19T08:20:26.819Z",
-          "evaluatedVersion": "0.0.0"
-        },
-        "skill-best-practice": {
-          "providerId": "skill-best-practice",
-          "providerVersion": "1.2.0",
-          "schemaVersion": 1,
-          "passed": false,
-          "overallScore": 69,
-          "grade": "C",
-          "categories": [
-            {
-              "id": "validation",
-              "name": "Deterministic validation",
-              "score": 9,
-              "max": 13
-            }
-          ],
-          "evaluatedAt": "2026-10-19T08:20:26.819Z",
-          "evaluatedVersion": "0.0.0"
-        }
-      }
-    },
-    {
-      "contentHash": "483bdc4ccf4ac31d86ac7beeaa0d0db80313e71e120bb8c59b3196ae5decd53d",
-      "sourcePath": "skills/engineering/implement/SKILL.md",
-      "name": "implement",
-      "description": "Implement a piece of work based on a spec or set of tickets.",
-      "version": "0.0.0",
-      "license": "",
-      "creator": "",
-      "compatibility": "",
-      "allowedTools": [],
-      "tags": [],
-      "dependencies": [],
-      "modelInvocable": false,
-      "userInvocable": true,
-      "installUrl": "github:mattpocock/skills:skills/engineering/implement",
-      "relPath": "skills/engineering/implement",
-      "verified": true,
-      "tokenCount": 195,
-      "evalSummary": {
-        "overallScore": 48,
-        "grade": "F",
-        "categories": [
-          {
-            "id": "structure",
-            "name": "Structure & completeness",
-            "score": 6,
-            "max": 10
-          },
-          {
-            "id": "description",
-            "name": "Description quality",
-            "score": 4,
-            "max": 10
-          },
-          {
-            "id": "prompt-engineering",
-            "name": "Prompt engineering",
-            "score": 2,
-            "max": 10
-          },
-          {
-            "id": "context-efficiency",
-            "name": "Context efficiency",
-            "score": 5,
+            "score": 9,
             "max": 10
           },
           {
@@ -2237,7 +2058,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.827Z",
+        "evaluatedAt": "2026-12-07T12:28:45.805Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -2245,9 +2066,9 @@
           "providerId": "quality",
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
-          "passed": false,
-          "overallScore": 48,
-          "grade": "F",
+          "passed": true,
+          "overallScore": 55,
+          "grade": "D",
           "categories": [
             {
               "id": "structure",
@@ -2258,7 +2079,7 @@
             {
               "id": "description",
               "name": "Description quality",
-              "score": 4,
+              "score": 7,
               "max": 10
             },
             {
@@ -2270,7 +2091,7 @@
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 5,
+              "score": 9,
               "max": 10
             },
             {
@@ -2310,7 +2131,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.828Z",
+          "evaluatedAt": "2026-12-07T12:28:45.813Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -2328,13 +2149,192 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.828Z",
+          "evaluatedAt": "2026-12-07T12:28:45.813Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "7a22dd2e60b8fcece478ced9d2533582adf3520d695acd3ab715341535c9e56d",
+      "contentHash": "2012221c05eab3e98073ef075d67e1e9b34c2319082c79f9048fac519925727c",
+      "sourcePath": "skills/engineering/implement/SKILL.md",
+      "name": "implement",
+      "description": "Implement a piece of work based on a spec or set of tickets.",
+      "version": "0.0.0",
+      "license": "",
+      "creator": "",
+      "compatibility": "",
+      "allowedTools": [],
+      "tags": [],
+      "dependencies": [],
+      "modelInvocable": false,
+      "userInvocable": true,
+      "installUrl": "github:mattpocock/skills:skills/engineering/implement",
+      "relPath": "skills/engineering/implement",
+      "verified": true,
+      "tokenCount": 217,
+      "evalSummary": {
+        "overallScore": 50,
+        "grade": "D",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 6,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 4,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 2,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 5,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 3,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 3,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 0,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-12-07T12:28:45.813Z",
+        "evaluatedVersion": "0.0.0"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 50,
+          "grade": "D",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 6,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 4,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 2,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 5,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 3,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 3,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 0,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 7,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-12-07T12:28:45.814Z",
+          "evaluatedVersion": "0.0.0"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": false,
+          "overallScore": 69,
+          "grade": "C",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 9,
+              "max": 13
+            }
+          ],
+          "evaluatedAt": "2026-12-07T12:28:45.814Z",
+          "evaluatedVersion": "0.0.0"
+        }
+      }
+    },
+    {
+      "contentHash": "345e208863ad4a5404e0a323b2db3b1d974993e1e9f1c49b3044e835a75d3db0",
       "sourcePath": "skills/engineering/implement-spec/SKILL.md",
       "name": "implement-spec",
       "description": "Implement the result of /to-spec and /to-tickets in code.",
@@ -2350,9 +2350,9 @@
       "installUrl": "github:mattpocock/skills:skills/engineering/implement-spec",
       "relPath": "skills/engineering/implement-spec",
       "verified": true,
-      "tokenCount": 855,
+      "tokenCount": 918,
       "evalSummary": {
-        "overallScore": 58,
+        "overallScore": 62,
         "grade": "D",
         "categories": [
           {
@@ -2376,7 +2376,7 @@
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 6,
+            "score": 10,
             "max": 10
           },
           {
@@ -2416,7 +2416,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.827Z",
+        "evaluatedAt": "2026-12-07T12:28:45.813Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -2425,7 +2425,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 58,
+          "overallScore": 62,
           "grade": "D",
           "categories": [
             {
@@ -2449,7 +2449,7 @@
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 6,
+              "score": 10,
               "max": 10
             },
             {
@@ -2489,7 +2489,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.828Z",
+          "evaluatedAt": "2026-12-07T12:28:45.814Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -2507,13 +2507,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.828Z",
+          "evaluatedAt": "2026-12-07T12:28:45.814Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "552240a5ab5cec6b67c15dd1ad6e9f6962b1bca6ce870059a8c2713760c20392",
+      "contentHash": "94c7082a62baa44c612e007c2f33d5a2b71a450ee80fe5d137c2bc69ef95fa26",
       "sourcePath": "skills/engineering/improve-codebase-architecture/SKILL.md",
       "name": "improve-codebase-architecture",
       "description": "Scan a codebase for deepening opportunities, present them as a visual HTML report, then grill through whichever one you pick.",
@@ -2529,9 +2529,9 @@
       "installUrl": "github:mattpocock/skills:skills/engineering/improve-codebase-architecture",
       "relPath": "skills/engineering/improve-codebase-architecture",
       "verified": true,
-      "tokenCount": 1753,
+      "tokenCount": 1737,
       "evalSummary": {
-        "overallScore": 68,
+        "overallScore": 69,
         "grade": "C",
         "categories": [
           {
@@ -2555,7 +2555,7 @@
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 9,
+            "score": 10,
             "max": 10
           },
           {
@@ -2595,7 +2595,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.829Z",
+        "evaluatedAt": "2026-12-07T12:28:45.813Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -2604,7 +2604,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 68,
+          "overallScore": 69,
           "grade": "C",
           "categories": [
             {
@@ -2628,7 +2628,7 @@
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 9,
+              "score": 10,
               "max": 10
             },
             {
@@ -2668,7 +2668,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.830Z",
+          "evaluatedAt": "2026-12-07T12:28:45.814Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -2686,7 +2686,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.830Z",
+          "evaluatedAt": "2026-12-07T12:28:45.814Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -2774,7 +2774,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.830Z",
+        "evaluatedAt": "2026-12-07T12:28:45.815Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -2847,7 +2847,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.831Z",
+          "evaluatedAt": "2026-12-07T12:28:45.815Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -2865,7 +2865,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.831Z",
+          "evaluatedAt": "2026-12-07T12:28:45.815Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -2953,7 +2953,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.847Z",
+        "evaluatedAt": "2026-12-07T12:28:45.838Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3026,7 +3026,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.847Z",
+          "evaluatedAt": "2026-12-07T12:28:45.838Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3044,7 +3044,186 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.847Z",
+          "evaluatedAt": "2026-12-07T12:28:45.838Z",
+          "evaluatedVersion": "0.0.0"
+        }
+      }
+    },
+    {
+      "contentHash": "77d954d095ec75db277ed4e5e90e619ec5951c4be85ab2acb063dc0406a8f2e2",
+      "sourcePath": "skills/in-progress/perfect-docs/SKILL.md",
+      "name": "perfect-docs",
+      "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+      "version": "0.0.0",
+      "license": "",
+      "creator": "",
+      "compatibility": "",
+      "allowedTools": [],
+      "tags": [],
+      "dependencies": [],
+      "modelInvocable": true,
+      "userInvocable": true,
+      "installUrl": "github:mattpocock/skills:skills/in-progress/perfect-docs",
+      "relPath": "skills/in-progress/perfect-docs",
+      "verified": true,
+      "tokenCount": 1665,
+      "evalSummary": {
+        "overallScore": 64,
+        "grade": "D",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 3,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 8,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 4,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 3,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 0,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-12-07T12:28:45.839Z",
+        "evaluatedVersion": "0.0.0"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 64,
+          "grade": "D",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 7,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 3,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 4,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 3,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 0,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-12-07T12:28:45.839Z",
+          "evaluatedVersion": "0.0.0"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": false,
+          "overallScore": 69,
+          "grade": "C",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 9,
+              "max": 13
+            }
+          ],
+          "evaluatedAt": "2026-12-07T12:28:45.839Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -3132,7 +3311,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.852Z",
+        "evaluatedAt": "2026-12-07T12:28:45.846Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3205,7 +3384,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.852Z",
+          "evaluatedAt": "2026-12-07T12:28:45.852Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3223,13 +3402,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.852Z",
+          "evaluatedAt": "2026-12-07T12:28:45.852Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "714de632d116bb73f65cdb5a882db15b9369a6713b9a47c0fad827848f0bfbe3",
+      "contentHash": "04a5df3294f0af9d45607555c356cb80853ae13c6e93cfa5eb7eb8f8e22aff7a",
       "sourcePath": "skills/engineering/prototype/SKILL.md",
       "name": "prototype",
       "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
@@ -3245,7 +3424,7 @@
       "installUrl": "github:mattpocock/skills:skills/engineering/prototype",
       "relPath": "skills/engineering/prototype",
       "verified": true,
-      "tokenCount": 956,
+      "tokenCount": 852,
       "evalSummary": {
         "overallScore": 67,
         "grade": "C",
@@ -3311,7 +3490,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.860Z",
+        "evaluatedAt": "2026-12-07T12:28:45.865Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3384,7 +3563,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.860Z",
+          "evaluatedAt": "2026-12-07T12:28:45.872Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3402,13 +3581,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.860Z",
+          "evaluatedAt": "2026-12-07T12:28:45.872Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4",
+      "contentHash": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
       "sourcePath": "skills/engineering/research/SKILL.md",
       "name": "research",
       "description": "Investigate a question against high-trust primary sources and capture the findings as a Markdown file in the repo. Use when the user wants a topic researched, docs or API facts gathered, or reading legwork delegated to a background agent.",
@@ -3424,9 +3603,9 @@
       "installUrl": "github:mattpocock/skills:skills/engineering/research",
       "relPath": "skills/engineering/research",
       "verified": true,
-      "tokenCount": 253,
+      "tokenCount": 267,
       "evalSummary": {
-        "overallScore": 50,
+        "overallScore": 51,
         "grade": "D",
         "categories": [
           {
@@ -3450,7 +3629,7 @@
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 4,
+            "score": 5,
             "max": 10
           },
           {
@@ -3490,7 +3669,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.861Z",
+        "evaluatedAt": "2026-12-07T12:28:45.865Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3499,7 +3678,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 50,
+          "overallScore": 51,
           "grade": "D",
           "categories": [
             {
@@ -3523,7 +3702,7 @@
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 4,
+              "score": 5,
               "max": 10
             },
             {
@@ -3563,7 +3742,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.862Z",
+          "evaluatedAt": "2026-12-07T12:28:45.866Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3581,13 +3760,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.862Z",
+          "evaluatedAt": "2026-12-07T12:28:45.866Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "33fbc28568e3146f20fd908b12998bc0ab30aa4f4c87288199a40793efa94696",
+      "contentHash": "627dbb53d8d985bac9c0b13013e0f343ae975edd8ab0a213f6a18c649f2ff0e1",
       "sourcePath": "skills/engineering/retro/SKILL.md",
       "name": "retro",
       "description": "Conduct a retrospective on a coding session.",
@@ -3603,7 +3782,7 @@
       "installUrl": "github:mattpocock/skills:skills/engineering/retro",
       "relPath": "skills/engineering/retro",
       "verified": true,
-      "tokenCount": 1329,
+      "tokenCount": 1333,
       "evalSummary": {
         "overallScore": 68,
         "grade": "C",
@@ -3669,7 +3848,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.862Z",
+        "evaluatedAt": "2026-12-07T12:28:45.872Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3742,7 +3921,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.862Z",
+          "evaluatedAt": "2026-12-07T12:28:45.873Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3760,7 +3939,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.862Z",
+          "evaluatedAt": "2026-12-07T12:28:45.873Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -3848,7 +4027,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.868Z",
+        "evaluatedAt": "2026-12-07T12:28:45.873Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3921,7 +4100,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.869Z",
+          "evaluatedAt": "2026-12-07T12:28:45.874Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3939,13 +4118,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.869Z",
+          "evaluatedAt": "2026-12-07T12:28:45.874Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "f148858ffb7f63c03c06fca06e6fdb1d91a35c6b293244b8fdfacd5f4cc028c4",
+      "contentHash": "14c6910d9475413c7f5bc515de24d2e1534b221b0e41ef13cc3fc828b66e43f5",
       "sourcePath": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
       "name": "setup-matt-pocock-skills",
       "description": "Configure this repo for the engineering skills: set up its issue tracker, triage label vocabulary, and domain doc layout. Run once before first use of the other engineering skills.",
@@ -3961,7 +4140,7 @@
       "installUrl": "github:mattpocock/skills:skills/engineering/setup-matt-pocock-skills",
       "relPath": "skills/engineering/setup-matt-pocock-skills",
       "verified": true,
-      "tokenCount": 1988,
+      "tokenCount": 2144,
       "evalSummary": {
         "overallScore": 67,
         "grade": "C",
@@ -4027,7 +4206,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.870Z",
+        "evaluatedAt": "2026-12-07T12:28:45.875Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -4100,7 +4279,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.874Z",
+          "evaluatedAt": "2026-12-07T12:28:45.876Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -4118,7 +4297,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.874Z",
+          "evaluatedAt": "2026-12-07T12:28:45.876Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -4206,7 +4385,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.877Z",
+        "evaluatedAt": "2026-12-07T12:28:45.887Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -4279,7 +4458,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.877Z",
+          "evaluatedAt": "2026-12-07T12:28:45.901Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -4297,13 +4476,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.877Z",
+          "evaluatedAt": "2026-12-07T12:28:45.901Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "29acca66ac99d4532e2a6f0370d8125d7cba1e87c9ac66573203c75189d3e6c7",
+      "contentHash": "c7356ee122a8a60d9f95d08d4a73b1156387699f91147a16e21c45e55af65a29",
       "sourcePath": "skills/in-progress/setup-ts-deep-modules/SKILL.md",
       "name": "setup-ts-deep-modules",
       "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
@@ -4319,7 +4498,7 @@
       "installUrl": "github:mattpocock/skills:skills/in-progress/setup-ts-deep-modules",
       "relPath": "skills/in-progress/setup-ts-deep-modules",
       "verified": true,
-      "tokenCount": 2207,
+      "tokenCount": 2249,
       "evalSummary": {
         "overallScore": 73,
         "grade": "C",
@@ -4385,7 +4564,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.884Z",
+        "evaluatedAt": "2026-12-07T12:28:45.911Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -4458,7 +4637,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.891Z",
+          "evaluatedAt": "2026-12-07T12:28:45.917Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -4476,7 +4655,186 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.891Z",
+          "evaluatedAt": "2026-12-07T12:28:45.917Z",
+          "evaluatedVersion": "0.0.0"
+        }
+      }
+    },
+    {
+      "contentHash": "567326e926d5bab0548aad11effaa6aef3d4dfa1ed385af22413628f49a48285",
+      "sourcePath": "skills/in-progress/software-factory/SKILL.md",
+      "name": "software-factory",
+      "description": "Shared language for designing a software factory: the tasks it runs and the services it plugs into.",
+      "version": "0.0.0",
+      "license": "",
+      "creator": "",
+      "compatibility": "",
+      "allowedTools": [],
+      "tags": [],
+      "dependencies": [],
+      "modelInvocable": false,
+      "userInvocable": true,
+      "installUrl": "github:mattpocock/skills:skills/in-progress/software-factory",
+      "relPath": "skills/in-progress/software-factory",
+      "verified": true,
+      "tokenCount": 2178,
+      "evalSummary": {
+        "overallScore": 64,
+        "grade": "D",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 6,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 4,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 3,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 0,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-12-07T12:28:45.918Z",
+        "evaluatedVersion": "0.0.0"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 64,
+          "grade": "D",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 7,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 7,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 6,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 7,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 4,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 3,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 0,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-12-07T12:28:45.918Z",
+          "evaluatedVersion": "0.0.0"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": false,
+          "overallScore": 69,
+          "grade": "C",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 9,
+              "max": 13
+            }
+          ],
+          "evaluatedAt": "2026-12-07T12:28:45.919Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -4564,7 +4922,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.901Z",
+        "evaluatedAt": "2026-12-07T12:28:45.919Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -4637,7 +4995,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.902Z",
+          "evaluatedAt": "2026-12-07T12:28:45.920Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -4655,7 +5013,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.902Z",
+          "evaluatedAt": "2026-12-07T12:28:45.920Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -4743,7 +5101,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.901Z",
+        "evaluatedAt": "2026-12-07T12:28:45.921Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -4816,7 +5174,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.902Z",
+          "evaluatedAt": "2026-12-07T12:28:45.923Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -4834,7 +5192,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.902Z",
+          "evaluatedAt": "2026-12-07T12:28:45.923Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -4922,7 +5280,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.902Z",
+        "evaluatedAt": "2026-12-07T12:28:45.944Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -4995,7 +5353,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.903Z",
+          "evaluatedAt": "2026-12-07T12:28:45.946Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -5013,7 +5371,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.903Z",
+          "evaluatedAt": "2026-12-07T12:28:45.946Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -5101,7 +5459,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.902Z",
+        "evaluatedAt": "2026-12-07T12:28:45.972Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -5174,7 +5532,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.903Z",
+          "evaluatedAt": "2026-12-07T12:28:45.972Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -5192,13 +5550,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.903Z",
+          "evaluatedAt": "2026-12-07T12:28:45.972Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "56ec23c5b2782785d4e65bff9e315b6d3aeb4ef977c174a219e99489fada1995",
+      "contentHash": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
       "sourcePath": "skills/engineering/to-tickets/SKILL.md",
       "name": "to-tickets",
       "description": "Break a plan, spec, or the current conversation into a set of tracer-bullet tickets, each declaring its blocking edges, published to the configured tracker (edges as text in one file per ticket locally, or native blocking links on a real tracker).",
@@ -5214,7 +5572,7 @@
       "installUrl": "github:mattpocock/skills:skills/engineering/to-tickets",
       "relPath": "skills/engineering/to-tickets",
       "verified": true,
-      "tokenCount": 1774,
+      "tokenCount": 1758,
       "evalSummary": {
         "overallScore": 61,
         "grade": "D",
@@ -5280,7 +5638,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.915Z",
+        "evaluatedAt": "2026-12-07T12:28:45.972Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -5353,7 +5711,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.916Z",
+          "evaluatedAt": "2026-12-07T12:28:45.972Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -5371,7 +5729,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.916Z",
+          "evaluatedAt": "2026-12-07T12:28:45.972Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -5459,7 +5817,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.916Z",
+        "evaluatedAt": "2026-12-07T12:28:45.984Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -5532,7 +5890,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.916Z",
+          "evaluatedAt": "2026-12-07T12:28:45.984Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -5550,7 +5908,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.916Z",
+          "evaluatedAt": "2026-12-07T12:28:45.984Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -5638,7 +5996,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.932Z",
+        "evaluatedAt": "2026-12-07T12:28:45.986Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -5711,7 +6069,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.939Z",
+          "evaluatedAt": "2026-12-07T12:28:45.992Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -5729,13 +6087,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.939Z",
+          "evaluatedAt": "2026-12-07T12:28:45.992Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "9be7b478c389605a24517d27752f278933588da97a1b5921b165f455edf4c5b7",
+      "contentHash": "5faf3fc7b4beb2db8cf1f9d1e2610225f2d8d3e8fd0a7d47cf5818590ed15827",
       "sourcePath": "skills/engineering/wayfinder/SKILL.md",
       "name": "wayfinder",
       "description": "Plan a huge chunk of work (more than one agent session can hold) as a shared map of decision tickets on your issue tracker, and resolve them one at a time until the way to the destination is clear.",
@@ -5751,7 +6109,7 @@
       "installUrl": "github:mattpocock/skills:skills/engineering/wayfinder",
       "relPath": "skills/engineering/wayfinder",
       "verified": true,
-      "tokenCount": 4075,
+      "tokenCount": 4031,
       "evalSummary": {
         "overallScore": 65,
         "grade": "C",
@@ -5817,7 +6175,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.939Z",
+        "evaluatedAt": "2026-12-07T12:28:46.002Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -5890,7 +6248,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.939Z",
+          "evaluatedAt": "2026-12-07T12:28:46.003Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -5908,7 +6266,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.939Z",
+          "evaluatedAt": "2026-12-07T12:28:46.003Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -5996,7 +6354,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.940Z",
+        "evaluatedAt": "2026-12-07T12:28:46.003Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -6069,7 +6427,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.941Z",
+          "evaluatedAt": "2026-12-07T12:28:46.003Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -6087,7 +6445,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.941Z",
+          "evaluatedAt": "2026-12-07T12:28:46.003Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -6175,7 +6533,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.941Z",
+        "evaluatedAt": "2026-12-07T12:28:46.031Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -6248,7 +6606,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.946Z",
+          "evaluatedAt": "2026-12-07T12:28:46.033Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -6266,7 +6624,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.946Z",
+          "evaluatedAt": "2026-12-07T12:28:46.033Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -6354,7 +6712,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.954Z",
+        "evaluatedAt": "2026-12-07T12:28:46.034Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -6427,7 +6785,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.955Z",
+          "evaluatedAt": "2026-12-07T12:28:46.034Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -6445,7 +6803,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.955Z",
+          "evaluatedAt": "2026-12-07T12:28:46.034Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -6533,7 +6891,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.954Z",
+        "evaluatedAt": "2026-12-07T12:28:46.034Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -6606,7 +6964,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.955Z",
+          "evaluatedAt": "2026-12-07T12:28:46.035Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -6624,7 +6982,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.955Z",
+          "evaluatedAt": "2026-12-07T12:28:46.035Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -6712,7 +7070,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.972Z",
+        "evaluatedAt": "2026-12-07T12:28:46.034Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -6785,7 +7143,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.973Z",
+          "evaluatedAt": "2026-12-07T12:28:46.035Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -6803,7 +7161,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.973Z",
+          "evaluatedAt": "2026-12-07T12:28:46.035Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -6815,7 +7173,7 @@
       "name": "mattpocock-skills-writing",
       "description": "Writing, editing, documentation, publishing, and content-production skills. Derived from mattpocock/skills.",
       "author": "ASM (mattpocock/skills)",
-      "createdAt": "2026-10-19T08:20:27.122Z",
+      "createdAt": "2026-12-07T12:28:46.187Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -6836,6 +7194,12 @@
           "name": "grill-with-docs",
           "installUrl": "github:mattpocock/skills:skills/engineering/grill-with-docs",
           "description": "A relentless interview to sharpen a plan or design, which also creates docs (ADR's and glossary) as we go.",
+          "version": "0.0.0"
+        },
+        {
+          "name": "perfect-docs",
+          "installUrl": "github:mattpocock/skills:skills/in-progress/perfect-docs",
+          "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
           "version": "0.0.0"
         },
         {
@@ -6899,7 +7263,7 @@
       "name": "mattpocock-skills-research",
       "description": "Research, academic, literature-review, citation, paper, and analysis skills. Derived from mattpocock/skills.",
       "author": "ASM (mattpocock/skills)",
-      "createdAt": "2026-10-19T08:20:27.122Z",
+      "createdAt": "2026-12-07T12:28:46.187Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -6941,7 +7305,7 @@
       "name": "mattpocock-skills-engineering",
       "description": "Coding, debugging, testing, architecture, review, and software engineering skills. Derived from mattpocock/skills.",
       "author": "ASM (mattpocock/skills)",
-      "createdAt": "2026-10-19T08:20:27.122Z",
+      "createdAt": "2026-12-07T12:28:46.187Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -7013,6 +7377,12 @@
           "version": "0.0.0"
         },
         {
+          "name": "perfect-docs",
+          "installUrl": "github:mattpocock/skills:skills/in-progress/perfect-docs",
+          "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+          "version": "0.0.0"
+        },
+        {
           "name": "prototype",
           "installUrl": "github:mattpocock/skills:skills/engineering/prototype",
           "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
@@ -7061,7 +7431,7 @@
       "name": "mattpocock-skills-frontend-design",
       "description": "Frontend, UI, UX, visual design, component, theme, and landing-page skills. Derived from mattpocock/skills.",
       "author": "ASM (mattpocock/skills)",
-      "createdAt": "2026-10-19T08:20:27.122Z",
+      "createdAt": "2026-12-07T12:28:46.187Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -7109,6 +7479,12 @@
           "version": "0.0.0"
         },
         {
+          "name": "perfect-docs",
+          "installUrl": "github:mattpocock/skills:skills/in-progress/perfect-docs",
+          "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
+          "version": "0.0.0"
+        },
+        {
           "name": "prototype",
           "installUrl": "github:mattpocock/skills:skills/engineering/prototype",
           "description": "Build a throwaway prototype to answer a design question. Use when the user wants to sanity-check whether a state model or logic feels right, or explore what a UI should look like.",
@@ -7124,6 +7500,12 @@
           "name": "setup-ts-deep-modules",
           "installUrl": "github:mattpocock/skills:skills/in-progress/setup-ts-deep-modules",
           "description": "Wire dependency-cruiser into a TypeScript repo so each package is a deep module, with implementation hidden in subfolders and reachable only through its entry-point files. User-invoked.",
+          "version": "0.0.0"
+        },
+        {
+          "name": "software-factory",
+          "installUrl": "github:mattpocock/skills:skills/in-progress/software-factory",
+          "description": "Shared language for designing a software factory: the tasks it runs and the services it plugs into.",
           "version": "0.0.0"
         },
         {
@@ -7145,7 +7527,7 @@
       "name": "mattpocock-skills-devops",
       "description": "Deployment, CI/CD, infrastructure, cloud, Docker, Kubernetes, and automation skills. Derived from mattpocock/skills.",
       "author": "ASM (mattpocock/skills)",
-      "createdAt": "2026-10-19T08:20:27.122Z",
+      "createdAt": "2026-12-07T12:28:46.187Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -7172,6 +7554,12 @@
           "name": "loop-me",
           "installUrl": "github:mattpocock/skills:skills/in-progress/loop-me",
           "description": "Grill me about specs for the workflows I want to build, within this workspace.",
+          "version": "0.0.0"
+        },
+        {
+          "name": "perfect-docs",
+          "installUrl": "github:mattpocock/skills:skills/in-progress/perfect-docs",
+          "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
           "version": "0.0.0"
         },
         {
@@ -7211,7 +7599,7 @@
       "name": "mattpocock-skills-data-ai",
       "description": "Data, analytics, AI, model, prompt, agent, and automation skills. Derived from mattpocock/skills.",
       "author": "ASM (mattpocock/skills)",
-      "createdAt": "2026-10-19T08:20:27.122Z",
+      "createdAt": "2026-12-07T12:28:46.187Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -7225,7 +7613,7 @@
         {
           "name": "chief-of-staff",
           "installUrl": "github:mattpocock/skills:skills/in-progress/chief-of-staff",
-          "description": "Pursue a long-running goal in a single session by co-ordinating subagents.",
+          "description": "Delegate the work to fresh subagents and remember what it taught you in a dated wiki, so the next session picks up the thread.",
           "version": "0.0.0"
         },
         {
@@ -7274,6 +7662,12 @@
           "name": "migrate-to-shoehorn",
           "installUrl": "github:mattpocock/skills:skills/misc/migrate-to-shoehorn",
           "description": "Migrate test files from `as` type assertions to @total-typescript/shoehorn. Use when user mentions shoehorn, wants to replace `as` in tests, or needs partial test data.",
+          "version": "0.0.0"
+        },
+        {
+          "name": "perfect-docs",
+          "installUrl": "github:mattpocock/skills:skills/in-progress/perfect-docs",
+          "description": "The target state for a library's documentation site: quick starts, Learn, Guides and Reference, one home per fact, concepts taught in learning-graph order, every code example checked against the source, every export covered, rigorous cross-links, redirects for every moved URL. Use when writing, restructuring or auditing a docs site, deciding where a piece of documentation belongs, or adding a check that keeps docs true to the code.",
           "version": "0.0.0"
         },
         {
@@ -7349,7 +7743,7 @@
       "name": "mattpocock-skills-product-business",
       "description": "Product, strategy, PRD, planning, finance, resume, and business workflow skills. Derived from mattpocock/skills.",
       "author": "ASM (mattpocock/skills)",
-      "createdAt": "2026-10-19T08:20:27.122Z",
+      "createdAt": "2026-12-07T12:28:46.187Z",
       "tags": [
         "repo-derived",
         "inferred",

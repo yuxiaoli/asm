@@ -1,13 +1,13 @@
 {
-  "sourceCommit": "45c70f0f31e63c62bcb11da6c7bb3b4759dac393",
+  "sourceCommit": "f352d695cfa4c5c39d04838525f23cd9928ea50c",
   "repoUrl": "https://github.com/ivan-magda/uikit-expert-skill.git",
   "owner": "ivan-magda",
   "repo": "uikit-expert-skill",
-  "updatedAt": "2026-10-19T08:20:26.050Z",
+  "updatedAt": "2026-12-07T12:28:45.020Z",
   "skillCount": 1,
   "skills": [
     {
-      "contentHash": "3a279331030aa9938417d7938e5cacc60d1983c307cee12343cbeb4d036b077e",
+      "contentHash": "ecb440cb5ceb4cdc791be308bd04f5be732c738bd309defd8291e3d161b58395",
       "sourcePath": "uikit-expert/SKILL.md",
       "name": "uikit-expert",
       "description": "Write, review, or improve UIKit code following best practices for view controller lifecycle, Auto Layout, collection views, navigation, animation, memory management, and modern iOS 18–26 APIs. Use when building new UIKit features, refactoring existing views or view controllers, reviewing code quality, adopting modern UIKit patterns (diffable data sources, compositional layout, cell configuration), or bridging UIKit with SwiftUI. Does not cover SwiftUI-only code.",
@@ -23,7 +23,7 @@
       "installUrl": "github:ivan-magda/uikit-expert-skill:uikit-expert",
       "relPath": "uikit-expert",
       "verified": true,
-      "tokenCount": 3213,
+      "tokenCount": 4307,
       "evalSummary": {
         "overallScore": 69,
         "grade": "C",
@@ -89,7 +89,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.040Z",
+        "evaluatedAt": "2026-12-07T12:28:45.011Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -162,7 +162,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.040Z",
+          "evaluatedAt": "2026-12-07T12:28:45.011Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -180,7 +180,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.040Z",
+          "evaluatedAt": "2026-12-07T12:28:45.011Z",
           "evaluatedVersion": "0.0.0"
         }
       }

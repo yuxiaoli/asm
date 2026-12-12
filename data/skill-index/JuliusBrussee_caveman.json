@@ -1,13 +1,13 @@
 {
-  "sourceCommit": "bad48a0e1df55e05e3f52249afa35ecc1909ee76",
+  "sourceCommit": "c1b12c1771c2314a7f2ea0ec7d503f50e323f6c4",
   "repoUrl": "https://github.com/JuliusBrussee/caveman.git",
   "owner": "JuliusBrussee",
   "repo": "caveman",
-  "updatedAt": "2026-10-19T08:22:54.468Z",
+  "updatedAt": "2026-12-07T12:31:16.946Z",
   "skillCount": 22,
   "skills": [
     {
-      "contentHash": "534c0a70d4c7728815214a11e80e66cecbd2104f905f96414e6e32504381c002",
+      "contentHash": "e54e028c539db5137b332a23d1ae97fbac12b415ce294315a1796cd62e161674",
       "sourcePath": "skills/cavecrew/SKILL.md",
       "name": "cavecrew",
       "description": "When to delegate to `cavecrew-investigator` (locate code), `cavecrew-builder` (1-2 file edit) or `cavecrew-reviewer` (diff review) instead of working inline or using `Explore`. Their output is compressed, so main context lasts longer.",
@@ -23,10 +23,10 @@
       "installUrl": "github:JuliusBrussee/caveman:skills/cavecrew",
       "relPath": "skills/cavecrew",
       "verified": true,
-      "tokenCount": 1046,
+      "tokenCount": 1244,
       "evalSummary": {
-        "overallScore": 64,
-        "grade": "D",
+        "overallScore": 67,
+        "grade": "C",
         "categories": [
           {
             "id": "structure",
@@ -43,7 +43,7 @@
           {
             "id": "prompt-engineering",
             "name": "Prompt engineering",
-            "score": 5,
+            "score": 6,
             "max": 10
           },
           {
@@ -55,7 +55,7 @@
           {
             "id": "safety",
             "name": "Safety & guardrails",
-            "score": 5,
+            "score": 7,
             "max": 10
           },
           {
@@ -89,7 +89,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.179Z",
+        "evaluatedAt": "2026-12-07T12:31:16.617Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -98,8 +98,8 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 64,
-          "grade": "D",
+          "overallScore": 67,
+          "grade": "C",
           "categories": [
             {
               "id": "structure",
@@ -116,7 +116,7 @@
             {
               "id": "prompt-engineering",
               "name": "Prompt engineering",
-              "score": 5,
+              "score": 6,
               "max": 10
             },
             {
@@ -128,7 +128,7 @@
             {
               "id": "safety",
               "name": "Safety & guardrails",
-              "score": 5,
+              "score": 7,
               "max": 10
             },
             {
@@ -162,7 +162,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.180Z",
+          "evaluatedAt": "2026-12-07T12:31:16.617Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -180,7 +180,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.180Z",
+          "evaluatedAt": "2026-12-07T12:31:16.617Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -268,7 +268,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.180Z",
+        "evaluatedAt": "2026-12-07T12:31:16.617Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -341,7 +341,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.181Z",
+          "evaluatedAt": "2026-12-07T12:31:16.617Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -359,7 +359,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.181Z",
+          "evaluatedAt": "2026-12-07T12:31:16.617Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -447,7 +447,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.179Z",
+        "evaluatedAt": "2026-12-07T12:31:16.617Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -520,7 +520,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.180Z",
+          "evaluatedAt": "2026-12-07T12:31:16.617Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -538,13 +538,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.180Z",
+          "evaluatedAt": "2026-12-07T12:31:16.617Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "dd5388f085316f9f6a8b34ad906441023033596f8ac1d63b81fb20e8d3f50283",
+      "contentHash": "86c5f0331fc686400ff5d5b49298c8440fb1e7e3c5479e0483f5ec91314bfeb9",
       "sourcePath": "skills/caveman-compress/SKILL.md",
       "name": "caveman-compress",
       "description": "Compress a memory file such as CLAUDE.md or a todo list into caveman format to save input tokens, keeping a readable backup. Sends the file's text to the configured model provider. Trigger: /caveman-compress.",
@@ -560,9 +560,9 @@
       "installUrl": "github:JuliusBrussee/caveman:skills/caveman-compress",
       "relPath": "skills/caveman-compress",
       "verified": true,
-      "tokenCount": 1604,
+      "tokenCount": 1670,
       "evalSummary": {
-        "overallScore": 73,
+        "overallScore": 74,
         "grade": "C",
         "categories": [
           {
@@ -586,7 +586,7 @@
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 9,
+            "score": 10,
             "max": 10
           },
           {
@@ -626,7 +626,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.179Z",
+        "evaluatedAt": "2026-12-07T12:31:16.616Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -635,7 +635,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 73,
+          "overallScore": 74,
           "grade": "C",
           "categories": [
             {
@@ -659,7 +659,7 @@
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 9,
+              "score": 10,
               "max": 10
             },
             {
@@ -699,7 +699,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.180Z",
+          "evaluatedAt": "2026-12-07T12:31:16.617Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -717,7 +717,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.180Z",
+          "evaluatedAt": "2026-12-07T12:31:16.617Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -805,7 +805,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.181Z",
+        "evaluatedAt": "2026-12-07T12:31:16.616Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -878,7 +878,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.181Z",
+          "evaluatedAt": "2026-12-07T12:31:16.617Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -896,7 +896,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.181Z",
+          "evaluatedAt": "2026-12-07T12:31:16.617Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -984,7 +984,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.181Z",
+        "evaluatedAt": "2026-12-07T12:31:16.616Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1057,7 +1057,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.181Z",
+          "evaluatedAt": "2026-12-07T12:31:16.617Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1075,13 +1075,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.181Z",
+          "evaluatedAt": "2026-12-07T12:31:16.617Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "908f504ce45f5f8517ac7b64dc89fef57c4519d26f92b0b1843febf4b6fe2ac8",
+      "contentHash": "583e5fb5c51590ecc63ca91d9796e968e5133837be61e66b2b7d43d48d04271f",
       "sourcePath": "skills/caveman-explore/SKILL.md",
       "name": "caveman-explore",
       "description": "Read-only repository explorer for cold-start orientation, broad cross-file localization, or when a direct search failed. Skip it when the exact file or symbol is already named. Returns path:line citations only; its reads stay out of main context.",
@@ -1097,7 +1097,7 @@
       "installUrl": "github:JuliusBrussee/caveman:skills/caveman-explore",
       "relPath": "skills/caveman-explore",
       "verified": true,
-      "tokenCount": 634,
+      "tokenCount": 643,
       "evalSummary": {
         "overallScore": 55,
         "grade": "D",
@@ -1163,7 +1163,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.180Z",
+        "evaluatedAt": "2026-12-07T12:31:16.617Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1236,7 +1236,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.181Z",
+          "evaluatedAt": "2026-12-07T12:31:16.618Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1254,7 +1254,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.181Z",
+          "evaluatedAt": "2026-12-07T12:31:16.618Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -1342,7 +1342,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.181Z",
+        "evaluatedAt": "2026-12-07T12:31:16.617Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1415,7 +1415,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.181Z",
+          "evaluatedAt": "2026-12-07T12:31:16.618Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1433,7 +1433,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.181Z",
+          "evaluatedAt": "2026-12-07T12:31:16.618Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -1521,7 +1521,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.205Z",
+        "evaluatedAt": "2026-12-07T12:31:16.643Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1594,7 +1594,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.217Z",
+          "evaluatedAt": "2026-12-07T12:31:16.644Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1612,7 +1612,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.217Z",
+          "evaluatedAt": "2026-12-07T12:31:16.644Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -1700,7 +1700,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.218Z",
+        "evaluatedAt": "2026-12-07T12:31:16.668Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1773,7 +1773,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.223Z",
+          "evaluatedAt": "2026-12-07T12:31:16.669Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1791,7 +1791,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.223Z",
+          "evaluatedAt": "2026-12-07T12:31:16.669Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -1879,7 +1879,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.224Z",
+        "evaluatedAt": "2026-12-07T12:31:16.670Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1952,7 +1952,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.228Z",
+          "evaluatedAt": "2026-12-07T12:31:16.682Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1970,7 +1970,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.228Z",
+          "evaluatedAt": "2026-12-07T12:31:16.682Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -2058,7 +2058,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.223Z",
+        "evaluatedAt": "2026-12-07T12:31:16.682Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -2131,7 +2131,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.228Z",
+          "evaluatedAt": "2026-12-07T12:31:16.682Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -2149,7 +2149,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.228Z",
+          "evaluatedAt": "2026-12-07T12:31:16.682Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -2237,7 +2237,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.228Z",
+        "evaluatedAt": "2026-12-07T12:31:16.682Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -2310,7 +2310,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.229Z",
+          "evaluatedAt": "2026-12-07T12:31:16.683Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -2328,13 +2328,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.229Z",
+          "evaluatedAt": "2026-12-07T12:31:16.683Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "4632f1611a56483df7851a0dabcc1e0c1952393cd8f5d08ddeda17f81a4e1e50",
+      "contentHash": "245bf54f5b542a1746bfc8d0e32eeef32f5958e9ceeb412494052831e1d01da4",
       "sourcePath": "skills/caveman-stats/SKILL.md",
       "name": "caveman-stats",
       "description": "Show recorded output and cache-read token usage and mode attribution for the current Claude Code session, or locate the host's native usage report. Trigger: /caveman-stats.",
@@ -2350,7 +2350,7 @@
       "installUrl": "github:JuliusBrussee/caveman:skills/caveman-stats",
       "relPath": "skills/caveman-stats",
       "verified": true,
-      "tokenCount": 556,
+      "tokenCount": 604,
       "evalSummary": {
         "overallScore": 57,
         "grade": "D",
@@ -2416,7 +2416,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.233Z",
+        "evaluatedAt": "2026-12-07T12:31:16.683Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -2489,7 +2489,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.234Z",
+          "evaluatedAt": "2026-12-07T12:31:16.684Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -2507,7 +2507,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.234Z",
+          "evaluatedAt": "2026-12-07T12:31:16.684Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -2595,7 +2595,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.236Z",
+        "evaluatedAt": "2026-12-07T12:31:16.684Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -2668,7 +2668,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.236Z",
+          "evaluatedAt": "2026-12-07T12:31:16.684Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -2686,7 +2686,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.236Z",
+          "evaluatedAt": "2026-12-07T12:31:16.684Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -2774,7 +2774,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.255Z",
+        "evaluatedAt": "2026-12-07T12:31:16.708Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -2847,7 +2847,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.256Z",
+          "evaluatedAt": "2026-12-07T12:31:16.709Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -2865,7 +2865,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.256Z",
+          "evaluatedAt": "2026-12-07T12:31:16.709Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -2953,7 +2953,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.261Z",
+        "evaluatedAt": "2026-12-07T12:31:16.709Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3026,7 +3026,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.262Z",
+          "evaluatedAt": "2026-12-07T12:31:16.715Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3044,7 +3044,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.262Z",
+          "evaluatedAt": "2026-12-07T12:31:16.715Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -3132,7 +3132,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.262Z",
+        "evaluatedAt": "2026-12-07T12:31:16.722Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3205,7 +3205,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.262Z",
+          "evaluatedAt": "2026-12-07T12:31:16.728Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3223,7 +3223,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.262Z",
+          "evaluatedAt": "2026-12-07T12:31:16.728Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -3311,7 +3311,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.270Z",
+        "evaluatedAt": "2026-12-07T12:31:16.734Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3384,7 +3384,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.274Z",
+          "evaluatedAt": "2026-12-07T12:31:16.735Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3402,7 +3402,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.274Z",
+          "evaluatedAt": "2026-12-07T12:31:16.735Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -3490,7 +3490,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.279Z",
+        "evaluatedAt": "2026-12-07T12:31:16.735Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3563,7 +3563,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.281Z",
+          "evaluatedAt": "2026-12-07T12:31:16.741Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3581,7 +3581,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.281Z",
+          "evaluatedAt": "2026-12-07T12:31:16.741Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -3669,7 +3669,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.282Z",
+        "evaluatedAt": "2026-12-07T12:31:16.744Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3742,7 +3742,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.283Z",
+          "evaluatedAt": "2026-12-07T12:31:16.744Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3760,7 +3760,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.283Z",
+          "evaluatedAt": "2026-12-07T12:31:16.744Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -3848,7 +3848,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:22:54.291Z",
+        "evaluatedAt": "2026-12-07T12:31:16.744Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -3921,7 +3921,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.291Z",
+          "evaluatedAt": "2026-12-07T12:31:16.744Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -3939,7 +3939,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:22:54.291Z",
+          "evaluatedAt": "2026-12-07T12:31:16.744Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -3951,7 +3951,7 @@
       "name": "juliusbrussee-caveman-research",
       "description": "Research, academic, literature-review, citation, paper, and analysis skills. Derived from JuliusBrussee/caveman.",
       "author": "ASM (JuliusBrussee/caveman)",
-      "createdAt": "2026-10-19T08:22:54.468Z",
+      "createdAt": "2026-12-07T12:31:16.946Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -4017,7 +4017,7 @@
       "name": "juliusbrussee-caveman-engineering",
       "description": "Coding, debugging, testing, architecture, review, and software engineering skills. Derived from JuliusBrussee/caveman.",
       "author": "ASM (JuliusBrussee/caveman)",
-      "createdAt": "2026-10-19T08:22:54.468Z",
+      "createdAt": "2026-12-07T12:31:16.946Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -4095,7 +4095,7 @@
       "name": "juliusbrussee-caveman-frontend-design",
       "description": "Frontend, UI, UX, visual design, component, theme, and landing-page skills. Derived from JuliusBrussee/caveman.",
       "author": "ASM (JuliusBrussee/caveman)",
-      "createdAt": "2026-10-19T08:22:54.468Z",
+      "createdAt": "2026-12-07T12:31:16.946Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -4143,7 +4143,7 @@
       "name": "juliusbrussee-caveman-devops",
       "description": "Deployment, CI/CD, infrastructure, cloud, Docker, Kubernetes, and automation skills. Derived from JuliusBrussee/caveman.",
       "author": "ASM (JuliusBrussee/caveman)",
-      "createdAt": "2026-10-19T08:22:54.468Z",
+      "createdAt": "2026-12-07T12:31:16.946Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -4209,7 +4209,7 @@
       "name": "juliusbrussee-caveman-data-ai",
       "description": "Data, analytics, AI, model, prompt, agent, and automation skills. Derived from JuliusBrussee/caveman.",
       "author": "ASM (JuliusBrussee/caveman)",
-      "createdAt": "2026-10-19T08:22:54.468Z",
+      "createdAt": "2026-12-07T12:31:16.946Z",
       "tags": [
         "repo-derived",
         "inferred",

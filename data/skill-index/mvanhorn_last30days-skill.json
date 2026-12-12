@@ -1,17 +1,17 @@
 {
-  "sourceCommit": "13a6cc5fd1f2d8a9b8420bbba6742599b2f4a077",
+  "sourceCommit": "7b4eb89f74979945734c6c8601ef25f78e5ce476",
   "repoUrl": "https://github.com/mvanhorn/last30days-skill.git",
   "owner": "mvanhorn",
   "repo": "last30days-skill",
-  "updatedAt": "2026-10-19T08:20:50.564Z",
+  "updatedAt": "2026-12-07T12:29:17.595Z",
   "skillCount": 1,
   "skills": [
     {
-      "contentHash": "b0f888994616b81376163d0d9eb802516c4b280877d5750d5326c8ebc636ac0b",
+      "contentHash": "243f4429d45e53d45b3126278bc1c32f21e207101563b96a6048e07a04c4bd69",
       "sourcePath": "skills/last30days/SKILL.md",
       "name": "last30days",
-      "description": "Research what people actually say about any topic in the last 30 days. Pulls posts and engagement from Reddit, X, YouTube, TikTok, Hacker News, Polymarket, GitHub, and the web. Includes a doctor health check to diagnose broken or missing sources.",
-      "version": "3.28.0",
+      "description": "Research the last 30 days; doctor diagnoses broken sources.",
+      "version": "4.9.0",
       "license": "MIT",
       "creator": "",
       "compatibility": "",
@@ -29,9 +29,9 @@
       "installUrl": "github:mvanhorn/last30days-skill:skills/last30days",
       "relPath": "skills/last30days",
       "verified": true,
-      "tokenCount": 8899,
+      "tokenCount": 8920,
       "evalSummary": {
-        "overallScore": 76,
+        "overallScore": 79,
         "grade": "C",
         "categories": [
           {
@@ -61,7 +61,7 @@
           {
             "id": "safety",
             "name": "Safety & guardrails",
-            "score": 7,
+            "score": 10,
             "max": 10
           },
           {
@@ -95,8 +95,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:45.810Z",
-        "evaluatedVersion": "3.28.0"
+        "evaluatedAt": "2026-12-07T12:29:09.688Z",
+        "evaluatedVersion": "4.9.0"
       },
       "evalSummaries": {
         "quality": {
@@ -104,7 +104,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 74,
+          "overallScore": 73,
           "grade": "C",
           "categories": [
             {
@@ -134,7 +134,7 @@
             {
               "id": "safety",
               "name": "Safety & guardrails",
-              "score": 7,
+              "score": 10,
               "max": 10
             },
             {
@@ -158,7 +158,7 @@
             {
               "id": "pii",
               "name": "PII detection",
-              "score": 8,
+              "score": 4,
               "max": 10
             },
             {
@@ -168,8 +168,8 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:45.811Z",
-          "evaluatedVersion": "3.28.0"
+          "evaluatedAt": "2026-12-07T12:29:09.688Z",
+          "evaluatedVersion": "4.9.0"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -186,8 +186,8 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:45.811Z",
-          "evaluatedVersion": "3.28.0"
+          "evaluatedAt": "2026-12-07T12:29:09.688Z",
+          "evaluatedVersion": "4.9.0"
         }
       }
     }
