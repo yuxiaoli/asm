@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "source": "asm",
+  "scanner": "weekly-content-refresh/preindex",
+  "status": "success",
+  "started_at": "2026-12-28T10:41:20.539Z",
+  "finished_at": "2026-12-28T10:47:28.106Z",
+  "duration_ms": 367566,
+  "new_items": 1737,
+  "total_items": 8512
+}
