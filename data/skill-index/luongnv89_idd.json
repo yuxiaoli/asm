@@ -1,20 +1,20 @@
 {
-  "sourceCommit": "770aa36183d42e090b5db6e96ed0dafb2af32258",
+  "sourceCommit": "19979c12448884ad2d577ebcb15639d7c1d019bd",
   "repoUrl": "https://github.com/luongnv89/idd.git",
   "owner": "luongnv89",
   "repo": "idd",
-  "updatedAt": "2026-10-19T08:20:12.640Z",
+  "updatedAt": "2026-12-28T10:43:09.397Z",
   "skillCount": 8,
   "skills": [
     {
-      "contentHash": "0a5e2facb8a371ed10ebda1a4f07bc6125b0002dbe05a81ae00a25fa15bc2929",
+      "contentHash": "741b4a2cd4d4fea1e2f03ebd0eca322d6293f81203bd31b434a170bf20e847d4",
       "sourcePath": "skills/auto-pilot/SKILL.md",
       "name": "auto-pilot",
-      "description": "Run an autonomous triage-resolve-review-merge loop to auto-pilot the GitHub issue backlog, resolving everything until done with zero prompts. Don't use for single-issue work (/issue-resolver), triage (/issue-triage), or PR review (/issue-pr-review).",
-      "version": "2.9.0",
+      "description": "Run a triage-resolve-review-merge loop to auto-pilot the GitHub issue backlog until none remain or a stop condition fires, with no routine prompts. Don't use for one issue (/issue-resolver), triage (/issue-triage), or PR review (/issue-pr-review).",
+      "version": "2.13.1",
       "license": "MIT",
       "creator": "",
-      "compatibility": "Requires git and GitHub CLI (gh) with auth and push access. Requires merge permission for auto-merge. Requires issue-triage, issue-resolver, issue-analysis, and issue-pr-review to be installed from the same distribution. Optional: issue-creator for normalizing unstructured issues mid-loop.",
+      "compatibility": "",
       "allowedTools": [],
       "tags": [],
       "dependencies": [],
@@ -23,365 +23,7 @@
       "installUrl": "github:luongnv89/idd:skills/auto-pilot",
       "relPath": "skills/auto-pilot",
       "verified": true,
-      "tokenCount": 6028,
-      "evalSummary": {
-        "overallScore": 95,
-        "grade": "A",
-        "categories": [
-          {
-            "id": "structure",
-            "name": "Structure & completeness",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "description",
-            "name": "Description quality",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "prompt-engineering",
-            "name": "Prompt engineering",
-            "score": 9,
-            "max": 10
-          },
-          {
-            "id": "context-efficiency",
-            "name": "Context efficiency",
-            "score": 6,
-            "max": 10
-          },
-          {
-            "id": "safety",
-            "name": "Safety & guardrails",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "testability",
-            "name": "Testability",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "license",
-            "name": "License verification",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "naming",
-            "name": "Naming & conventions",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "pii",
-            "name": "PII detection",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "script-lint",
-            "name": "Script linting",
-            "score": 10,
-            "max": 10
-          }
-        ],
-        "evaluatedAt": "2026-10-19T08:20:11.771Z",
-        "evaluatedVersion": "2.9.0"
-      },
-      "evalSummaries": {
-        "quality": {
-          "providerId": "quality",
-          "providerVersion": "1.0.0",
-          "schemaVersion": 1,
-          "passed": true,
-          "overallScore": 95,
-          "grade": "A",
-          "categories": [
-            {
-              "id": "structure",
-              "name": "Structure & completeness",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "description",
-              "name": "Description quality",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "prompt-engineering",
-              "name": "Prompt engineering",
-              "score": 9,
-              "max": 10
-            },
-            {
-              "id": "context-efficiency",
-              "name": "Context efficiency",
-              "score": 6,
-              "max": 10
-            },
-            {
-              "id": "safety",
-              "name": "Safety & guardrails",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "testability",
-              "name": "Testability",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "license",
-              "name": "License verification",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "naming",
-              "name": "Naming & conventions",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "pii",
-              "name": "PII detection",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "script-lint",
-              "name": "Script linting",
-              "score": 10,
-              "max": 10
-            }
-          ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "2.9.0"
-        },
-        "skill-best-practice": {
-          "providerId": "skill-best-practice",
-          "providerVersion": "1.2.0",
-          "schemaVersion": 1,
-          "passed": true,
-          "overallScore": 100,
-          "grade": "A",
-          "categories": [
-            {
-              "id": "validation",
-              "name": "Deterministic validation",
-              "score": 15,
-              "max": 15
-            }
-          ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "2.9.0"
-        }
-      }
-    },
-    {
-      "contentHash": "ff883b89321438b38ad7bb17d6c1872762d86c589b462058d2aef1748d746f8c",
-      "sourcePath": "skills/init-idd/SKILL.md",
-      "name": "init-idd",
-      "description": "Generate a .idd.yml by auto-detecting a repo's stack, test runner, and size. Use to init, setup, or configure IDD Stack, or set up IDD. Don't use for editing an existing .idd.yml, creating issues (use /issue-creator), or plain git/npm init.",
-      "version": "0.5.0",
-      "license": "MIT",
-      "creator": "",
-      "compatibility": "Requires git. No GitHub CLI or authentication needed — generates a local config file only.",
-      "allowedTools": [],
-      "tags": [],
-      "dependencies": [],
-      "modelInvocable": true,
-      "userInvocable": true,
-      "installUrl": "github:luongnv89/idd:skills/init-idd",
-      "relPath": "skills/init-idd",
-      "verified": true,
-      "tokenCount": 6695,
-      "evalSummary": {
-        "overallScore": 95,
-        "grade": "A",
-        "categories": [
-          {
-            "id": "structure",
-            "name": "Structure & completeness",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "description",
-            "name": "Description quality",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "prompt-engineering",
-            "name": "Prompt engineering",
-            "score": 9,
-            "max": 10
-          },
-          {
-            "id": "context-efficiency",
-            "name": "Context efficiency",
-            "score": 6,
-            "max": 10
-          },
-          {
-            "id": "safety",
-            "name": "Safety & guardrails",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "testability",
-            "name": "Testability",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "license",
-            "name": "License verification",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "naming",
-            "name": "Naming & conventions",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "pii",
-            "name": "PII detection",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "script-lint",
-            "name": "Script linting",
-            "score": 10,
-            "max": 10
-          }
-        ],
-        "evaluatedAt": "2026-10-19T08:20:11.767Z",
-        "evaluatedVersion": "0.5.0"
-      },
-      "evalSummaries": {
-        "quality": {
-          "providerId": "quality",
-          "providerVersion": "1.0.0",
-          "schemaVersion": 1,
-          "passed": true,
-          "overallScore": 95,
-          "grade": "A",
-          "categories": [
-            {
-              "id": "structure",
-              "name": "Structure & completeness",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "description",
-              "name": "Description quality",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "prompt-engineering",
-              "name": "Prompt engineering",
-              "score": 9,
-              "max": 10
-            },
-            {
-              "id": "context-efficiency",
-              "name": "Context efficiency",
-              "score": 6,
-              "max": 10
-            },
-            {
-              "id": "safety",
-              "name": "Safety & guardrails",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "testability",
-              "name": "Testability",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "license",
-              "name": "License verification",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "naming",
-              "name": "Naming & conventions",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "pii",
-              "name": "PII detection",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "script-lint",
-              "name": "Script linting",
-              "score": 10,
-              "max": 10
-            }
-          ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "0.5.0"
-        },
-        "skill-best-practice": {
-          "providerId": "skill-best-practice",
-          "providerVersion": "1.2.0",
-          "schemaVersion": 1,
-          "passed": true,
-          "overallScore": 100,
-          "grade": "A",
-          "categories": [
-            {
-              "id": "validation",
-              "name": "Deterministic validation",
-              "score": 15,
-              "max": 15
-            }
-          ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "0.5.0"
-        }
-      }
-    },
-    {
-      "contentHash": "57c070416ba7a7649769e236d5cc2873facd270425998a72502dbb77d66fc2aa",
-      "sourcePath": "skills/issue-analysis/SKILL.md",
-      "name": "issue-analysis",
-      "description": "Analyze one GitHub issue for root cause, complexity, and risk into .idd/analysis-N.json. Use when you need to analyze or scope issue #N. Don't use for creating issues (/issue-creator), triaging (/issue-triage), or resolving (/issue-resolver).",
-      "version": "0.7.0",
-      "license": "MIT",
-      "creator": "",
-      "compatibility": "Requires git and GitHub CLI (gh) with authentication. View mode (`/issue-analysis N view`) needs only local file access — no gh required.",
-      "allowedTools": [],
-      "tags": [],
-      "dependencies": [],
-      "modelInvocable": true,
-      "userInvocable": true,
-      "installUrl": "github:luongnv89/idd:skills/issue-analysis",
-      "relPath": "skills/issue-analysis",
-      "verified": true,
-      "tokenCount": 6034,
+      "tokenCount": 4908,
       "evalSummary": {
         "overallScore": 98,
         "grade": "A",
@@ -447,187 +89,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:11.768Z",
-        "evaluatedVersion": "0.7.0"
-      },
-      "evalSummaries": {
-        "quality": {
-          "providerId": "quality",
-          "providerVersion": "1.0.0",
-          "schemaVersion": 1,
-          "passed": true,
-          "overallScore": 98,
-          "grade": "A",
-          "categories": [
-            {
-              "id": "structure",
-              "name": "Structure & completeness",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "description",
-              "name": "Description quality",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "prompt-engineering",
-              "name": "Prompt engineering",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "context-efficiency",
-              "name": "Context efficiency",
-              "score": 8,
-              "max": 10
-            },
-            {
-              "id": "safety",
-              "name": "Safety & guardrails",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "testability",
-              "name": "Testability",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "license",
-              "name": "License verification",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "naming",
-              "name": "Naming & conventions",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "pii",
-              "name": "PII detection",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "script-lint",
-              "name": "Script linting",
-              "score": 10,
-              "max": 10
-            }
-          ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "0.7.0"
-        },
-        "skill-best-practice": {
-          "providerId": "skill-best-practice",
-          "providerVersion": "1.2.0",
-          "schemaVersion": 1,
-          "passed": true,
-          "overallScore": 100,
-          "grade": "A",
-          "categories": [
-            {
-              "id": "validation",
-              "name": "Deterministic validation",
-              "score": 15,
-              "max": 15
-            }
-          ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "0.7.0"
-        }
-      }
-    },
-    {
-      "contentHash": "5d4d7525df062a747b3d905e15caab0c7f0e5d3b1ce98cab2b306730ad890989",
-      "sourcePath": "skills/issue-creator/SKILL.md",
-      "name": "issue-creator",
-      "description": "Create structured GitHub issues from text, screenshots, or lists, with acceptance criteria and preserved reporter context. Use for filing bugs/features, batch creation, or template cleanup. Don't use for resolving, triaging, or deep issue analysis.",
-      "version": "0.10.0",
-      "license": "MIT",
-      "creator": "",
-      "compatibility": "Requires git and GitHub CLI (gh) with authentication. Run `gh auth status` to verify.",
-      "allowedTools": [],
-      "tags": [],
-      "dependencies": [],
-      "modelInvocable": true,
-      "userInvocable": true,
-      "installUrl": "github:luongnv89/idd:skills/issue-creator",
-      "relPath": "skills/issue-creator",
-      "verified": true,
-      "tokenCount": 6072,
-      "evalSummary": {
-        "overallScore": 98,
-        "grade": "A",
-        "categories": [
-          {
-            "id": "structure",
-            "name": "Structure & completeness",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "description",
-            "name": "Description quality",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "prompt-engineering",
-            "name": "Prompt engineering",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "context-efficiency",
-            "name": "Context efficiency",
-            "score": 8,
-            "max": 10
-          },
-          {
-            "id": "safety",
-            "name": "Safety & guardrails",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "testability",
-            "name": "Testability",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "license",
-            "name": "License verification",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "naming",
-            "name": "Naming & conventions",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "pii",
-            "name": "PII detection",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "script-lint",
-            "name": "Script linting",
-            "score": 10,
-            "max": 10
-          }
-        ],
-        "evaluatedAt": "2026-10-19T08:20:11.767Z",
-        "evaluatedVersion": "0.10.0"
+        "evaluatedAt": "2026-12-28T10:43:07.546Z",
+        "evaluatedVersion": "2.13.1"
       },
       "evalSummaries": {
         "quality": {
@@ -699,8 +162,8 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "0.10.0"
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "2.13.1"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -713,24 +176,561 @@
             {
               "id": "validation",
               "name": "Deterministic validation",
-              "score": 15,
-              "max": 15
+              "score": 14,
+              "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "0.10.0"
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "2.13.1"
         }
       }
     },
     {
-      "contentHash": "7cf33b79596edb175b04c44d4feacf95129122ce5eb3c131fa366cf9a0dcbf46",
+      "contentHash": "89c4b37413877992655091bbdbe6ab3378835bbc58f5f48bf33ad13eb991c7cb",
+      "sourcePath": "skills/init-idd/SKILL.md",
+      "name": "init-idd",
+      "description": "Generate a .idd.yml by auto-detecting a repo's stack, test runner, and size. Use to init, setup, or configure IDD Stack, or set up IDD. Don't use for editing an existing .idd.yml, creating issues (use /issue-creator), or plain git/npm init.",
+      "version": "0.8.0",
+      "license": "MIT",
+      "creator": "",
+      "compatibility": "",
+      "allowedTools": [],
+      "tags": [],
+      "dependencies": [],
+      "modelInvocable": true,
+      "userInvocable": true,
+      "installUrl": "github:luongnv89/idd:skills/init-idd",
+      "relPath": "skills/init-idd",
+      "verified": true,
+      "tokenCount": 5016,
+      "evalSummary": {
+        "overallScore": 98,
+        "grade": "A",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 8,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-12-28T10:43:07.550Z",
+        "evaluatedVersion": "0.8.0"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 98,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "0.8.0"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 100,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 14,
+              "max": 14
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "0.8.0"
+        }
+      }
+    },
+    {
+      "contentHash": "6c3bf568e1ec40c7ab48902ba4fd3891b3afb5bd75fd7193dd141f0bba368d9d",
+      "sourcePath": "skills/issue-analysis/SKILL.md",
+      "name": "issue-analysis",
+      "description": "Analyze one GitHub issue for root cause, complexity, and risk into .idd/analysis-N.json. Use when you need to analyze or scope issue #N. Don't use for creating issues (/issue-creator), triaging (/issue-triage), or resolving (/issue-resolver).",
+      "version": "0.9.1",
+      "license": "MIT",
+      "creator": "",
+      "compatibility": "",
+      "allowedTools": [],
+      "tags": [],
+      "dependencies": [],
+      "modelInvocable": true,
+      "userInvocable": true,
+      "installUrl": "github:luongnv89/idd:skills/issue-analysis",
+      "relPath": "skills/issue-analysis",
+      "verified": true,
+      "tokenCount": 4961,
+      "evalSummary": {
+        "overallScore": 97,
+        "grade": "A",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 8,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-12-28T10:43:07.546Z",
+        "evaluatedVersion": "0.9.1"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 97,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "0.9.1"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 100,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 14,
+              "max": 14
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "0.9.1"
+        }
+      }
+    },
+    {
+      "contentHash": "af718c48694655eab8b6254b8e58482484922d56a61dc178f2cb7304030b1f6c",
+      "sourcePath": "skills/issue-creator/SKILL.md",
+      "name": "issue-creator",
+      "description": "Create structured GitHub issues from text, screenshots, or lists, with acceptance criteria and preserved reporter context. Use for filing bugs/features, batch creation, or template cleanup. Don't use for resolving, triaging, or deep issue analysis.",
+      "version": "0.12.2",
+      "license": "MIT",
+      "creator": "",
+      "compatibility": "",
+      "allowedTools": [],
+      "tags": [],
+      "dependencies": [],
+      "modelInvocable": true,
+      "userInvocable": true,
+      "installUrl": "github:luongnv89/idd:skills/issue-creator",
+      "relPath": "skills/issue-creator",
+      "verified": true,
+      "tokenCount": 4995,
+      "evalSummary": {
+        "overallScore": 98,
+        "grade": "A",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 8,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-12-28T10:43:07.545Z",
+        "evaluatedVersion": "0.12.2"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 96,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "0.12.2"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 100,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 14,
+              "max": 14
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "0.12.2"
+        }
+      }
+    },
+    {
+      "contentHash": "a3b2b5185e48c6879076277ae34ba17c8e9155f5bbcdcffc765c8951dc845fb7",
       "sourcePath": "skills/issue-pr-review/SKILL.md",
       "name": "issue-pr-review",
       "description": "Review a PR end-to-end with CI checks, fix cycles, and optional auto-merge. Use for PR review, cleanup, or readiness checks. Don't use for creating PRs, raw issue analysis, or non-PR code review.",
-      "version": "2.9.0",
+      "version": "2.17.1",
       "license": "MIT",
       "creator": "",
-      "compatibility": "Requires git and GitHub CLI (gh) with authentication. Self-contained — uses shared agents from shared/agents/.",
+      "compatibility": "",
       "allowedTools": [],
       "tags": [],
       "dependencies": [],
@@ -739,9 +739,9 @@
       "installUrl": "github:luongnv89/idd:skills/issue-pr-review",
       "relPath": "skills/issue-pr-review",
       "verified": true,
-      "tokenCount": 6957,
+      "tokenCount": 4554,
       "evalSummary": {
-        "overallScore": 95,
+        "overallScore": 97,
         "grade": "A",
         "categories": [
           {
@@ -759,13 +759,13 @@
           {
             "id": "prompt-engineering",
             "name": "Prompt engineering",
-            "score": 9,
+            "score": 10,
             "max": 10
           },
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 6,
+            "score": 7,
             "max": 10
           },
           {
@@ -805,8 +805,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:11.767Z",
-        "evaluatedVersion": "2.9.0"
+        "evaluatedAt": "2026-12-28T10:43:07.545Z",
+        "evaluatedVersion": "2.17.1"
       },
       "evalSummaries": {
         "quality": {
@@ -832,13 +832,13 @@
             {
               "id": "prompt-engineering",
               "name": "Prompt engineering",
-              "score": 9,
+              "score": 10,
               "max": 10
             },
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 6,
+              "score": 7,
               "max": 10
             },
             {
@@ -868,7 +868,7 @@
             {
               "id": "pii",
               "name": "PII detection",
-              "score": 10,
+              "score": 8,
               "max": 10
             },
             {
@@ -878,8 +878,8 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "2.9.0"
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "2.17.1"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -892,24 +892,24 @@
             {
               "id": "validation",
               "name": "Deterministic validation",
-              "score": 15,
-              "max": 15
+              "score": 14,
+              "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "2.9.0"
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "2.17.1"
         }
       }
     },
     {
-      "contentHash": "39084d7ad5aac14ae884487d285642863faa3f7d6cf30355c96ea50ec4943ffd",
+      "contentHash": "738461bd450ca1225223157fef88c3328cd63d3725643dec26f511a5725dc590",
       "sourcePath": "skills/issue-resolver/SKILL.md",
       "name": "issue-resolver",
       "description": "Create an atomic PR closing a GitHub issue end-to-end via a 6-step pipeline. Use to resolve, fix, or implement issue #N. Don't use for analysis without fixing (/issue-analysis), reviewing a PR (/issue-pr-review), or bulk backlog work (/auto-pilot).",
-      "version": "0.20.1",
+      "version": "0.27.1",
       "license": "MIT",
       "creator": "",
-      "compatibility": "Requires git and GitHub CLI (gh) with authentication and push access. Self-contained — uses shared agents from shared/agents/.",
+      "compatibility": "",
       "allowedTools": [],
       "tags": [],
       "dependencies": [],
@@ -918,9 +918,9 @@
       "installUrl": "github:luongnv89/idd:skills/issue-resolver",
       "relPath": "skills/issue-resolver",
       "verified": true,
-      "tokenCount": 6777,
+      "tokenCount": 3674,
       "evalSummary": {
-        "overallScore": 95,
+        "overallScore": 97,
         "grade": "A",
         "categories": [
           {
@@ -938,19 +938,19 @@
           {
             "id": "prompt-engineering",
             "name": "Prompt engineering",
-            "score": 9,
+            "score": 10,
             "max": 10
           },
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 6,
+            "score": 8,
             "max": 10
           },
           {
             "id": "safety",
             "name": "Safety & guardrails",
-            "score": 10,
+            "score": 9,
             "max": 10
           },
           {
@@ -984,8 +984,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:11.767Z",
-        "evaluatedVersion": "0.20.1"
+        "evaluatedAt": "2026-12-28T10:43:07.545Z",
+        "evaluatedVersion": "0.27.1"
       },
       "evalSummaries": {
         "quality": {
@@ -1011,19 +1011,19 @@
             {
               "id": "prompt-engineering",
               "name": "Prompt engineering",
-              "score": 9,
+              "score": 10,
               "max": 10
             },
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 6,
+              "score": 8,
               "max": 10
             },
             {
               "id": "safety",
               "name": "Safety & guardrails",
-              "score": 10,
+              "score": 9,
               "max": 10
             },
             {
@@ -1047,7 +1047,7 @@
             {
               "id": "pii",
               "name": "PII detection",
-              "score": 10,
+              "score": 8,
               "max": 10
             },
             {
@@ -1057,8 +1057,8 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "0.20.1"
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "0.27.1"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -1071,24 +1071,24 @@
             {
               "id": "validation",
               "name": "Deterministic validation",
-              "score": 15,
-              "max": 15
+              "score": 14,
+              "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "0.20.1"
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "0.27.1"
         }
       }
     },
     {
-      "contentHash": "b9a8a6898bfcfab9bdca160f5f094d74a4160025df2638fecc06c7da489d15f9",
+      "contentHash": "2c1410238403083afa4cab6b1c7ea4504b1ce09848c08572826b40c7438eb540",
       "sourcePath": "skills/issue-triage/SKILL.md",
       "name": "issue-triage",
       "description": "Scan open GitHub issues for dependencies, priority, parallel work, and staleness. Use to prioritize the backlog or pick what to do next. Don't use for one-issue analysis (/issue-analysis), resolving (/issue-resolver), or creating (/issue-creator).",
-      "version": "0.7.0",
+      "version": "0.9.2",
       "license": "MIT",
       "creator": "",
-      "compatibility": "Requires git and GitHub CLI (gh) with authentication. Default mode (cached view) needs only local file access — no gh required.",
+      "compatibility": "",
       "allowedTools": [],
       "tags": [],
       "dependencies": [],
@@ -1097,9 +1097,9 @@
       "installUrl": "github:luongnv89/idd:skills/issue-triage",
       "relPath": "skills/issue-triage",
       "verified": true,
-      "tokenCount": 6313,
+      "tokenCount": 5009,
       "evalSummary": {
-        "overallScore": 95,
+        "overallScore": 97,
         "grade": "A",
         "categories": [
           {
@@ -1123,7 +1123,7 @@
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 6,
+            "score": 8,
             "max": 10
           },
           {
@@ -1163,8 +1163,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:11.771Z",
-        "evaluatedVersion": "0.7.0"
+        "evaluatedAt": "2026-12-28T10:43:07.550Z",
+        "evaluatedVersion": "0.9.2"
       },
       "evalSummaries": {
         "quality": {
@@ -1172,7 +1172,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 95,
+          "overallScore": 97,
           "grade": "A",
           "categories": [
             {
@@ -1196,7 +1196,7 @@
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 6,
+              "score": 8,
               "max": 10
             },
             {
@@ -1236,8 +1236,8 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "0.7.0"
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "0.9.2"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -1250,24 +1250,24 @@
             {
               "id": "validation",
               "name": "Deterministic validation",
-              "score": 15,
-              "max": 15
+              "score": 14,
+              "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "0.7.0"
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "0.9.2"
         }
       }
     },
     {
-      "contentHash": "fc5b9485cc1eb84bce823d80bfb78486288e977db1b9b27e54fbc6e7e2dbb4b9",
+      "contentHash": "516ddaba8fb8601438cd6771dbb6dabbd8378dd955db3287e73c09b6c513520d",
       "sourcePath": "skills/plan-to-issues/SKILL.md",
       "name": "plan-to-issues",
       "description": "Convert any phased plan file, or a conversation about what to build, into labelled GitHub issues under one tracking epic mapping each issue to its source task. No plan file required. Don't use for writing plans, resolving issues, or triage.",
-      "version": "2.3.0",
+      "version": "2.5.2",
       "license": "MIT",
       "creator": "",
-      "compatibility": "Requires git and GitHub CLI (gh) with authentication (`gh auth status`), plus the sibling issue-creator skill from the same idd distribution.",
+      "compatibility": "",
       "allowedTools": [],
       "tags": [],
       "dependencies": [],
@@ -1276,9 +1276,9 @@
       "installUrl": "github:luongnv89/idd:skills/plan-to-issues",
       "relPath": "skills/plan-to-issues",
       "verified": true,
-      "tokenCount": 6972,
+      "tokenCount": 4907,
       "evalSummary": {
-        "overallScore": 94,
+        "overallScore": 97,
         "grade": "A",
         "categories": [
           {
@@ -1296,13 +1296,13 @@
           {
             "id": "prompt-engineering",
             "name": "Prompt engineering",
-            "score": 8,
+            "score": 9,
             "max": 10
           },
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
-            "score": 6,
+            "score": 8,
             "max": 10
           },
           {
@@ -1342,8 +1342,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:11.771Z",
-        "evaluatedVersion": "2.3.0"
+        "evaluatedAt": "2026-12-28T10:43:07.550Z",
+        "evaluatedVersion": "2.5.2"
       },
       "evalSummaries": {
         "quality": {
@@ -1351,7 +1351,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 94,
+          "overallScore": 97,
           "grade": "A",
           "categories": [
             {
@@ -1369,13 +1369,13 @@
             {
               "id": "prompt-engineering",
               "name": "Prompt engineering",
-              "score": 8,
+              "score": 9,
               "max": 10
             },
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
-              "score": 6,
+              "score": 8,
               "max": 10
             },
             {
@@ -1415,8 +1415,8 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "2.3.0"
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "2.5.2"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -1429,12 +1429,12 @@
             {
               "id": "validation",
               "name": "Deterministic validation",
-              "score": 15,
-              "max": 15
+              "score": 14,
+              "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:11.771Z",
-          "evaluatedVersion": "2.3.0"
+          "evaluatedAt": "2026-12-28T10:43:07.550Z",
+          "evaluatedVersion": "2.5.2"
         }
       }
     }
@@ -1445,7 +1445,7 @@
       "name": "luongnv89-idd-research",
       "description": "Research, academic, literature-review, citation, paper, and analysis skills. Derived from luongnv89/idd.",
       "author": "ASM (luongnv89/idd)",
-      "createdAt": "2026-10-19T08:20:12.640Z",
+      "createdAt": "2026-12-28T10:43:09.397Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1459,38 +1459,38 @@
         {
           "name": "auto-pilot",
           "installUrl": "github:luongnv89/idd:skills/auto-pilot",
-          "description": "Run an autonomous triage-resolve-review-merge loop to auto-pilot the GitHub issue backlog, resolving everything until done with zero prompts. Don't use for single-issue work (/issue-resolver), triage (/issue-triage), or PR review (/issue-pr-review).",
-          "version": "2.9.0"
+          "description": "Run a triage-resolve-review-merge loop to auto-pilot the GitHub issue backlog until none remain or a stop condition fires, with no routine prompts. Don't use for one issue (/issue-resolver), triage (/issue-triage), or PR review (/issue-pr-review).",
+          "version": "2.13.1"
         },
         {
           "name": "issue-analysis",
           "installUrl": "github:luongnv89/idd:skills/issue-analysis",
           "description": "Analyze one GitHub issue for root cause, complexity, and risk into .idd/analysis-N.json. Use when you need to analyze or scope issue #N. Don't use for creating issues (/issue-creator), triaging (/issue-triage), or resolving (/issue-resolver).",
-          "version": "0.7.0"
+          "version": "0.9.1"
         },
         {
           "name": "issue-creator",
           "installUrl": "github:luongnv89/idd:skills/issue-creator",
           "description": "Create structured GitHub issues from text, screenshots, or lists, with acceptance criteria and preserved reporter context. Use for filing bugs/features, batch creation, or template cleanup. Don't use for resolving, triaging, or deep issue analysis.",
-          "version": "0.10.0"
+          "version": "0.12.2"
         },
         {
           "name": "issue-pr-review",
           "installUrl": "github:luongnv89/idd:skills/issue-pr-review",
           "description": "Review a PR end-to-end with CI checks, fix cycles, and optional auto-merge. Use for PR review, cleanup, or readiness checks. Don't use for creating PRs, raw issue analysis, or non-PR code review.",
-          "version": "2.9.0"
+          "version": "2.17.1"
         },
         {
           "name": "issue-resolver",
           "installUrl": "github:luongnv89/idd:skills/issue-resolver",
           "description": "Create an atomic PR closing a GitHub issue end-to-end via a 6-step pipeline. Use to resolve, fix, or implement issue #N. Don't use for analysis without fixing (/issue-analysis), reviewing a PR (/issue-pr-review), or bulk backlog work (/auto-pilot).",
-          "version": "0.20.1"
+          "version": "0.27.1"
         },
         {
           "name": "issue-triage",
           "installUrl": "github:luongnv89/idd:skills/issue-triage",
           "description": "Scan open GitHub issues for dependencies, priority, parallel work, and staleness. Use to prioritize the backlog or pick what to do next. Don't use for one-issue analysis (/issue-analysis), resolving (/issue-resolver), or creating (/issue-creator).",
-          "version": "0.7.0"
+          "version": "0.9.2"
         }
       ],
       "sourceRepo": {
@@ -1505,7 +1505,7 @@
       "name": "luongnv89-idd-engineering",
       "description": "Coding, debugging, testing, architecture, review, and software engineering skills. Derived from luongnv89/idd.",
       "author": "ASM (luongnv89/idd)",
-      "createdAt": "2026-10-19T08:20:12.640Z",
+      "createdAt": "2026-12-28T10:43:09.397Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1519,32 +1519,32 @@
         {
           "name": "auto-pilot",
           "installUrl": "github:luongnv89/idd:skills/auto-pilot",
-          "description": "Run an autonomous triage-resolve-review-merge loop to auto-pilot the GitHub issue backlog, resolving everything until done with zero prompts. Don't use for single-issue work (/issue-resolver), triage (/issue-triage), or PR review (/issue-pr-review).",
-          "version": "2.9.0"
+          "description": "Run a triage-resolve-review-merge loop to auto-pilot the GitHub issue backlog until none remain or a stop condition fires, with no routine prompts. Don't use for one issue (/issue-resolver), triage (/issue-triage), or PR review (/issue-pr-review).",
+          "version": "2.13.1"
         },
         {
           "name": "init-idd",
           "installUrl": "github:luongnv89/idd:skills/init-idd",
           "description": "Generate a .idd.yml by auto-detecting a repo's stack, test runner, and size. Use to init, setup, or configure IDD Stack, or set up IDD. Don't use for editing an existing .idd.yml, creating issues (use /issue-creator), or plain git/npm init.",
-          "version": "0.5.0"
+          "version": "0.8.0"
         },
         {
           "name": "issue-pr-review",
           "installUrl": "github:luongnv89/idd:skills/issue-pr-review",
           "description": "Review a PR end-to-end with CI checks, fix cycles, and optional auto-merge. Use for PR review, cleanup, or readiness checks. Don't use for creating PRs, raw issue analysis, or non-PR code review.",
-          "version": "2.9.0"
+          "version": "2.17.1"
         },
         {
           "name": "issue-resolver",
           "installUrl": "github:luongnv89/idd:skills/issue-resolver",
           "description": "Create an atomic PR closing a GitHub issue end-to-end via a 6-step pipeline. Use to resolve, fix, or implement issue #N. Don't use for analysis without fixing (/issue-analysis), reviewing a PR (/issue-pr-review), or bulk backlog work (/auto-pilot).",
-          "version": "0.20.1"
+          "version": "0.27.1"
         },
         {
           "name": "plan-to-issues",
           "installUrl": "github:luongnv89/idd:skills/plan-to-issues",
           "description": "Convert any phased plan file, or a conversation about what to build, into labelled GitHub issues under one tracking epic mapping each issue to its source task. No plan file required. Don't use for writing plans, resolving issues, or triage.",
-          "version": "2.3.0"
+          "version": "2.5.2"
         }
       ],
       "sourceRepo": {
@@ -1559,7 +1559,7 @@
       "name": "luongnv89-idd-devops",
       "description": "Deployment, CI/CD, infrastructure, cloud, Docker, Kubernetes, and automation skills. Derived from luongnv89/idd.",
       "author": "ASM (luongnv89/idd)",
-      "createdAt": "2026-10-19T08:20:12.640Z",
+      "createdAt": "2026-12-28T10:43:09.397Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1574,19 +1574,19 @@
           "name": "issue-pr-review",
           "installUrl": "github:luongnv89/idd:skills/issue-pr-review",
           "description": "Review a PR end-to-end with CI checks, fix cycles, and optional auto-merge. Use for PR review, cleanup, or readiness checks. Don't use for creating PRs, raw issue analysis, or non-PR code review.",
-          "version": "2.9.0"
+          "version": "2.17.1"
         },
         {
           "name": "issue-resolver",
           "installUrl": "github:luongnv89/idd:skills/issue-resolver",
           "description": "Create an atomic PR closing a GitHub issue end-to-end via a 6-step pipeline. Use to resolve, fix, or implement issue #N. Don't use for analysis without fixing (/issue-analysis), reviewing a PR (/issue-pr-review), or bulk backlog work (/auto-pilot).",
-          "version": "0.20.1"
+          "version": "0.27.1"
         },
         {
           "name": "issue-triage",
           "installUrl": "github:luongnv89/idd:skills/issue-triage",
           "description": "Scan open GitHub issues for dependencies, priority, parallel work, and staleness. Use to prioritize the backlog or pick what to do next. Don't use for one-issue analysis (/issue-analysis), resolving (/issue-resolver), or creating (/issue-creator).",
-          "version": "0.7.0"
+          "version": "0.9.2"
         }
       ],
       "sourceRepo": {
@@ -1601,7 +1601,7 @@
       "name": "luongnv89-idd-data-ai",
       "description": "Data, analytics, AI, model, prompt, agent, and automation skills. Derived from luongnv89/idd.",
       "author": "ASM (luongnv89/idd)",
-      "createdAt": "2026-10-19T08:20:12.640Z",
+      "createdAt": "2026-12-28T10:43:09.397Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1615,44 +1615,44 @@
         {
           "name": "auto-pilot",
           "installUrl": "github:luongnv89/idd:skills/auto-pilot",
-          "description": "Run an autonomous triage-resolve-review-merge loop to auto-pilot the GitHub issue backlog, resolving everything until done with zero prompts. Don't use for single-issue work (/issue-resolver), triage (/issue-triage), or PR review (/issue-pr-review).",
-          "version": "2.9.0"
+          "description": "Run a triage-resolve-review-merge loop to auto-pilot the GitHub issue backlog until none remain or a stop condition fires, with no routine prompts. Don't use for one issue (/issue-resolver), triage (/issue-triage), or PR review (/issue-pr-review).",
+          "version": "2.13.1"
         },
         {
           "name": "init-idd",
           "installUrl": "github:luongnv89/idd:skills/init-idd",
           "description": "Generate a .idd.yml by auto-detecting a repo's stack, test runner, and size. Use to init, setup, or configure IDD Stack, or set up IDD. Don't use for editing an existing .idd.yml, creating issues (use /issue-creator), or plain git/npm init.",
-          "version": "0.5.0"
+          "version": "0.8.0"
         },
         {
           "name": "issue-analysis",
           "installUrl": "github:luongnv89/idd:skills/issue-analysis",
           "description": "Analyze one GitHub issue for root cause, complexity, and risk into .idd/analysis-N.json. Use when you need to analyze or scope issue #N. Don't use for creating issues (/issue-creator), triaging (/issue-triage), or resolving (/issue-resolver).",
-          "version": "0.7.0"
+          "version": "0.9.1"
         },
         {
           "name": "issue-creator",
           "installUrl": "github:luongnv89/idd:skills/issue-creator",
           "description": "Create structured GitHub issues from text, screenshots, or lists, with acceptance criteria and preserved reporter context. Use for filing bugs/features, batch creation, or template cleanup. Don't use for resolving, triaging, or deep issue analysis.",
-          "version": "0.10.0"
+          "version": "0.12.2"
         },
         {
           "name": "issue-pr-review",
           "installUrl": "github:luongnv89/idd:skills/issue-pr-review",
           "description": "Review a PR end-to-end with CI checks, fix cycles, and optional auto-merge. Use for PR review, cleanup, or readiness checks. Don't use for creating PRs, raw issue analysis, or non-PR code review.",
-          "version": "2.9.0"
+          "version": "2.17.1"
         },
         {
           "name": "issue-resolver",
           "installUrl": "github:luongnv89/idd:skills/issue-resolver",
           "description": "Create an atomic PR closing a GitHub issue end-to-end via a 6-step pipeline. Use to resolve, fix, or implement issue #N. Don't use for analysis without fixing (/issue-analysis), reviewing a PR (/issue-pr-review), or bulk backlog work (/auto-pilot).",
-          "version": "0.20.1"
+          "version": "0.27.1"
         },
         {
           "name": "issue-triage",
           "installUrl": "github:luongnv89/idd:skills/issue-triage",
           "description": "Scan open GitHub issues for dependencies, priority, parallel work, and staleness. Use to prioritize the backlog or pick what to do next. Don't use for one-issue analysis (/issue-analysis), resolving (/issue-resolver), or creating (/issue-creator).",
-          "version": "0.7.0"
+          "version": "0.9.2"
         }
       ],
       "sourceRepo": {

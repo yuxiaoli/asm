@@ -1,11 +1,14 @@
 {
+  "sourceCommit": "866fc349ce23e42c4b6d6a4c6fed54141c2ec32b",
   "repoUrl": "https://github.com/gitroomhq/postiz-agent.git",
   "owner": "gitroomhq",
   "repo": "postiz-agent",
-  "updatedAt": "2026-10-18T22:14:31.928Z",
+  "updatedAt": "2026-12-28T10:47:27.184Z",
   "skillCount": 1,
   "skills": [
     {
+      "contentHash": "730237984c9a588c84abd4c2a0acbbf688c83d57b33d9cad461b818b49e4c9f1",
+      "sourcePath": "skills/postiz/SKILL.md",
       "name": "postiz",
       "description": "Postiz is a tool to schedule social media and chat posts to 28+ channels X, LinkedIn, LinkedIn Page, Reddit, Instagram, Facebook Page, Threads, YouTube, Google My Business, TikTok, Pinterest, Dribbble, Discord, Slack, Kick, Twitch, Mastodon, Bluesky, Lemmy, Farcaster, Telegram, Nostr, VK, Medium, Dev.to, Hashnode, WordPress, ListMonk",
       "version": "0.0.0",
@@ -20,7 +23,7 @@
       "installUrl": "github:gitroomhq/postiz-agent:skills/postiz",
       "relPath": "skills/postiz",
       "verified": true,
-      "tokenCount": 8881,
+      "tokenCount": 10873,
       "evalSummary": {
         "overallScore": 67,
         "grade": "C",
@@ -86,7 +89,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-18T22:14:31.920Z",
+        "evaluatedAt": "2026-12-28T10:47:27.180Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -159,7 +162,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-18T22:14:31.920Z",
+          "evaluatedAt": "2026-12-28T10:47:27.180Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -177,11 +180,10 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-18T22:14:31.920Z",
+          "evaluatedAt": "2026-12-28T10:47:27.180Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     }
-  ],
-  "bundles": []
+  ]
 }

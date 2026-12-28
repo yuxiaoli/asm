@@ -1,13 +1,13 @@
 {
-  "sourceCommit": "d5770817d2622e1585b1f7eaebc791a9cb0959c8",
+  "sourceCommit": "73194a07a3f1ae43bcd0a2c985a9c49c0a8d371f",
   "repoUrl": "https://github.com/AvdLee/Swift-Concurrency-Agent-Skill.git",
   "owner": "AvdLee",
   "repo": "Swift-Concurrency-Agent-Skill",
-  "updatedAt": "2026-10-19T08:20:21.445Z",
+  "updatedAt": "2026-12-28T10:43:17.616Z",
   "skillCount": 1,
   "skills": [
     {
-      "contentHash": "8c667b2ff988251c7c291abe046b77d7b8fcfbe3b5ed36961e25e224b1ead491",
+      "contentHash": "57f1cacdd09e1b7e78a1277ffaa3bfac1cf5229990b8af51dbc75c4ef78268c9",
       "sourcePath": "skills/swift-concurrency/SKILL.md",
       "name": "swift-concurrency",
       "description": "Diagnose Swift Concurrency issues, refactor callback-based code to async/await, and guide Swift 6 migration when working with tasks, actors, @MainActor, Sendable, data races, thread safety, or concurrency-related compiler and linter warnings.",
@@ -23,7 +23,7 @@
       "installUrl": "github:AvdLee/Swift-Concurrency-Agent-Skill:skills/swift-concurrency",
       "relPath": "skills/swift-concurrency",
       "verified": true,
-      "tokenCount": 3507,
+      "tokenCount": 3711,
       "evalSummary": {
         "overallScore": 76,
         "grade": "C",
@@ -89,7 +89,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:21.436Z",
+        "evaluatedAt": "2026-12-28T10:43:17.606Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -162,7 +162,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:21.436Z",
+          "evaluatedAt": "2026-12-28T10:43:17.606Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -180,7 +180,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:21.436Z",
+          "evaluatedAt": "2026-12-28T10:43:17.606Z",
           "evaluatedVersion": "0.0.0"
         }
       }

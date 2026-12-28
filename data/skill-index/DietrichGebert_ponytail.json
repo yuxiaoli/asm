@@ -1,10 +1,10 @@
 {
-  "sourceCommit": "09c434ab73ca43761c5d8b0c5d341926c2fba710",
+  "sourceCommit": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
   "repoUrl": "https://github.com/DietrichGebert/ponytail.git",
   "owner": "DietrichGebert",
   "repo": "ponytail",
-  "updatedAt": "2026-10-19T08:23:16.413Z",
-  "skillCount": 6,
+  "updatedAt": "2026-12-28T10:47:04.527Z",
+  "skillCount": 7,
   "skills": [
     {
       "contentHash": "9badd22a32e19cb884e46dfa8d3aae82bb81dfa5484105b8b4f0262df823a509",
@@ -89,7 +89,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:16.408Z",
+        "evaluatedAt": "2026-12-28T10:47:04.521Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -162,7 +162,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:16.408Z",
+          "evaluatedAt": "2026-12-28T10:47:04.522Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -180,7 +180,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:16.408Z",
+          "evaluatedAt": "2026-12-28T10:47:04.522Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -268,7 +268,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:16.407Z",
+        "evaluatedAt": "2026-12-28T10:47:04.520Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -341,7 +341,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:16.408Z",
+          "evaluatedAt": "2026-12-28T10:47:04.521Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -359,7 +359,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:16.408Z",
+          "evaluatedAt": "2026-12-28T10:47:04.521Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -447,7 +447,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:16.408Z",
+        "evaluatedAt": "2026-12-28T10:47:04.520Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -520,7 +520,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:16.408Z",
+          "evaluatedAt": "2026-12-28T10:47:04.521Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -538,7 +538,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:16.408Z",
+          "evaluatedAt": "2026-12-28T10:47:04.521Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -626,7 +626,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:16.408Z",
+        "evaluatedAt": "2026-12-28T10:47:04.520Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -699,7 +699,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:16.408Z",
+          "evaluatedAt": "2026-12-28T10:47:04.521Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -717,13 +717,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:16.408Z",
+          "evaluatedAt": "2026-12-28T10:47:04.521Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "86ab0ce0af70cbeeeef499d5c884873b393f87f86401dcc45553662ce2c1eff9",
+      "contentHash": "0cabd35229312c8b19dcf1228ac83d33d6ee0f912ff560e4eea29b3d8d79a7c3",
       "sourcePath": "skills/ponytail-help/SKILL.md",
       "name": "ponytail-help",
       "description": "Quick reference for ponytail levels, skills and commands. One-shot display. Use for /ponytail-help, \"ponytail help\", \"how do I use ponytail\".",
@@ -739,7 +739,7 @@
       "installUrl": "github:DietrichGebert/ponytail:skills/ponytail-help",
       "relPath": "skills/ponytail-help",
       "verified": true,
-      "tokenCount": 871,
+      "tokenCount": 928,
       "evalSummary": {
         "overallScore": 60,
         "grade": "D",
@@ -805,7 +805,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:16.408Z",
+        "evaluatedAt": "2026-12-28T10:47:04.520Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -878,7 +878,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:16.408Z",
+          "evaluatedAt": "2026-12-28T10:47:04.521Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -896,13 +896,13 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:16.408Z",
+          "evaluatedAt": "2026-12-28T10:47:04.521Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "33fe4ebe22a460924e5d4a261e223df22e409cc94ab76182bee9fb91a3ef022e",
+      "contentHash": "d8cd6b9566e0c92907a6fd9a503860a4e332548f4a2c078aba63ab213d5a89da",
       "sourcePath": "skills/ponytail-review/SKILL.md",
       "name": "ponytail-review",
       "description": "Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected code, not only the diff. Each finding is explained in plain English. Use for \"review this\", \"code review\", \"review the last commit\", \"review my PR\", \"is this over-engineered\", /ponytail-review.",
@@ -918,7 +918,7 @@
       "installUrl": "github:DietrichGebert/ponytail:skills/ponytail-review",
       "relPath": "skills/ponytail-review",
       "verified": true,
-      "tokenCount": 1749,
+      "tokenCount": 1811,
       "evalSummary": {
         "overallScore": 68,
         "grade": "C",
@@ -984,7 +984,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:16.409Z",
+        "evaluatedAt": "2026-12-28T10:47:04.521Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -1057,7 +1057,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:16.409Z",
+          "evaluatedAt": "2026-12-28T10:47:04.522Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -1075,7 +1075,186 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:16.409Z",
+          "evaluatedAt": "2026-12-28T10:47:04.522Z",
+          "evaluatedVersion": "0.0.0"
+        }
+      }
+    },
+    {
+      "contentHash": "3ded8e0e8ae80be3cb0558adaeed836d41f807e3ead0fdc7aaeb0f7caec8a844",
+      "sourcePath": "skills/ponytail-task-to-pr/SKILL.md",
+      "name": "ponytail-task-to-pr",
+      "description": "Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each with a fresh ponytail-review agent that posts inline comments, which get fixed, answered and resolved. Pushes and posts on GitHub, so run it only when the user calls /ponytail-task-to-pr by name, never on your own. Accepts a ticket URL or ID, plain text, or the task discussed in the chat, or a PR link to continue an open PR.",
+      "version": "0.0.0",
+      "license": "",
+      "creator": "",
+      "compatibility": "",
+      "allowedTools": [],
+      "tags": [],
+      "dependencies": [],
+      "modelInvocable": false,
+      "userInvocable": true,
+      "installUrl": "github:DietrichGebert/ponytail:skills/ponytail-task-to-pr",
+      "relPath": "skills/ponytail-task-to-pr",
+      "verified": true,
+      "tokenCount": 2729,
+      "evalSummary": {
+        "overallScore": 59,
+        "grade": "D",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 7,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 3,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 8,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 1,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 3,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 0,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 8,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-12-28T10:47:04.522Z",
+        "evaluatedVersion": "0.0.0"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 59,
+          "grade": "D",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 7,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 3,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 1,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 3,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 0,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:47:04.522Z",
+          "evaluatedVersion": "0.0.0"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": false,
+          "overallScore": 62,
+          "grade": "D",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 8,
+              "max": 13
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:47:04.522Z",
           "evaluatedVersion": "0.0.0"
         }
       }
@@ -1087,7 +1266,7 @@
       "name": "dietrichgebert-ponytail-research",
       "description": "Research, academic, literature-review, citation, paper, and analysis skills. Derived from DietrichGebert/ponytail.",
       "author": "ASM (DietrichGebert/ponytail)",
-      "createdAt": "2026-10-19T08:23:16.413Z",
+      "createdAt": "2026-12-28T10:47:04.527Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1115,6 +1294,12 @@
           "installUrl": "github:DietrichGebert/ponytail:skills/ponytail-review",
           "description": "Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected code, not only the diff. Each finding is explained in plain English. Use for \"review this\", \"code review\", \"review the last commit\", \"review my PR\", \"is this over-engineered\", /ponytail-review.",
           "version": "0.0.0"
+        },
+        {
+          "name": "ponytail-task-to-pr",
+          "installUrl": "github:DietrichGebert/ponytail:skills/ponytail-task-to-pr",
+          "description": "Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each with a fresh ponytail-review agent that posts inline comments, which get fixed, answered and resolved. Pushes and posts on GitHub, so run it only when the user calls /ponytail-task-to-pr by name, never on your own. Accepts a ticket URL or ID, plain text, or the task discussed in the chat, or a PR link to continue an open PR.",
+          "version": "0.0.0"
         }
       ],
       "sourceRepo": {
@@ -1129,7 +1314,7 @@
       "name": "dietrichgebert-ponytail-engineering",
       "description": "Coding, debugging, testing, architecture, review, and software engineering skills. Derived from DietrichGebert/ponytail.",
       "author": "ASM (DietrichGebert/ponytail)",
-      "createdAt": "2026-10-19T08:23:16.413Z",
+      "createdAt": "2026-12-28T10:47:04.527Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1163,6 +1348,12 @@
           "installUrl": "github:DietrichGebert/ponytail:skills/ponytail-review",
           "description": "Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected code, not only the diff. Each finding is explained in plain English. Use for \"review this\", \"code review\", \"review the last commit\", \"review my PR\", \"is this over-engineered\", /ponytail-review.",
           "version": "0.0.0"
+        },
+        {
+          "name": "ponytail-task-to-pr",
+          "installUrl": "github:DietrichGebert/ponytail:skills/ponytail-task-to-pr",
+          "description": "Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each with a fresh ponytail-review agent that posts inline comments, which get fixed, answered and resolved. Pushes and posts on GitHub, so run it only when the user calls /ponytail-task-to-pr by name, never on your own. Accepts a ticket URL or ID, plain text, or the task discussed in the chat, or a PR link to continue an open PR.",
+          "version": "0.0.0"
         }
       ],
       "sourceRepo": {
@@ -1177,7 +1368,7 @@
       "name": "dietrichgebert-ponytail-data-ai",
       "description": "Data, analytics, AI, model, prompt, agent, and automation skills. Derived from DietrichGebert/ponytail.",
       "author": "ASM (DietrichGebert/ponytail)",
-      "createdAt": "2026-10-19T08:23:16.413Z",
+      "createdAt": "2026-12-28T10:47:04.527Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1222,6 +1413,12 @@
           "name": "ponytail-review",
           "installUrl": "github:DietrichGebert/ponytail:skills/ponytail-review",
           "description": "Quality review of a change: is the logic right, is it safe, does it hold under real load, is risky code tested, is it fast enough, and is every line needed. Reads the connected code, not only the diff. Each finding is explained in plain English. Use for \"review this\", \"code review\", \"review the last commit\", \"review my PR\", \"is this over-engineered\", /ponytail-review.",
+          "version": "0.0.0"
+        },
+        {
+          "name": "ponytail-task-to-pr",
+          "installUrl": "github:DietrichGebert/ponytail:skills/ponytail-task-to-pr",
+          "description": "Turns a task into a GitHub PR, then reviews and fixes it until nothing is left: worktree, branch, code, tests, PR, and up to 10 review rounds, each with a fresh ponytail-review agent that posts inline comments, which get fixed, answered and resolved. Pushes and posts on GitHub, so run it only when the user calls /ponytail-task-to-pr by name, never on your own. Accepts a ticket URL or ID, plain text, or the task discussed in the chat, or a PR link to continue an open PR.",
           "version": "0.0.0"
         }
       ],

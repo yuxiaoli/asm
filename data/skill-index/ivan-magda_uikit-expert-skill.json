@@ -1,16 +1,16 @@
 {
-  "sourceCommit": "45c70f0f31e63c62bcb11da6c7bb3b4759dac393",
+  "sourceCommit": "deec756b478f2f10bc9515f41deba248d4fdcb2d",
   "repoUrl": "https://github.com/ivan-magda/uikit-expert-skill.git",
   "owner": "ivan-magda",
   "repo": "uikit-expert-skill",
-  "updatedAt": "2026-10-19T08:20:26.050Z",
+  "updatedAt": "2026-12-28T10:43:21.827Z",
   "skillCount": 1,
   "skills": [
     {
-      "contentHash": "3a279331030aa9938417d7938e5cacc60d1983c307cee12343cbeb4d036b077e",
-      "sourcePath": "uikit-expert/SKILL.md",
+      "contentHash": "e3c76157e3555404a901d9e11ea658010548b1f68577ee7e8152efa5cabaec87",
+      "sourcePath": "plugin/skills/uikit-expert/SKILL.md",
       "name": "uikit-expert",
-      "description": "Write, review, or improve UIKit code following best practices for view controller lifecycle, Auto Layout, collection views, navigation, animation, memory management, and modern iOS 18–26 APIs. Use when building new UIKit features, refactoring existing views or view controllers, reviewing code quality, adopting modern UIKit patterns (diffable data sources, compositional layout, cell configuration), or bridging UIKit with SwiftUI. Does not cover SwiftUI-only code.",
+      "description": "Write, review, or improve UIKit code following best practices for view controller lifecycle, Auto Layout, collection views, navigation, animation, memory management, and modern iOS 18–27 APIs. Use when building new UIKit features, refactoring existing views or view controllers, reviewing code quality, adopting modern UIKit patterns (diffable data sources, compositional layout, cell configuration), or bridging UIKit with SwiftUI. Does not cover SwiftUI-only code.",
       "version": "0.0.0",
       "license": "",
       "creator": "",
@@ -20,12 +20,12 @@
       "dependencies": [],
       "modelInvocable": true,
       "userInvocable": true,
-      "installUrl": "github:ivan-magda/uikit-expert-skill:uikit-expert",
-      "relPath": "uikit-expert",
+      "installUrl": "github:ivan-magda/uikit-expert-skill:plugin/skills/uikit-expert",
+      "relPath": "plugin/skills/uikit-expert",
       "verified": true,
-      "tokenCount": 3213,
+      "tokenCount": 5368,
       "evalSummary": {
-        "overallScore": 69,
+        "overallScore": 70,
         "grade": "C",
         "categories": [
           {
@@ -43,7 +43,7 @@
           {
             "id": "prompt-engineering",
             "name": "Prompt engineering",
-            "score": 9,
+            "score": 10,
             "max": 10
           },
           {
@@ -89,7 +89,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:20:26.040Z",
+        "evaluatedAt": "2026-12-28T10:43:21.815Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -98,7 +98,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 69,
+          "overallScore": 70,
           "grade": "C",
           "categories": [
             {
@@ -116,7 +116,7 @@
             {
               "id": "prompt-engineering",
               "name": "Prompt engineering",
-              "score": 9,
+              "score": 10,
               "max": 10
             },
             {
@@ -162,7 +162,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.040Z",
+          "evaluatedAt": "2026-12-28T10:43:21.815Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -180,7 +180,7 @@
               "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:20:26.040Z",
+          "evaluatedAt": "2026-12-28T10:43:21.815Z",
           "evaluatedVersion": "0.0.0"
         }
       }
