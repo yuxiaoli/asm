@@ -1,17 +1,196 @@
 {
-  "sourceCommit": "a92811ce75ad4041cbb34858997c94714590f183",
+  "sourceCommit": "28ed77deeeb07063360e0d2dfbee3d968f871b55",
   "repoUrl": "https://github.com/luongnv89/asm.git",
   "owner": "luongnv89",
   "repo": "asm",
-  "updatedAt": "2026-10-19T08:19:09.109Z",
-  "skillCount": 10,
+  "updatedAt": "2026-12-28T10:41:25.810Z",
+  "skillCount": 13,
   "skills": [
     {
-      "contentHash": "e70e42c62d46d6a268521b2f4193315be27293c9dc14172118a4af69bccec958",
+      "contentHash": "a06c3f9b9cce59407822fdcec191ac51e77bc46037a00f517c739ad23bf93401",
+      "sourcePath": "skills/adapt-skill-to-model/SKILL.md",
+      "name": "adapt-skill-to-model",
+      "description": "Migrate an existing skill to a new AI model or agent using the vendor's prompting guide. Use when a model is released, a skill got worse after a switch, or moves to Codex. Don't use for new skills, API code, or shortening.",
+      "version": "1.0.0",
+      "license": "MIT",
+      "creator": "",
+      "compatibility": "",
+      "allowedTools": [],
+      "tags": [],
+      "dependencies": [],
+      "modelInvocable": true,
+      "userInvocable": true,
+      "installUrl": "github:luongnv89/asm:skills/adapt-skill-to-model",
+      "relPath": "skills/adapt-skill-to-model",
+      "verified": true,
+      "tokenCount": 5338,
+      "evalSummary": {
+        "overallScore": 95,
+        "grade": "A",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 8,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 8,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-12-28T10:41:24.561Z",
+        "evaluatedVersion": "1.0.0"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 95,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:41:24.563Z",
+          "evaluatedVersion": "1.0.0"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 100,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 14,
+              "max": 14
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:41:24.563Z",
+          "evaluatedVersion": "1.0.0"
+        }
+      }
+    },
+    {
+      "contentHash": "100bd2ffd2bbfeb9e92b3abcc3c87c4e517c69a68c1a498a553877f37d25fe34",
       "sourcePath": "skills/find-me-skills/SKILL.md",
       "name": "find-me-skills",
-      "description": "Find Agent Skills for a goal the user cannot name yet, then export an installable bundle. Use when they ask which skills fit a project. Don't use for installing named skills, authoring skills, or catalog maintenance.",
-      "version": "1.4.0",
+      "description": "Find Agent Skills for a goal or project situation, in run order, then export an installable bundle. Use when asked which skills fit a project, or when to run them. Don't use for named installs, authoring skills, or catalog maintenance.",
+      "version": "1.7.1",
       "license": "MIT",
       "creator": "",
       "compatibility": "Claude Code with the `asm` CLI on PATH",
@@ -23,7 +202,7 @@
       "installUrl": "github:luongnv89/asm:skills/find-me-skills",
       "relPath": "skills/find-me-skills",
       "verified": true,
-      "tokenCount": 3574,
+      "tokenCount": 4854,
       "evalSummary": {
         "overallScore": 98,
         "grade": "A",
@@ -89,8 +268,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:19:08.329Z",
-        "evaluatedVersion": "1.4.0"
+        "evaluatedAt": "2026-12-28T10:41:24.625Z",
+        "evaluatedVersion": "1.7.1"
       },
       "evalSummaries": {
         "quality": {
@@ -162,8 +341,8 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.330Z",
-          "evaluatedVersion": "1.4.0"
+          "evaluatedAt": "2026-12-28T10:41:24.629Z",
+          "evaluatedVersion": "1.7.1"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -180,14 +359,14 @@
               "max": 15
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.331Z",
-          "evaluatedVersion": "1.4.0"
+          "evaluatedAt": "2026-12-28T10:41:24.629Z",
+          "evaluatedVersion": "1.7.1"
         }
       }
     },
     {
       "contentHash": "f8a9f835fee30d789921a9fe0bb982ad530536c69ae3caa51e1d652a70c3934c",
-      "sourcePath": "skills/hello-world/SKILL.md",
+      "sourcePath": "tests/fixtures/skills/hello-world/SKILL.md",
       "name": "hello-world",
       "description": "A minimal test skill that greets the user and demonstrates the ASM publish workflow.",
       "version": "1.0.0",
@@ -202,8 +381,8 @@
       "dependencies": [],
       "modelInvocable": true,
       "userInvocable": true,
-      "installUrl": "github:luongnv89/asm:skills/hello-world",
-      "relPath": "skills/hello-world",
+      "installUrl": "github:luongnv89/asm:tests/fixtures/skills/hello-world",
+      "relPath": "tests/fixtures/skills/hello-world",
       "verified": true,
       "tokenCount": 120,
       "evalSummary": {
@@ -271,7 +450,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:19:08.313Z",
+        "evaluatedAt": "2026-12-28T10:41:24.558Z",
         "evaluatedVersion": "1.0.0"
       },
       "evalSummaries": {
@@ -344,7 +523,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.315Z",
+          "evaluatedAt": "2026-12-28T10:41:24.563Z",
           "evaluatedVersion": "1.0.0"
         },
         "skill-best-practice": {
@@ -362,7 +541,7 @@
               "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.316Z",
+          "evaluatedAt": "2026-12-28T10:41:24.563Z",
           "evaluatedVersion": "1.0.0"
         }
       }
@@ -450,7 +629,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:19:08.314Z",
+        "evaluatedAt": "2026-12-28T10:41:24.570Z",
         "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
@@ -523,7 +702,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.317Z",
+          "evaluatedAt": "2026-12-28T10:41:24.572Z",
           "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
@@ -541,17 +720,17 @@
               "max": 1
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.317Z",
+          "evaluatedAt": "2026-12-28T10:41:24.572Z",
           "evaluatedVersion": "0.0.0"
         }
       }
     },
     {
-      "contentHash": "1532873ca3b666343274cdd9f68c8217a08f518f4d287013840f581acb600b1f",
+      "contentHash": "a547c9182444c48c6c753102dc0137fb1e98bc767a6a470a605dc3a3b650a8d2",
       "sourcePath": "skills/refresh-index/SKILL.md",
       "name": "refresh-index",
       "description": "Sync every enabled repo in the curated skill index and open a confirmation-gated PR. Use when refreshing already-indexed sources. Don't use for adding new repos, improving a single skill, or installing skills locally.",
-      "version": "1.3.0",
+      "version": "1.5.0",
       "license": "MIT",
       "creator": "",
       "compatibility": "Claude Code",
@@ -570,7 +749,7 @@
       "installUrl": "github:luongnv89/asm:skills/refresh-index",
       "relPath": "skills/refresh-index",
       "verified": true,
-      "tokenCount": 3831,
+      "tokenCount": 5227,
       "evalSummary": {
         "overallScore": 98,
         "grade": "A",
@@ -636,8 +815,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:19:08.361Z",
-        "evaluatedVersion": "1.3.0"
+        "evaluatedAt": "2026-12-28T10:41:24.654Z",
+        "evaluatedVersion": "1.5.0"
       },
       "evalSummaries": {
         "quality": {
@@ -709,8 +888,8 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.361Z",
-          "evaluatedVersion": "1.3.0"
+          "evaluatedAt": "2026-12-28T10:41:24.658Z",
+          "evaluatedVersion": "1.5.0"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -727,20 +906,206 @@
               "max": 15
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.361Z",
-          "evaluatedVersion": "1.3.0"
+          "evaluatedAt": "2026-12-28T10:41:24.658Z",
+          "evaluatedVersion": "1.5.0"
         }
       }
     },
     {
-      "contentHash": "f63c7daef723e282cb63c5befcc6460e360571c8c054aa2462ea805f9f8b78e7",
+      "contentHash": "d2465fcfbaf9ac431625e36bf2f817457d455403c5aa43d885a9357d3fa907e9",
+      "sourcePath": "skills/skill-changelog/SKILL.md",
+      "name": "skill-changelog",
+      "description": "Write or backfill a skill's own CHANGELOG.md from its git history when metadata.version is bumped. Use after any skill version bump or on /skill-changelog. Don't use for project release notes, commit messages, or upstream update summaries.",
+      "version": "1.1.0",
+      "license": "MIT",
+      "creator": "",
+      "compatibility": "git and Python 3 on PATH",
+      "allowedTools": [
+        "Bash",
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob"
+      ],
+      "tags": [],
+      "dependencies": [],
+      "modelInvocable": true,
+      "userInvocable": true,
+      "installUrl": "github:luongnv89/asm:skills/skill-changelog",
+      "relPath": "skills/skill-changelog",
+      "verified": true,
+      "tokenCount": 6210,
+      "evalSummary": {
+        "overallScore": 92,
+        "grade": "A",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 5,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-12-28T10:41:24.557Z",
+        "evaluatedVersion": "1.1.0"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 92,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 5,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:41:24.561Z",
+          "evaluatedVersion": "1.1.0"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 100,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 15,
+              "max": 15
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:41:24.563Z",
+          "evaluatedVersion": "1.1.0"
+        }
+      }
+    },
+    {
+      "contentHash": "d9e7c6affdb2bb05aa72e2b3434ee2f5d86c02e1292131c6dd249b0f5ef1bc37",
       "sourcePath": "skills/skill-creator/SKILL.md",
       "name": "skill-creator",
       "description": "Create a skill or bring an existing one up to the same standard (validate + asm eval fix loop); run evals, tune triggering. Use when authoring, fixing, or retrofitting a skill. Don't use for invoking skills, writing prose, or Python scaffolds.",
-      "version": "2.1.0",
+      "version": "2.7.0",
       "license": "MIT",
       "creator": "",
-      "compatibility": "Python 3 for scripts/quick_validate.py; `asm` on PATH for the Gate 2 score check",
+      "compatibility": "",
       "allowedTools": [],
       "tags": [],
       "dependencies": [],
@@ -749,7 +1114,7 @@
       "installUrl": "github:luongnv89/asm:skills/skill-creator",
       "relPath": "skills/skill-creator",
       "verified": true,
-      "tokenCount": 6663,
+      "tokenCount": 6802,
       "evalSummary": {
         "overallScore": 94,
         "grade": "A",
@@ -815,8 +1180,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:19:08.726Z",
-        "evaluatedVersion": "2.1.0"
+        "evaluatedAt": "2026-12-28T10:41:25.216Z",
+        "evaluatedVersion": "2.7.0"
       },
       "evalSummaries": {
         "quality": {
@@ -888,8 +1253,8 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.726Z",
-          "evaluatedVersion": "2.1.0"
+          "evaluatedAt": "2026-12-28T10:41:25.216Z",
+          "evaluatedVersion": "2.7.0"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -902,21 +1267,21 @@
             {
               "id": "validation",
               "name": "Deterministic validation",
-              "score": 15,
-              "max": 15
+              "score": 14,
+              "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.726Z",
-          "evaluatedVersion": "2.1.0"
+          "evaluatedAt": "2026-12-28T10:41:25.216Z",
+          "evaluatedVersion": "2.7.0"
         }
       }
     },
     {
-      "contentHash": "1b2e88696b506ea30d5ff0daf58855e17f63b15d2ac1231d782c8d42b666438c",
+      "contentHash": "d47ca173bd1dd60182f53137f83a054bce4d8de35f6855f9e3ce92c31d16b651",
       "sourcePath": "skills/skill-index-updater/SKILL.md",
       "name": "skill-index-updater",
       "description": "Add GitHub skill repos to the ASM index: clone, audit, eval, regenerate index, rebuild catalog, open PR. Use when given GitHub URLs to onboard. Don't use for refreshing indexed repos (refresh-index), improving skills (skill-creator), or install.",
-      "version": "2.2.0",
+      "version": "2.5.0",
       "license": "MIT",
       "creator": "",
       "compatibility": "Claude Code",
@@ -937,9 +1302,9 @@
       "installUrl": "github:luongnv89/asm:skills/skill-index-updater",
       "relPath": "skills/skill-index-updater",
       "verified": true,
-      "tokenCount": 5962,
+      "tokenCount": 6119,
       "evalSummary": {
-        "overallScore": 96,
+        "overallScore": 98,
         "grade": "A",
         "categories": [
           {
@@ -957,7 +1322,7 @@
           {
             "id": "prompt-engineering",
             "name": "Prompt engineering",
-            "score": 8,
+            "score": 10,
             "max": 10
           },
           {
@@ -1003,8 +1368,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:19:08.347Z",
-        "evaluatedVersion": "2.2.0"
+        "evaluatedAt": "2026-12-28T10:41:24.659Z",
+        "evaluatedVersion": "2.5.0"
       },
       "evalSummaries": {
         "quality": {
@@ -1012,7 +1377,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 96,
+          "overallScore": 98,
           "grade": "A",
           "categories": [
             {
@@ -1030,7 +1395,7 @@
             {
               "id": "prompt-engineering",
               "name": "Prompt engineering",
-              "score": 8,
+              "score": 10,
               "max": 10
             },
             {
@@ -1076,8 +1441,8 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.349Z",
-          "evaluatedVersion": "2.2.0"
+          "evaluatedAt": "2026-12-28T10:41:24.660Z",
+          "evaluatedVersion": "2.5.0"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
@@ -1094,17 +1459,17 @@
               "max": 15
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.349Z",
-          "evaluatedVersion": "2.2.0"
+          "evaluatedAt": "2026-12-28T10:41:24.660Z",
+          "evaluatedVersion": "2.5.0"
         }
       }
     },
     {
-      "contentHash": "c5cfb13d36e5d17bef11857acc0359e79d76894054aa452af42aee8187e10e4e",
+      "contentHash": "448bf6be2bc45d926257a336aab751ec123046b084d330bf5bf66de4c685de14",
       "sourcePath": "skills/skill-install-improved/SKILL.md",
       "name": "skill-install-improved",
       "description": "Install an improved variant of one named skill: resolve it by local path, repo, or name, run skill-creator's retrofit on a throwaway copy, then install the improved result. Don't use for improving in place, upstream PRs, or plain asm install.",
-      "version": "1.3.0",
+      "version": "1.5.0",
       "license": "MIT",
       "creator": "",
       "compatibility": "Claude Code; requires `asm` and `git` on PATH",
@@ -1125,7 +1490,7 @@
       "installUrl": "github:luongnv89/asm:skills/skill-install-improved",
       "relPath": "skills/skill-install-improved",
       "verified": true,
-      "tokenCount": 3894,
+      "tokenCount": 5408,
       "evalSummary": {
         "overallScore": 97,
         "grade": "A",
@@ -1191,7 +1556,383 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:19:08.347Z",
+        "evaluatedAt": "2026-12-28T10:41:24.684Z",
+        "evaluatedVersion": "1.5.0"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 97,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:41:24.687Z",
+          "evaluatedVersion": "1.5.0"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 100,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 16,
+              "max": 16
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:41:24.687Z",
+          "evaluatedVersion": "1.5.0"
+        }
+      }
+    },
+    {
+      "contentHash": "e38efddeee832887cfb43ba59baea872a0bb12c2a9000aa8d633326140747a33",
+      "sourcePath": "skills/skill-shortener/SKILL.md",
+      "name": "skill-shortener",
+      "description": "Refactor a too-long SKILL.md by progressive disclosure: measure token cost, classify every section KEEP/CUT/MOVE, shorten the body into references/ and scripts/, verify nothing was lost. Don't use for authoring new skills, eval retrofits, or prose.",
+      "version": "1.2.0",
+      "license": "MIT",
+      "creator": "",
+      "compatibility": "Claude Code; Python 3; `asm` on PATH to acquire skill-creator's quick_validate.py",
+      "allowedTools": [
+        "Bash",
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob"
+      ],
+      "tags": [],
+      "dependencies": [
+        "skill-creator"
+      ],
+      "modelInvocable": true,
+      "userInvocable": true,
+      "installUrl": "github:luongnv89/asm:skills/skill-shortener",
+      "relPath": "skills/skill-shortener",
+      "verified": true,
+      "tokenCount": 6825,
+      "evalSummary": {
+        "overallScore": 97,
+        "grade": "A",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 8,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-12-28T10:41:24.827Z",
+        "evaluatedVersion": "1.2.0"
+      },
+      "evalSummaries": {
+        "quality": {
+          "providerId": "quality",
+          "providerVersion": "1.0.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 97,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "structure",
+              "name": "Structure & completeness",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "description",
+              "name": "Description quality",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "prompt-engineering",
+              "name": "Prompt engineering",
+              "score": 9,
+              "max": 10
+            },
+            {
+              "id": "context-efficiency",
+              "name": "Context efficiency",
+              "score": 8,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "license",
+              "name": "License verification",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "naming",
+              "name": "Naming & conventions",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "pii",
+              "name": "PII detection",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "script-lint",
+              "name": "Script linting",
+              "score": 10,
+              "max": 10
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:41:24.827Z",
+          "evaluatedVersion": "1.2.0"
+        },
+        "skill-best-practice": {
+          "providerId": "skill-best-practice",
+          "providerVersion": "1.2.0",
+          "schemaVersion": 1,
+          "passed": true,
+          "overallScore": 100,
+          "grade": "A",
+          "categories": [
+            {
+              "id": "validation",
+              "name": "Deterministic validation",
+              "score": 16,
+              "max": 16
+            }
+          ],
+          "evaluatedAt": "2026-12-28T10:41:24.828Z",
+          "evaluatedVersion": "1.2.0"
+        }
+      }
+    },
+    {
+      "contentHash": "574c3714f14d9796a2086db2c6d37f1ab1d2d85b34448916f4773beb1e304263",
+      "sourcePath": "skills/skill-upstream-pr/SKILL.md",
+      "name": "skill-upstream-pr",
+      "description": "Improve an open-source GitHub skill and open a friendly suggestion PR upstream: fork, run skill-creator's retrofit, attach asm eval before/after metrics. Don't use for local-only skills, authoring from scratch, bulk repos, or registry publish.",
+      "version": "1.3.0",
+      "license": "MIT",
+      "creator": "",
+      "compatibility": "Claude Code",
+      "allowedTools": [
+        "Bash",
+        "Read",
+        "Write",
+        "Edit",
+        "Grep",
+        "Glob"
+      ],
+      "tags": [],
+      "dependencies": [
+        "skill-creator"
+      ],
+      "modelInvocable": true,
+      "userInvocable": true,
+      "installUrl": "github:luongnv89/asm:skills/skill-upstream-pr",
+      "relPath": "skills/skill-upstream-pr",
+      "verified": true,
+      "tokenCount": 5627,
+      "evalSummary": {
+        "overallScore": 97,
+        "grade": "A",
+        "categories": [
+          {
+            "id": "structure",
+            "name": "Structure & completeness",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "description",
+            "name": "Description quality",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "prompt-engineering",
+            "name": "Prompt engineering",
+            "score": 9,
+            "max": 10
+          },
+          {
+            "id": "context-efficiency",
+            "name": "Context efficiency",
+            "score": 8,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "license",
+            "name": "License verification",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "naming",
+            "name": "Naming & conventions",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "pii",
+            "name": "PII detection",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "script-lint",
+            "name": "Script linting",
+            "score": 10,
+            "max": 10
+          }
+        ],
+        "evaluatedAt": "2026-12-28T10:41:24.714Z",
         "evaluatedVersion": "1.3.0"
       },
       "evalSummaries": {
@@ -1264,7 +2005,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.349Z",
+          "evaluatedAt": "2026-12-28T10:41:24.714Z",
           "evaluatedVersion": "1.3.0"
         },
         "skill-best-practice": {
@@ -1282,44 +2023,37 @@
               "max": 16
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.349Z",
+          "evaluatedAt": "2026-12-28T10:41:24.714Z",
           "evaluatedVersion": "1.3.0"
         }
       }
     },
     {
-      "contentHash": "dd3fc58f13c87b43de0851ec14bac96a6f097d13d839dc7d03c3346b7aeb4cf9",
-      "sourcePath": "skills/skill-shortener/SKILL.md",
-      "name": "skill-shortener",
-      "description": "Refactor a too-long SKILL.md by progressive disclosure: measure token cost, classify every section KEEP/CUT/MOVE, shorten the body into references/ and scripts/, verify nothing was lost. Don't use for authoring new skills, eval retrofits, or prose.",
-      "version": "1.0.1",
-      "license": "MIT",
+      "contentHash": "736ebb657f0060086a10df1a2be85148d25b914074b4a99af9a7bb6d476ab349",
+      "sourcePath": ".claude/skills/verify/SKILL.md",
+      "name": "verify",
+      "description": "Build the asm CLI and drive each feature in feature-map.md end to end, grading it PASS, FAIL or UNVERIFIED. Use before committing a change to asm, or when asked to verify it. Don't use for unit tests.",
+      "version": "0.0.0",
+      "license": "",
       "creator": "",
-      "compatibility": "Claude Code; Python 3; skill-creator's quick_validate.py",
-      "allowedTools": [
-        "Bash",
-        "Read",
-        "Write",
-        "Edit",
-        "Grep",
-        "Glob"
-      ],
+      "compatibility": "",
+      "allowedTools": [],
       "tags": [],
       "dependencies": [],
       "modelInvocable": true,
       "userInvocable": true,
-      "installUrl": "github:luongnv89/asm:skills/skill-shortener",
-      "relPath": "skills/skill-shortener",
+      "installUrl": "github:luongnv89/asm:.claude/skills/verify",
+      "relPath": ".claude/skills/verify",
       "verified": true,
-      "tokenCount": 4952,
+      "tokenCount": 1977,
       "evalSummary": {
-        "overallScore": 92,
-        "grade": "A",
+        "overallScore": 80,
+        "grade": "B",
         "categories": [
           {
             "id": "structure",
             "name": "Structure & completeness",
-            "score": 10,
+            "score": 7,
             "max": 10
           },
           {
@@ -1337,25 +2071,25 @@
           {
             "id": "context-efficiency",
             "name": "Context efficiency",
+            "score": 6,
+            "max": 10
+          },
+          {
+            "id": "safety",
+            "name": "Safety & guardrails",
+            "score": 10,
+            "max": 10
+          },
+          {
+            "id": "testability",
+            "name": "Testability",
             "score": 8,
             "max": 10
           },
           {
-            "id": "safety",
-            "name": "Safety & guardrails",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "testability",
-            "name": "Testability",
-            "score": 10,
-            "max": 10
-          },
-          {
             "id": "license",
             "name": "License verification",
-            "score": 5,
+            "score": 0,
             "max": 10
           },
           {
@@ -1377,8 +2111,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:19:08.451Z",
-        "evaluatedVersion": "1.0.1"
+        "evaluatedAt": "2026-12-28T10:41:24.701Z",
+        "evaluatedVersion": "0.0.0"
       },
       "evalSummaries": {
         "quality": {
@@ -1386,13 +2120,13 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 92,
-          "grade": "A",
+          "overallScore": 80,
+          "grade": "B",
           "categories": [
             {
               "id": "structure",
               "name": "Structure & completeness",
-              "score": 10,
+              "score": 7,
               "max": 10
             },
             {
@@ -1410,25 +2144,25 @@
             {
               "id": "context-efficiency",
               "name": "Context efficiency",
+              "score": 6,
+              "max": 10
+            },
+            {
+              "id": "safety",
+              "name": "Safety & guardrails",
+              "score": 10,
+              "max": 10
+            },
+            {
+              "id": "testability",
+              "name": "Testability",
               "score": 8,
               "max": 10
             },
             {
-              "id": "safety",
-              "name": "Safety & guardrails",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "testability",
-              "name": "Testability",
-              "score": 10,
-              "max": 10
-            },
-            {
               "id": "license",
               "name": "License verification",
-              "score": 5,
+              "score": 0,
               "max": 10
             },
             {
@@ -1450,212 +2184,26 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.451Z",
-          "evaluatedVersion": "1.0.1"
+          "evaluatedAt": "2026-12-28T10:41:24.705Z",
+          "evaluatedVersion": "0.0.0"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
           "providerVersion": "1.2.0",
           "schemaVersion": 1,
-          "passed": true,
-          "overallScore": 100,
-          "grade": "A",
+          "passed": false,
+          "overallScore": 85,
+          "grade": "B",
           "categories": [
             {
               "id": "validation",
               "name": "Deterministic validation",
-              "score": 15,
-              "max": 15
+              "score": 11,
+              "max": 13
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.451Z",
-          "evaluatedVersion": "1.0.1"
-        }
-      }
-    },
-    {
-      "contentHash": "be8ddf17056139f0a7453ca6ade711ab68a67baa8d0b7f558d59296963dbecf3",
-      "sourcePath": "skills/skill-upstream-pr/SKILL.md",
-      "name": "skill-upstream-pr",
-      "description": "Improve an open-source GitHub skill and open a friendly suggestion PR upstream: fork, run skill-creator's retrofit, attach asm eval before/after metrics. Don't use for local-only skills, authoring from scratch, bulk repos, or registry publish.",
-      "version": "1.1.0",
-      "license": "MIT",
-      "creator": "",
-      "compatibility": "Claude Code",
-      "allowedTools": [
-        "Bash",
-        "Read",
-        "Write",
-        "Edit",
-        "Grep",
-        "Glob"
-      ],
-      "tags": [],
-      "dependencies": [],
-      "modelInvocable": true,
-      "userInvocable": true,
-      "installUrl": "github:luongnv89/asm:skills/skill-upstream-pr",
-      "relPath": "skills/skill-upstream-pr",
-      "verified": true,
-      "tokenCount": 3017,
-      "evalSummary": {
-        "overallScore": 93,
-        "grade": "A",
-        "categories": [
-          {
-            "id": "structure",
-            "name": "Structure & completeness",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "description",
-            "name": "Description quality",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "prompt-engineering",
-            "name": "Prompt engineering",
-            "score": 9,
-            "max": 10
-          },
-          {
-            "id": "context-efficiency",
-            "name": "Context efficiency",
-            "score": 9,
-            "max": 10
-          },
-          {
-            "id": "safety",
-            "name": "Safety & guardrails",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "testability",
-            "name": "Testability",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "license",
-            "name": "License verification",
-            "score": 5,
-            "max": 10
-          },
-          {
-            "id": "naming",
-            "name": "Naming & conventions",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "pii",
-            "name": "PII detection",
-            "score": 10,
-            "max": 10
-          },
-          {
-            "id": "script-lint",
-            "name": "Script linting",
-            "score": 10,
-            "max": 10
-          }
-        ],
-        "evaluatedAt": "2026-10-19T08:19:08.374Z",
-        "evaluatedVersion": "1.1.0"
-      },
-      "evalSummaries": {
-        "quality": {
-          "providerId": "quality",
-          "providerVersion": "1.0.0",
-          "schemaVersion": 1,
-          "passed": true,
-          "overallScore": 93,
-          "grade": "A",
-          "categories": [
-            {
-              "id": "structure",
-              "name": "Structure & completeness",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "description",
-              "name": "Description quality",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "prompt-engineering",
-              "name": "Prompt engineering",
-              "score": 9,
-              "max": 10
-            },
-            {
-              "id": "context-efficiency",
-              "name": "Context efficiency",
-              "score": 9,
-              "max": 10
-            },
-            {
-              "id": "safety",
-              "name": "Safety & guardrails",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "testability",
-              "name": "Testability",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "license",
-              "name": "License verification",
-              "score": 5,
-              "max": 10
-            },
-            {
-              "id": "naming",
-              "name": "Naming & conventions",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "pii",
-              "name": "PII detection",
-              "score": 10,
-              "max": 10
-            },
-            {
-              "id": "script-lint",
-              "name": "Script linting",
-              "score": 10,
-              "max": 10
-            }
-          ],
-          "evaluatedAt": "2026-10-19T08:19:08.374Z",
-          "evaluatedVersion": "1.1.0"
-        },
-        "skill-best-practice": {
-          "providerId": "skill-best-practice",
-          "providerVersion": "1.2.0",
-          "schemaVersion": 1,
-          "passed": true,
-          "overallScore": 100,
-          "grade": "A",
-          "categories": [
-            {
-              "id": "validation",
-              "name": "Deterministic validation",
-              "score": 15,
-              "max": 15
-            }
-          ],
-          "evaluatedAt": "2026-10-19T08:19:08.374Z",
-          "evaluatedVersion": "1.1.0"
+          "evaluatedAt": "2026-12-28T10:41:24.705Z",
+          "evaluatedVersion": "0.0.0"
         }
       }
     },
@@ -1745,7 +2293,7 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:19:08.356Z",
+        "evaluatedAt": "2026-12-28T10:41:24.712Z",
         "evaluatedVersion": "1.0.0"
       },
       "evalSummaries": {
@@ -1818,7 +2366,7 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.356Z",
+          "evaluatedAt": "2026-12-28T10:41:24.713Z",
           "evaluatedVersion": "1.0.0"
         },
         "skill-best-practice": {
@@ -1836,7 +2384,7 @@
               "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:19:08.356Z",
+          "evaluatedAt": "2026-12-28T10:41:24.713Z",
           "evaluatedVersion": "1.0.0"
         }
       }
@@ -1848,7 +2396,7 @@
       "name": "luongnv89-asm-writing",
       "description": "Writing, editing, documentation, publishing, and content-production skills. Derived from luongnv89/asm.",
       "author": "ASM (luongnv89/asm)",
-      "createdAt": "2026-10-19T08:19:09.109Z",
+      "createdAt": "2026-12-28T10:41:25.810Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1860,16 +2408,22 @@
       ],
       "skills": [
         {
+          "name": "skill-changelog",
+          "installUrl": "github:luongnv89/asm:skills/skill-changelog",
+          "description": "Write or backfill a skill's own CHANGELOG.md from its git history when metadata.version is bumped. Use after any skill version bump or on /skill-changelog. Don't use for project release notes, commit messages, or upstream update summaries.",
+          "version": "1.1.0"
+        },
+        {
           "name": "skill-creator",
           "installUrl": "github:luongnv89/asm:skills/skill-creator",
           "description": "Create a skill or bring an existing one up to the same standard (validate + asm eval fix loop); run evals, tune triggering. Use when authoring, fixing, or retrofitting a skill. Don't use for invoking skills, writing prose, or Python scaffolds.",
-          "version": "2.1.0"
+          "version": "2.7.0"
         },
         {
           "name": "skill-install-improved",
           "installUrl": "github:luongnv89/asm:skills/skill-install-improved",
           "description": "Install an improved variant of one named skill: resolve it by local path, repo, or name, run skill-creator's retrofit on a throwaway copy, then install the improved result. Don't use for improving in place, upstream PRs, or plain asm install.",
-          "version": "1.3.0"
+          "version": "1.5.0"
         }
       ],
       "sourceRepo": {
@@ -1884,7 +2438,7 @@
       "name": "luongnv89-asm-research",
       "description": "Research, academic, literature-review, citation, paper, and analysis skills. Derived from luongnv89/asm.",
       "author": "ASM (luongnv89/asm)",
-      "createdAt": "2026-10-19T08:19:09.109Z",
+      "createdAt": "2026-12-28T10:41:25.810Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1896,10 +2450,22 @@
       ],
       "skills": [
         {
+          "name": "skill-changelog",
+          "installUrl": "github:luongnv89/asm:skills/skill-changelog",
+          "description": "Write or backfill a skill's own CHANGELOG.md from its git history when metadata.version is bumped. Use after any skill version bump or on /skill-changelog. Don't use for project release notes, commit messages, or upstream update summaries.",
+          "version": "1.1.0"
+        },
+        {
           "name": "skill-shortener",
           "installUrl": "github:luongnv89/asm:skills/skill-shortener",
           "description": "Refactor a too-long SKILL.md by progressive disclosure: measure token cost, classify every section KEEP/CUT/MOVE, shorten the body into references/ and scripts/, verify nothing was lost. Don't use for authoring new skills, eval retrofits, or prose.",
-          "version": "1.0.1"
+          "version": "1.2.0"
+        },
+        {
+          "name": "verify",
+          "installUrl": "github:luongnv89/asm:.claude/skills/verify",
+          "description": "Build the asm CLI and drive each feature in feature-map.md end to end, grading it PASS, FAIL or UNVERIFIED. Use before committing a change to asm, or when asked to verify it. Don't use for unit tests.",
+          "version": "0.0.0"
         },
         {
           "name": "well-formed",
@@ -1920,7 +2486,7 @@
       "name": "luongnv89-asm-engineering",
       "description": "Coding, debugging, testing, architecture, review, and software engineering skills. Derived from luongnv89/asm.",
       "author": "ASM (luongnv89/asm)",
-      "createdAt": "2026-10-19T08:19:09.109Z",
+      "createdAt": "2026-12-28T10:41:25.810Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1932,8 +2498,14 @@
       ],
       "skills": [
         {
+          "name": "adapt-skill-to-model",
+          "installUrl": "github:luongnv89/asm:skills/adapt-skill-to-model",
+          "description": "Migrate an existing skill to a new AI model or agent using the vendor's prompting guide. Use when a model is released, a skill got worse after a switch, or moves to Codex. Don't use for new skills, API code, or shortening.",
+          "version": "1.0.0"
+        },
+        {
           "name": "hello-world",
-          "installUrl": "github:luongnv89/asm:skills/hello-world",
+          "installUrl": "github:luongnv89/asm:tests/fixtures/skills/hello-world",
           "description": "A minimal test skill that greets the user and demonstrates the ASM publish workflow.",
           "version": "1.0.0"
         },
@@ -1946,19 +2518,25 @@
           "name": "skill-creator",
           "installUrl": "github:luongnv89/asm:skills/skill-creator",
           "description": "Create a skill or bring an existing one up to the same standard (validate + asm eval fix loop); run evals, tune triggering. Use when authoring, fixing, or retrofitting a skill. Don't use for invoking skills, writing prose, or Python scaffolds.",
-          "version": "2.1.0"
+          "version": "2.7.0"
         },
         {
           "name": "skill-index-updater",
           "installUrl": "github:luongnv89/asm:skills/skill-index-updater",
           "description": "Add GitHub skill repos to the ASM index: clone, audit, eval, regenerate index, rebuild catalog, open PR. Use when given GitHub URLs to onboard. Don't use for refreshing indexed repos (refresh-index), improving skills (skill-creator), or install.",
-          "version": "2.2.0"
+          "version": "2.5.0"
         },
         {
           "name": "skill-shortener",
           "installUrl": "github:luongnv89/asm:skills/skill-shortener",
           "description": "Refactor a too-long SKILL.md by progressive disclosure: measure token cost, classify every section KEEP/CUT/MOVE, shorten the body into references/ and scripts/, verify nothing was lost. Don't use for authoring new skills, eval retrofits, or prose.",
-          "version": "1.0.1"
+          "version": "1.2.0"
+        },
+        {
+          "name": "verify",
+          "installUrl": "github:luongnv89/asm:.claude/skills/verify",
+          "description": "Build the asm CLI and drive each feature in feature-map.md end to end, grading it PASS, FAIL or UNVERIFIED. Use before committing a change to asm, or when asked to verify it. Don't use for unit tests.",
+          "version": "0.0.0"
         },
         {
           "name": "well-formed",
@@ -1976,10 +2554,94 @@
     },
     {
       "version": 1,
+      "name": "luongnv89-asm-frontend-design",
+      "description": "Frontend, UI, UX, visual design, component, theme, and landing-page skills. Derived from luongnv89/asm.",
+      "author": "ASM (luongnv89/asm)",
+      "createdAt": "2026-12-28T10:41:25.810Z",
+      "tags": [
+        "repo-derived",
+        "inferred",
+        "frontend",
+        "design",
+        "ui",
+        "luongnv89",
+        "asm"
+      ],
+      "skills": [
+        {
+          "name": "adapt-skill-to-model",
+          "installUrl": "github:luongnv89/asm:skills/adapt-skill-to-model",
+          "description": "Migrate an existing skill to a new AI model or agent using the vendor's prompting guide. Use when a model is released, a skill got worse after a switch, or moves to Codex. Don't use for new skills, API code, or shortening.",
+          "version": "1.0.0"
+        },
+        {
+          "name": "skill-index-updater",
+          "installUrl": "github:luongnv89/asm:skills/skill-index-updater",
+          "description": "Add GitHub skill repos to the ASM index: clone, audit, eval, regenerate index, rebuild catalog, open PR. Use when given GitHub URLs to onboard. Don't use for refreshing indexed repos (refresh-index), improving skills (skill-creator), or install.",
+          "version": "2.5.0"
+        },
+        {
+          "name": "verify",
+          "installUrl": "github:luongnv89/asm:.claude/skills/verify",
+          "description": "Build the asm CLI and drive each feature in feature-map.md end to end, grading it PASS, FAIL or UNVERIFIED. Use before committing a change to asm, or when asked to verify it. Don't use for unit tests.",
+          "version": "0.0.0"
+        }
+      ],
+      "sourceRepo": {
+        "owner": "luongnv89",
+        "repo": "asm",
+        "repoUrl": "https://github.com/luongnv89/asm.git"
+      },
+      "inferred": true
+    },
+    {
+      "version": 1,
+      "name": "luongnv89-asm-devops",
+      "description": "Deployment, CI/CD, infrastructure, cloud, Docker, Kubernetes, and automation skills. Derived from luongnv89/asm.",
+      "author": "ASM (luongnv89/asm)",
+      "createdAt": "2026-12-28T10:41:25.810Z",
+      "tags": [
+        "repo-derived",
+        "inferred",
+        "devops",
+        "infra",
+        "automation",
+        "luongnv89",
+        "asm"
+      ],
+      "skills": [
+        {
+          "name": "adapt-skill-to-model",
+          "installUrl": "github:luongnv89/asm:skills/adapt-skill-to-model",
+          "description": "Migrate an existing skill to a new AI model or agent using the vendor's prompting guide. Use when a model is released, a skill got worse after a switch, or moves to Codex. Don't use for new skills, API code, or shortening.",
+          "version": "1.0.0"
+        },
+        {
+          "name": "hello-world",
+          "installUrl": "github:luongnv89/asm:tests/fixtures/skills/hello-world",
+          "description": "A minimal test skill that greets the user and demonstrates the ASM publish workflow.",
+          "version": "1.0.0"
+        },
+        {
+          "name": "skill-changelog",
+          "installUrl": "github:luongnv89/asm:skills/skill-changelog",
+          "description": "Write or backfill a skill's own CHANGELOG.md from its git history when metadata.version is bumped. Use after any skill version bump or on /skill-changelog. Don't use for project release notes, commit messages, or upstream update summaries.",
+          "version": "1.1.0"
+        }
+      ],
+      "sourceRepo": {
+        "owner": "luongnv89",
+        "repo": "asm",
+        "repoUrl": "https://github.com/luongnv89/asm.git"
+      },
+      "inferred": true
+    },
+    {
+      "version": 1,
       "name": "luongnv89-asm-data-ai",
       "description": "Data, analytics, AI, model, prompt, agent, and automation skills. Derived from luongnv89/asm.",
       "author": "ASM (luongnv89/asm)",
-      "createdAt": "2026-10-19T08:19:09.109Z",
+      "createdAt": "2026-12-28T10:41:25.810Z",
       "tags": [
         "repo-derived",
         "inferred",
@@ -1991,16 +2653,34 @@
       ],
       "skills": [
         {
+          "name": "adapt-skill-to-model",
+          "installUrl": "github:luongnv89/asm:skills/adapt-skill-to-model",
+          "description": "Migrate an existing skill to a new AI model or agent using the vendor's prompting guide. Use when a model is released, a skill got worse after a switch, or moves to Codex. Don't use for new skills, API code, or shortening.",
+          "version": "1.0.0"
+        },
+        {
           "name": "find-me-skills",
           "installUrl": "github:luongnv89/asm:skills/find-me-skills",
-          "description": "Find Agent Skills for a goal the user cannot name yet, then export an installable bundle. Use when they ask which skills fit a project. Don't use for installing named skills, authoring skills, or catalog maintenance.",
-          "version": "1.4.0"
+          "description": "Find Agent Skills for a goal or project situation, in run order, then export an installable bundle. Use when asked which skills fit a project, or when to run them. Don't use for named installs, authoring skills, or catalog maintenance.",
+          "version": "1.7.1"
+        },
+        {
+          "name": "skill-changelog",
+          "installUrl": "github:luongnv89/asm:skills/skill-changelog",
+          "description": "Write or backfill a skill's own CHANGELOG.md from its git history when metadata.version is bumped. Use after any skill version bump or on /skill-changelog. Don't use for project release notes, commit messages, or upstream update summaries.",
+          "version": "1.1.0"
         },
         {
           "name": "skill-install-improved",
           "installUrl": "github:luongnv89/asm:skills/skill-install-improved",
           "description": "Install an improved variant of one named skill: resolve it by local path, repo, or name, run skill-creator's retrofit on a throwaway copy, then install the improved result. Don't use for improving in place, upstream PRs, or plain asm install.",
-          "version": "1.3.0"
+          "version": "1.5.0"
+        },
+        {
+          "name": "verify",
+          "installUrl": "github:luongnv89/asm:.claude/skills/verify",
+          "description": "Build the asm CLI and drive each feature in feature-map.md end to end, grading it PASS, FAIL or UNVERIFIED. Use before committing a change to asm, or when asked to verify it. Don't use for unit tests.",
+          "version": "0.0.0"
         }
       ],
       "sourceRepo": {

@@ -1,17 +1,17 @@
 {
-  "sourceCommit": "8c307f367c91bd974002f10f2be2965d642c13df",
+  "sourceCommit": "772ddef05eaca885ea74a24eb3ff56c96a200a3b",
   "repoUrl": "https://github.com/blader/humanizer.git",
   "owner": "blader",
   "repo": "humanizer",
-  "updatedAt": "2026-10-19T08:23:04.339Z",
+  "updatedAt": "2026-12-28T10:46:48.177Z",
   "skillCount": 1,
   "skills": [
     {
-      "contentHash": "0612f1dfb1672b0ea9b97e139bf1f06cabe98d8b27424fe8ff01e1fb4cc99cad",
-      "sourcePath": "SKILL.md",
+      "contentHash": "c9eeeb780531b412312b4649be974920306daa8676568e1be7ba7fddf33cb5d5",
+      "sourcePath": "skills/humanizer/SKILL.md",
       "name": "humanizer",
-      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler. Based on Wikipedia's \"Signs of AI writing.\"",
-      "version": "3.1.0",
+      "description": "Rewrite AI-sounding text so it reads like the writer without changing what it says. Use when editing or reviewing prose for AI tells: not-X-but-Y contrasts, one-line closers, staged openers, forced triads, dashes everywhere, inflated claims, sales language, stock AI words, bold labels, or filler.",
+      "version": "5.0.2",
       "license": "MIT",
       "creator": "",
       "compatibility": "",
@@ -20,12 +20,12 @@
       "dependencies": [],
       "modelInvocable": true,
       "userInvocable": true,
-      "installUrl": "github:blader/humanizer",
-      "relPath": "",
+      "installUrl": "github:blader/humanizer:skills/humanizer",
+      "relPath": "skills/humanizer",
       "verified": true,
-      "tokenCount": 10138,
+      "tokenCount": 6852,
       "evalSummary": {
-        "overallScore": 76,
+        "overallScore": 72,
         "grade": "C",
         "categories": [
           {
@@ -43,7 +43,7 @@
           {
             "id": "prompt-engineering",
             "name": "Prompt engineering",
-            "score": 6,
+            "score": 8,
             "max": 10
           },
           {
@@ -55,19 +55,19 @@
           {
             "id": "safety",
             "name": "Safety & guardrails",
-            "score": 10,
+            "score": 7,
             "max": 10
           },
           {
             "id": "testability",
             "name": "Testability",
-            "score": 3,
+            "score": 5,
             "max": 10
           },
           {
             "id": "license",
             "name": "License verification",
-            "score": 10,
+            "score": 5,
             "max": 10
           },
           {
@@ -89,8 +89,8 @@
             "max": 10
           }
         ],
-        "evaluatedAt": "2026-10-19T08:23:04.299Z",
-        "evaluatedVersion": "3.1.0"
+        "evaluatedAt": "2026-12-28T10:46:48.173Z",
+        "evaluatedVersion": "5.0.2"
       },
       "evalSummaries": {
         "quality": {
@@ -98,7 +98,7 @@
           "providerVersion": "1.0.0",
           "schemaVersion": 1,
           "passed": true,
-          "overallScore": 75,
+          "overallScore": 72,
           "grade": "C",
           "categories": [
             {
@@ -116,7 +116,7 @@
             {
               "id": "prompt-engineering",
               "name": "Prompt engineering",
-              "score": 6,
+              "score": 8,
               "max": 10
             },
             {
@@ -128,25 +128,25 @@
             {
               "id": "safety",
               "name": "Safety & guardrails",
-              "score": 10,
+              "score": 7,
               "max": 10
             },
             {
               "id": "testability",
               "name": "Testability",
-              "score": 3,
+              "score": 5,
               "max": 10
             },
             {
               "id": "license",
               "name": "License verification",
-              "score": 10,
+              "score": 5,
               "max": 10
             },
             {
               "id": "naming",
               "name": "Naming & conventions",
-              "score": 7,
+              "score": 8,
               "max": 10
             },
             {
@@ -162,26 +162,26 @@
               "max": 10
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:04.299Z",
-          "evaluatedVersion": "3.1.0"
+          "evaluatedAt": "2026-12-28T10:46:48.173Z",
+          "evaluatedVersion": "5.0.2"
         },
         "skill-best-practice": {
           "providerId": "skill-best-practice",
           "providerVersion": "1.2.0",
           "schemaVersion": 1,
           "passed": false,
-          "overallScore": 64,
-          "grade": "D",
+          "overallScore": 71,
+          "grade": "C",
           "categories": [
             {
               "id": "validation",
               "name": "Deterministic validation",
-              "score": 9,
+              "score": 10,
               "max": 14
             }
           ],
-          "evaluatedAt": "2026-10-19T08:23:04.299Z",
-          "evaluatedVersion": "3.1.0"
+          "evaluatedAt": "2026-12-28T10:46:48.173Z",
+          "evaluatedVersion": "5.0.2"
         }
       }
     }
